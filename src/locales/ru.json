@@ -1,0 +1,130 @@
+{
+  "app": {
+    "title": "Учить польский"
+  },
+  "header": {
+    "iSpeak": "Я говорю на",
+    "toggleTheme": "Переключить светлую / тёмную тему",
+    "fontSize": "Размер текста",
+    "fontSmall": "Маленький",
+    "fontBigger": "Больше",
+    "fontBiggest": "Самый большой",
+    "resetProgress": "Сбросить прогресс"
+  },
+  "reset": {
+    "title": "Сбросить прогресс?",
+    "body": "Это удалит весь прогресс изучения словаря (какие слова вы выучили). Настройки (тема, язык, размер текста) сохранятся. Это нельзя отменить.",
+    "cancel": "Отмена",
+    "confirm": "Сбросить"
+  },
+  "home": {
+    "title": "Учить польский",
+    "subtitle": "Выберите уровень и начните с тренировки словаря.",
+    "chooseLevel": "Выберите уровень",
+    "start": "Начать",
+    "wordCount": "{{count}} слов"
+  },
+  "levels": {
+    "A1": { "title": "Начальный", "desc": "Первые слова и фразы" },
+    "A2": { "title": "Элементарный", "desc": "Повседневные ситуации" },
+    "B1": { "title": "Средний", "desc": "Мнения и связки" }
+  },
+  "topics": {
+    "vocabulary": "Тренировка словаря",
+    "opisOsoby": "Описание человека (opis osoby)",
+    "gender": "Он / Она / Оно (ten / ta / to)",
+    "countingYears": "Счёт лет (rok / lata / lat)",
+    "introductions": "Меня зовут… (формально / неформально)",
+    "numbers": "Числа (liczebniki)",
+    "conjugation": "Спряжение (-m / -sz)",
+    "conjugation2": "Спряжение (-ę / -isz)",
+    "conjugation3": "Спряжение (-ę / -esz)",
+    "pastBe": "L13 · Прошедшее время być (byłem, byłam…)",
+    "pastRead": "L13 · Прошедшее время czytać (czytałem, czytałam…)",
+    "pastHave": "L13 · Прошедшее время mieć (miałem, miałam…)",
+    "pastEat": "L13 · Прошедшее время jeść (jadłem, jadłam…)",
+    "pastGo": "L13 · Прошедшее время iść/pójść (szedłem, poszedłem…)",
+    "motion": "L14 · Глаголы движения (iść/chodzić/jechać/jeździć)",
+    "pronounInstr": "L10 · Z kim? Z czym? (ze mną, z nim, z nami…)",
+    "pronounAcc": "L14 · Винительный: kogo? co? (go, ją, ich, niego…)",
+    "instrumental": "Творительный падеж (narzędnik: kim? czym?)",
+    "accusative": "Винительный падеж (biernik: kogo? co?)",
+    "genitive": "Родительный падеж (dopełniacz: kogo? czego?)"
+  },
+  "instrumental": {
+    "prompt": "Выберите правильную форму (творительный падеж):"
+  },
+  "accusative": {
+    "prompt": "Выберите правильную форму (винительный падеж):"
+  },
+  "genitive": {
+    "prompt": "Выберите правильную форму (родительный падеж):"
+  },
+  "numbers": {
+    "prompt": "Как сказать это число по-польски?"
+  },
+  "pastVerb": {
+    "prompt": "Выберите правильную форму прошедшего времени '{{verb}}':"
+  },
+  "motion": {
+    "prompt": "Выберите правильный глагол движения (учтите: сейчас или обычно, пешком или на транспорте):"
+  },
+  "pronounCase": {
+    "instr": "С кем? Выберите местоимение (z kim?):",
+    "acc": "Выберите местоимение в винительном падеже (kogo? co?):"
+  },
+  "conjugation": {
+    "prompt": "Выберите правильную форму:",
+    "persons": {
+      "ja": "я",
+      "ty": "ты",
+      "on": "он / она / оно",
+      "my": "мы",
+      "wy": "вы",
+      "oni": "они"
+    }
+  },
+  "counting": {
+    "prompt": "Какая форма подходит к этому числу? ({{meaning}})"
+  },
+  "register": {
+    "prompt": "Выберите правильный перевод:",
+    "formal": "Формально",
+    "informal": "Неформально",
+    "wasFormal": "Эта фраза формальная (Pan / Pani)",
+    "wasInformal": "Эта фраза неформальная (ty)"
+  },
+  "gender": {
+    "prompt": "Что подходит?",
+    "he": "он",
+    "she": "она",
+    "it": "оно",
+    "correct": "Верно!",
+    "wrong": "Не совсем",
+    "next": "Дальше"
+  },
+  "level": {
+    "back": "К уровням",
+    "chooseTopic": "Выберите тему",
+    "comingSoon": "Скоро",
+    "examples": "{{count}} примеров"
+  },
+  "training": {
+    "back": "Назад",
+    "showAnswer": "Показать ответ",
+    "knew": "Знал",
+    "didntKnow": "Не знал",
+    "progress": "{{current}} / {{total}}",
+    "learned": "Выучено {{learned}} / {{total}}",
+    "answered": "Отвечено {{count}}",
+    "modeCount": "20 карточек",
+    "modeInfinite": "∞ Бесконечно",
+    "empty": "Для этой темы пока нет слов."
+  },
+  "results": {
+    "title": "Сессия завершена!",
+    "score": "Вы знали {{correct}} из {{total}}",
+    "retry": "Тренировать снова",
+    "home": "К уровням"
+  }
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "rok",
+    "one": "rok",
+    "few": "lata",
+    "many": "lat",
+    "translations": { "en": "year", "ru": "год", "uk": "рік" }
+  }
+]

@@ -1,0 +1,189 @@
+[
+  {
+    "id": "vocab-a1",
+    "level": "A1",
+    "type": "vocabulary",
+    "titleKey": "topics.vocabulary",
+    "enabled": true,
+    "filter": { "level": "A1" }
+  },
+  {
+    "id": "gender-a1",
+    "level": "A1",
+    "type": "gender",
+    "titleKey": "topics.gender",
+    "enabled": true,
+    "filter": { "level": "A1" }
+  },
+  {
+    "id": "counting-years-a1",
+    "level": "A1",
+    "type": "counting",
+    "titleKey": "topics.countingYears",
+    "enabled": true,
+    "countableId": "rok"
+  },
+  {
+    "id": "intro-a1",
+    "level": "A1",
+    "type": "register",
+    "titleKey": "topics.introductions",
+    "enabled": true,
+    "filter": { "level": "A1", "category": "introductions" }
+  },
+  {
+    "id": "numbers-a1",
+    "level": "A1",
+    "type": "numbers",
+    "titleKey": "topics.numbers",
+    "enabled": true
+  },
+  {
+    "id": "conjugation-a1",
+    "level": "A1",
+    "type": "conjugation",
+    "titleKey": "topics.conjugation",
+    "enabled": true,
+    "verbGroup": "m-sz"
+  },
+  {
+    "id": "conjugation2-a1",
+    "level": "A1",
+    "type": "conjugation",
+    "titleKey": "topics.conjugation2",
+    "enabled": true,
+    "verbGroup": "e-isz"
+  },
+  {
+    "id": "conjugation3-a1",
+    "level": "A1",
+    "type": "conjugation",
+    "titleKey": "topics.conjugation3",
+    "enabled": true,
+    "verbGroup": "e-esz"
+  },
+  {
+    "id": "instrumental-a1",
+    "level": "A1",
+    "type": "instrumental",
+    "titleKey": "topics.instrumental",
+    "enabled": true
+  },
+  {
+    "id": "accusative-a1",
+    "level": "A1",
+    "type": "accusative",
+    "titleKey": "topics.accusative",
+    "enabled": true
+  },
+  {
+    "id": "genitive-a1",
+    "level": "A1",
+    "type": "genitive",
+    "titleKey": "topics.genitive",
+    "enabled": true
+  },
+  {
+    "id": "opis-osoby-a1",
+    "level": "A1",
+    "type": "vocabulary",
+    "titleKey": "topics.opisOsoby",
+    "enabled": true,
+    "filter": { "level": "A1", "category": "opis-osoby" }
+  },
+  {
+    "id": "past-byc-a1",
+    "level": "A1",
+    "type": "pastverb",
+    "titleKey": "topics.pastBe",
+    "enabled": true,
+    "pastVerb": "być"
+  },
+  {
+    "id": "past-czytac-a1",
+    "level": "A1",
+    "type": "pastverb",
+    "titleKey": "topics.pastRead",
+    "enabled": true,
+    "pastVerb": "czytać"
+  },
+  {
+    "id": "past-miec-a1",
+    "level": "A1",
+    "type": "pastverb",
+    "titleKey": "topics.pastHave",
+    "enabled": true,
+    "pastVerb": "mieć"
+  },
+  {
+    "id": "past-jesc-a1",
+    "level": "A1",
+    "type": "pastverb",
+    "titleKey": "topics.pastEat",
+    "enabled": true,
+    "pastVerb": "jeść"
+  },
+  {
+    "id": "past-isc-a1",
+    "level": "A1",
+    "type": "pastverb",
+    "titleKey": "topics.pastGo",
+    "enabled": true,
+    "pastVerb": "iść / pójść"
+  },
+  {
+    "id": "motion-a1",
+    "level": "A1",
+    "type": "motion",
+    "titleKey": "topics.motion",
+    "enabled": true
+  },
+  {
+    "id": "pronoun-instr-a1",
+    "level": "A1",
+    "type": "pronouncase",
+    "titleKey": "topics.pronounInstr",
+    "enabled": true,
+    "pronounCase": "instr"
+  },
+  {
+    "id": "pronoun-acc-a1",
+    "level": "A1",
+    "type": "pronouncase",
+    "titleKey": "topics.pronounAcc",
+    "enabled": true,
+    "pronounCase": "acc"
+  },
+  {
+    "id": "vocab-a2",
+    "level": "A2",
+    "type": "vocabulary",
+    "titleKey": "topics.vocabulary",
+    "enabled": true,
+    "filter": { "level": "A2" }
+  },
+  {
+    "id": "gender-a2",
+    "level": "A2",
+    "type": "gender",
+    "titleKey": "topics.gender",
+    "enabled": true,
+    "filter": { "level": "A2" }
+  },
+  {
+    "id": "vocab-b1",
+    "level": "B1",
+    "type": "vocabulary",
+    "titleKey": "topics.vocabulary",
+    "enabled": true,
+    "filter": { "level": "B1" }
+  },
+  {
+    "id": "gender-b1",
+    "level": "B1",
+    "type": "gender",
+    "titleKey": "topics.gender",
+    "enabled": true,
+    "filter": { "level": "B1" }
+  }
+]

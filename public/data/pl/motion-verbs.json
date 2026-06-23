@@ -1,0 +1,29 @@
+[
+  { "person": "ja", "sentence": "Teraz ___ pieszo do sklepu.", "answer": "idę", "translations": { "en": "Now I'm walking to the shop.", "ru": "Сейчас я иду пешком в магазин.", "uk": "Зараз я йду пішки до магазину." } },
+  { "person": "ty", "sentence": "Zaraz ___ na spacer, prawda?", "answer": "idziesz", "translations": { "en": "You're going for a walk in a moment, right?", "ru": "Ты сейчас идёшь на прогулку, да?", "uk": "Ти зараз ідеш на прогулянку, так?" } },
+  { "person": "on", "sentence": "On właśnie ___ do szkoły pieszo.", "answer": "idzie", "translations": { "en": "He is just walking to school.", "ru": "Он как раз идёт в школу пешком.", "uk": "Він якраз іде до школи пішки." } },
+  { "person": "my", "sentence": "Teraz ___ pieszo do parku.", "answer": "idziemy", "translations": { "en": "Now we're walking to the park.", "ru": "Сейчас мы идём пешком в парк.", "uk": "Зараз ми йдемо пішки до парку." } },
+  { "person": "wy", "sentence": "Zaraz ___ na przystanek?", "answer": "idziecie", "translations": { "en": "Are you going to the stop in a moment?", "ru": "Вы сейчас идёте на остановку?", "uk": "Ви зараз ідете на зупинку?" } },
+  { "person": "oni", "sentence": "Teraz ___ ulicą pieszo.", "answer": "idą", "translations": { "en": "Now they're walking down the street.", "ru": "Сейчас они идут по улице пешком.", "uk": "Зараз вони йдуть вулицею пішки." } },
+
+  { "person": "ja", "sentence": "Codziennie ___ pieszo do pracy.", "answer": "chodzę", "translations": { "en": "Every day I walk to work.", "ru": "Каждый день я хожу пешком на работу.", "uk": "Щодня я ходжу пішки на роботу." } },
+  { "person": "ty", "sentence": "Czy często ___ na basen?", "answer": "chodzisz", "translations": { "en": "Do you often go to the pool?", "ru": "Ты часто ходишь в бассейн?", "uk": "Ти часто ходиш у басейн?" } },
+  { "person": "on", "sentence": "On zwykle ___ pieszo do biura.", "answer": "chodzi", "translations": { "en": "He usually walks to the office.", "ru": "Он обычно ходит пешком в офис.", "uk": "Він зазвичай ходить пішки до офісу." } },
+  { "person": "my", "sentence": "Zwykle ___ na spacer wieczorem.", "answer": "chodzimy", "translations": { "en": "We usually go for a walk in the evening.", "ru": "Обычно мы ходим на прогулку вечером.", "uk": "Зазвичай ми ходимо на прогулянку ввечері." } },
+  { "person": "wy", "sentence": "Jak często ___ do kina?", "answer": "chodzicie", "translations": { "en": "How often do you go to the cinema?", "ru": "Как часто вы ходите в кино?", "uk": "Як часто ви ходите в кіно?" } },
+  { "person": "oni", "sentence": "Oni często ___ do restauracji.", "answer": "chodzą", "translations": { "en": "They often go to the restaurant.", "ru": "Они часто ходят в ресторан.", "uk": "Вони часто ходять до ресторану." } },
+
+  { "person": "ja", "sentence": "Teraz ___ samochodem do pracy.", "answer": "jadę", "translations": { "en": "Now I'm driving to work.", "ru": "Сейчас я еду на машине на работу.", "uk": "Зараз я їду машиною на роботу." } },
+  { "person": "ty", "sentence": "Zaraz ___ autobusem na lotnisko?", "answer": "jedziesz", "translations": { "en": "Are you taking the bus to the airport soon?", "ru": "Ты сейчас едешь на автобусе в аэропорт?", "uk": "Ти зараз їдеш автобусом в аеропорт?" } },
+  { "person": "on", "sentence": "On właśnie ___ pociągiem do Warszawy.", "answer": "jedzie", "translations": { "en": "He is just travelling by train to Warsaw.", "ru": "Он как раз едет поездом в Варшаву.", "uk": "Він якраз їде потягом до Варшави." } },
+  { "person": "my", "sentence": "Teraz ___ samochodem na wakacje.", "answer": "jedziemy", "translations": { "en": "Now we're driving on holiday.", "ru": "Сейчас мы едем на машине в отпуск.", "uk": "Зараз ми їдемо машиною у відпустку." } },
+  { "person": "wy", "sentence": "Zaraz ___ taksówką?", "answer": "jedziecie", "translations": { "en": "Are you taking a taxi soon?", "ru": "Вы сейчас едете на такси?", "uk": "Ви зараз їдете таксі?" } },
+  { "person": "oni", "sentence": "Teraz ___ rowerami nad jezioro.", "answer": "jadą", "translations": { "en": "Now they're cycling to the lake.", "ru": "Сейчас они едут на велосипедах к озеру.", "uk": "Зараз вони їдуть велосипедами до озера." } },
+
+  { "person": "ja", "sentence": "Codziennie ___ autobusem do szkoły.", "answer": "jeżdżę", "translations": { "en": "Every day I take the bus to school.", "ru": "Каждый день я езжу на автобусе в школу.", "uk": "Щодня я їжджу автобусом до школи." } },
+  { "person": "ty", "sentence": "Czy często ___ samochodem do pracy?", "answer": "jeździsz", "translations": { "en": "Do you often drive to work?", "ru": "Ты часто ездишь на машине на работу?", "uk": "Ти часто їздиш машиною на роботу?" } },
+  { "person": "on", "sentence": "On zwykle ___ rowerem do biura.", "answer": "jeździ", "translations": { "en": "He usually cycles to the office.", "ru": "Он обычно ездит на велосипеде в офис.", "uk": "Він зазвичай їздить велосипедом до офісу." } },
+  { "person": "my", "sentence": "Zwykle ___ pociągiem do babci.", "answer": "jeździmy", "translations": { "en": "We usually take the train to grandma's.", "ru": "Обычно мы ездим на поезде к бабушке.", "uk": "Зазвичай ми їздимо потягом до бабусі." } },
+  { "person": "wy", "sentence": "Jak często ___ samochodem za granicę?", "answer": "jeździcie", "translations": { "en": "How often do you drive abroad?", "ru": "Как часто вы ездите на машине за границу?", "uk": "Як часто ви їздите машиною за кордон?" } },
+  { "person": "oni", "sentence": "Oni często ___ autobusem do miasta.", "answer": "jeżdżą", "translations": { "en": "They often take the bus to the city.", "ru": "Они часто ездят на автобусе в город.", "uk": "Вони часто їздять автобусом у місто." } }
+]

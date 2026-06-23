@@ -1,0 +1,103 @@
+import { useEffect, useState } from 'react'
+import type {
+  AccusativeItem,
+  Countable,
+  GenitiveItem,
+  InstrumentalItem,
+  Level,
+  MotionItem,
+  NumberWord,
+  PastVerbItem,
+  PronounCaseItem,
+  Topic,
+  Verb,
+  VocabularyItem,
+} from '../types'
+
+// Target language to learn. A future "learn Czech" would add public/data/cs/.
+const TARGET_LANG = 'pl'
+const BASE = import.meta.env.BASE_URL // '/pl-b1/' — set by vite.config base
+
+async function fetchJson<T>(file: string): Promise<T> {
+  const res = await fetch(`${BASE}data/${TARGET_LANG}/${file}`)
+  if (!res.ok) throw new Error(`Failed to load ${file}: ${res.status}`)
+  return res.json() as Promise<T>
+}
+
+export interface QuizData {
+  levels: Level[]
+  topics: Topic[]
+  vocabulary: VocabularyItem[]
+  countables: Countable[]
+  numbers: NumberWord[]
+  verbs: Verb[]
+  instrumentals: InstrumentalItem[]
+  accusatives: AccusativeItem[]
+  genitives: GenitiveItem[]
+  pastVerbs: PastVerbItem[]
+  motion: MotionItem[]
+  pronounCases: PronounCaseItem[]
+}
+
+export function useQuizData() {
+  const [data, setData] = useState<QuizData | null>(null)
+  const [error, setError] = useState<string | null>(null)
+
+  useEffect(() => {
+    let cancelled = false
+    Promise.all([
+      fetchJson<Level[]>('levels.json'),
+      fetchJson<Topic[]>('topics.json'),
+      fetchJson<VocabularyItem[]>('vocabulary.json'),
+      fetchJson<Countable[]>('countables.json'),
+      fetchJson<NumberWord[]>('numbers.json'),
+      fetchJson<Verb[]>('conjugations.json'),
+      fetchJson<InstrumentalItem[]>('instrumental.json'),
+      fetchJson<AccusativeItem[]>('accusative.json'),
+      fetchJson<GenitiveItem[]>('genitive.json'),
+      fetchJson<PastVerbItem[]>('past-verbs.json'),
+      fetchJson<MotionItem[]>('motion-verbs.json'),
+      fetchJson<PronounCaseItem[]>('pronoun-cases.json'),
+    ])
+      .then(
+        ([
+          levels,
+          topics,
+          vocabulary,
+          countables,
+          numbers,
+          verbs,
+          instrumentals,
+          accusatives,
+          genitives,
+          pastVerbs,
+          motion,
+          pronounCases,
+        ]) => {
+          if (cancelled) return
+          setData({
+            levels: [...levels].sort((a, b) => a.order - b.order),
+            topics,
+            vocabulary,
+            countables,
+            numbers,
+            verbs,
+            instrumentals,
+            accusatives,
+            genitives,
+            pastVerbs,
+            motion,
+            pronounCases,
+          })
+        },
+      )
+      .catch((e) => {
+        if (!cancelled) setError(String(e))
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [])
+
+  return { data, error, loading: !data && !error }
+}

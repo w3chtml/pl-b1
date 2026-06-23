@@ -1,0 +1,130 @@
+{
+  "app": {
+    "title": "Learn Polish"
+  },
+  "header": {
+    "iSpeak": "I speak",
+    "toggleTheme": "Toggle light / dark mode",
+    "fontSize": "Text size",
+    "fontSmall": "Small",
+    "fontBigger": "Bigger",
+    "fontBiggest": "Biggest",
+    "resetProgress": "Reset progress"
+  },
+  "reset": {
+    "title": "Reset progress?",
+    "body": "This clears all your vocabulary learning progress (which words you've learned). Your settings (theme, language, text size) are kept. This cannot be undone.",
+    "cancel": "Cancel",
+    "confirm": "Reset"
+  },
+  "home": {
+    "title": "Learn Polish",
+    "subtitle": "Choose your level and start with vocabulary training.",
+    "chooseLevel": "Choose a level",
+    "start": "Start",
+    "wordCount": "{{count}} words"
+  },
+  "levels": {
+    "A1": { "title": "Beginner", "desc": "First words & everyday phrases" },
+    "A2": { "title": "Elementary", "desc": "Everyday situations" },
+    "B1": { "title": "Intermediate", "desc": "Opinions & connectors" }
+  },
+  "topics": {
+    "vocabulary": "Vocabulary training",
+    "opisOsoby": "Describing a person (opis osoby)",
+    "gender": "He / She / It (ten / ta / to)",
+    "countingYears": "Counting years (rok / lata / lat)",
+    "introductions": "My name is… (formal / informal)",
+    "numbers": "Numbers (liczebniki)",
+    "conjugation": "Conjugation (-m / -sz)",
+    "conjugation2": "Conjugation (-ę / -isz)",
+    "conjugation3": "Conjugation (-ę / -esz)",
+    "pastBe": "L13 · Past tense of być (byłem, byłam…)",
+    "pastRead": "L13 · Past tense of czytać (czytałem, czytałam…)",
+    "pastHave": "L13 · Past tense of mieć (miałem, miałam…)",
+    "pastEat": "L13 · Past tense of jeść (jadłem, jadłam…)",
+    "pastGo": "L13 · Past tense of iść/pójść (szedłem, poszedłem…)",
+    "motion": "L14 · Verbs of motion (iść/chodzić/jechać/jeździć)",
+    "pronounInstr": "L10 · Z kim? Z czym? (ze mną, z nim, z nami…)",
+    "pronounAcc": "L14 · Biernik: kogo? co? (go, ją, ich, niego…)",
+    "instrumental": "Instrumental case (narzędnik: kim? czym?)",
+    "accusative": "Accusative case (biernik: kogo? co?)",
+    "genitive": "Genitive case (dopełniacz: kogo? czego?)"
+  },
+  "instrumental": {
+    "prompt": "Choose the correct instrumental form:"
+  },
+  "accusative": {
+    "prompt": "Choose the correct accusative form:"
+  },
+  "genitive": {
+    "prompt": "Choose the correct genitive form:"
+  },
+  "numbers": {
+    "prompt": "How do you say this number in Polish?"
+  },
+  "pastVerb": {
+    "prompt": "Choose the correct past form of '{{verb}}':"
+  },
+  "motion": {
+    "prompt": "Choose the right verb of motion (mind: now vs usually, on foot vs by vehicle):"
+  },
+  "pronounCase": {
+    "instr": "With whom? Pick the pronoun (z kim?):",
+    "acc": "Pick the accusative pronoun (kogo? co?):"
+  },
+  "conjugation": {
+    "prompt": "Choose the correct form:",
+    "persons": {
+      "ja": "I",
+      "ty": "you",
+      "on": "he / she / it",
+      "my": "we",
+      "wy": "you (pl.)",
+      "oni": "they"
+    }
+  },
+  "counting": {
+    "prompt": "Which form goes with this number? ({{meaning}})"
+  },
+  "register": {
+    "prompt": "Choose the correct translation:",
+    "formal": "Formal",
+    "informal": "Informal",
+    "wasFormal": "This phrase is formal (Pan / Pani)",
+    "wasInformal": "This phrase is informal (ty)"
+  },
+  "gender": {
+    "prompt": "Which one fits?",
+    "he": "he",
+    "she": "she",
+    "it": "it",
+    "correct": "Correct!",
+    "wrong": "Not quite",
+    "next": "Next"
+  },
+  "level": {
+    "back": "Back to levels",
+    "chooseTopic": "Choose a topic",
+    "comingSoon": "Coming soon",
+    "examples": "{{count}} examples"
+  },
+  "training": {
+    "back": "Back",
+    "showAnswer": "Show answer",
+    "knew": "I knew it",
+    "didntKnow": "Didn't know",
+    "progress": "{{current}} / {{total}}",
+    "learned": "Learned {{learned}} / {{total}}",
+    "answered": "Answered {{count}}",
+    "modeCount": "20 cards",
+    "modeInfinite": "∞ Infinite",
+    "empty": "No words for this topic yet."
+  },
+  "results": {
+    "title": "Session complete!",
+    "score": "You knew {{correct}} of {{total}}",
+    "retry": "Train again",
+    "home": "Back to levels"
+  }
+}

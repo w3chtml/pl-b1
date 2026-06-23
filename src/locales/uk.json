@@ -1,0 +1,130 @@
+{
+  "app": {
+    "title": "Вчити польську"
+  },
+  "header": {
+    "iSpeak": "Я розмовляю",
+    "toggleTheme": "Перемкнути світлу / темну тему",
+    "fontSize": "Розмір тексту",
+    "fontSmall": "Малий",
+    "fontBigger": "Більший",
+    "fontBiggest": "Найбільший",
+    "resetProgress": "Скинути прогрес"
+  },
+  "reset": {
+    "title": "Скинути прогрес?",
+    "body": "Це видалить весь прогрес вивчення лексики (які слова ви вивчили). Налаштування (тема, мова, розмір тексту) збережуться. Це не можна скасувати.",
+    "cancel": "Скасувати",
+    "confirm": "Скинути"
+  },
+  "home": {
+    "title": "Вчити польську",
+    "subtitle": "Оберіть рівень і почніть із тренування лексики.",
+    "chooseLevel": "Оберіть рівень",
+    "start": "Почати",
+    "wordCount": "{{count}} слів"
+  },
+  "levels": {
+    "A1": { "title": "Початковий", "desc": "Перші слова й фрази" },
+    "A2": { "title": "Елементарний", "desc": "Щоденні ситуації" },
+    "B1": { "title": "Середній", "desc": "Думки та сполучники" }
+  },
+  "topics": {
+    "vocabulary": "Тренування лексики",
+    "opisOsoby": "Опис людини (opis osoby)",
+    "gender": "Він / Вона / Воно (ten / ta / to)",
+    "countingYears": "Лічба років (rok / lata / lat)",
+    "introductions": "Мене звати… (формально / неформально)",
+    "numbers": "Числа (liczebniki)",
+    "conjugation": "Дієвідміна (-m / -sz)",
+    "conjugation2": "Дієвідміна (-ę / -isz)",
+    "conjugation3": "Дієвідміна (-ę / -esz)",
+    "pastBe": "L13 · Минулий час być (byłem, byłam…)",
+    "pastRead": "L13 · Минулий час czytać (czytałem, czytałam…)",
+    "pastHave": "L13 · Минулий час mieć (miałem, miałam…)",
+    "pastEat": "L13 · Минулий час jeść (jadłem, jadłam…)",
+    "pastGo": "L13 · Минулий час iść/pójść (szedłem, poszedłem…)",
+    "motion": "L14 · Дієслова руху (iść/chodzić/jechać/jeździć)",
+    "pronounInstr": "L10 · Z kim? Z czym? (ze mną, z nim, z nami…)",
+    "pronounAcc": "L14 · Знахідний: kogo? co? (go, ją, ich, niego…)",
+    "instrumental": "Орудний відмінок (narzędnik: kim? czym?)",
+    "accusative": "Знахідний відмінок (biernik: kogo? co?)",
+    "genitive": "Родовий відмінок (dopełniacz: kogo? czego?)"
+  },
+  "instrumental": {
+    "prompt": "Оберіть правильну форму (орудний відмінок):"
+  },
+  "accusative": {
+    "prompt": "Оберіть правильну форму (знахідний відмінок):"
+  },
+  "genitive": {
+    "prompt": "Оберіть правильну форму (родовий відмінок):"
+  },
+  "numbers": {
+    "prompt": "Як сказати це число польською?"
+  },
+  "pastVerb": {
+    "prompt": "Оберіть правильну форму минулого часу '{{verb}}':"
+  },
+  "motion": {
+    "prompt": "Оберіть правильне дієслово руху (зважте: зараз чи зазвичай, пішки чи транспортом):"
+  },
+  "pronounCase": {
+    "instr": "З ким? Оберіть займенник (z kim?):",
+    "acc": "Оберіть займенник у знахідному відмінку (kogo? co?):"
+  },
+  "conjugation": {
+    "prompt": "Оберіть правильну форму:",
+    "persons": {
+      "ja": "я",
+      "ty": "ти",
+      "on": "він / вона / воно",
+      "my": "ми",
+      "wy": "ви",
+      "oni": "вони"
+    }
+  },
+  "counting": {
+    "prompt": "Яка форма пасує до цього числа? ({{meaning}})"
+  },
+  "register": {
+    "prompt": "Оберіть правильний переклад:",
+    "formal": "Формально",
+    "informal": "Неформально",
+    "wasFormal": "Ця фраза формальна (Pan / Pani)",
+    "wasInformal": "Ця фраза неформальна (ty)"
+  },
+  "gender": {
+    "prompt": "Що підходить?",
+    "he": "він",
+    "she": "вона",
+    "it": "воно",
+    "correct": "Правильно!",
+    "wrong": "Не зовсім",
+    "next": "Далі"
+  },
+  "level": {
+    "back": "До рівнів",
+    "chooseTopic": "Оберіть тему",
+    "comingSoon": "Незабаром",
+    "examples": "{{count}} прикладів"
+  },
+  "training": {
+    "back": "Назад",
+    "showAnswer": "Показати відповідь",
+    "knew": "Знав",
+    "didntKnow": "Не знав",
+    "progress": "{{current}} / {{total}}",
+    "learned": "Вивчено {{learned}} / {{total}}",
+    "answered": "Відповіли {{count}}",
+    "modeCount": "20 карток",
+    "modeInfinite": "∞ Нескінченно",
+    "empty": "Для цієї теми поки немає слів."
+  },
+  "results": {
+    "title": "Сесію завершено!",
+    "score": "Ви знали {{correct}} з {{total}}",
+    "retry": "Тренувати знову",
+    "home": "До рівнів"
+  }
+}

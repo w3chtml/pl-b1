@@ -1,0 +1,47 @@
+[
+  { "subject": "On", "adjNom": "dobry", "adjInstr": "dobrym", "nounNom": "student", "nounInstr": "studentem", "translations": { "en": "He is a good student", "ru": "Он хороший студент", "uk": "Він добрий студент" } },
+  { "subject": "On", "adjNom": "wysoki", "adjInstr": "wysokim", "nounNom": "mężczyzna", "nounInstr": "mężczyzną", "translations": { "en": "He is a tall man", "ru": "Он высокий мужчина", "uk": "Він високий чоловік" } },
+  { "subject": "On", "adjNom": "dobry", "adjInstr": "dobrym", "nounNom": "lekarz", "nounInstr": "lekarzem", "translations": { "en": "He is a good doctor", "ru": "Он хороший врач", "uk": "Він добрий лікар" } },
+  { "subject": "On", "adjNom": "młody", "adjInstr": "młodym", "nounNom": "nauczyciel", "nounInstr": "nauczycielem", "translations": { "en": "He is a young teacher", "ru": "Он молодой учитель", "uk": "Він молодий учитель" } },
+  { "subject": "On", "adjNom": "miły", "adjInstr": "miłym", "nounNom": "chłopiec", "nounInstr": "chłopcem", "translations": { "en": "He is a nice boy", "ru": "Он милый мальчик", "uk": "Він милий хлопець" } },
+  { "subject": "On", "adjNom": "sławny", "adjInstr": "sławnym", "nounNom": "aktor", "nounInstr": "aktorem", "translations": { "en": "He is a famous actor", "ru": "Он известный актёр", "uk": "Він відомий актор" } },
+  { "subject": "On", "adjNom": "dobry", "adjInstr": "dobrym", "nounNom": "kolega", "nounInstr": "kolegą", "translations": { "en": "He is a good friend", "ru": "Он хороший друг", "uk": "Він добрий друг" } },
+  { "subject": "On", "adjNom": "mądry", "adjInstr": "mądrym", "nounNom": "inżynier", "nounInstr": "inżynierem", "translations": { "en": "He is a smart engineer", "ru": "Он умный инженер", "uk": "Він розумний інженер" } },
+  { "subject": "On", "adjNom": "stary", "adjInstr": "starym", "nounNom": "pan", "nounInstr": "panem", "translations": { "en": "He is an old man", "ru": "Он пожилой мужчина", "uk": "Він літній чоловік" } },
+  { "subject": "On", "adjNom": "polski", "adjInstr": "polskim", "nounNom": "pisarz", "nounInstr": "pisarzem", "translations": { "en": "He is a Polish writer", "ru": "Он польский писатель", "uk": "Він польський письменник" } },
+
+  { "subject": "Ona", "adjNom": "dobra", "adjInstr": "dobrą", "nounNom": "studentka", "nounInstr": "studentką", "translations": { "en": "She is a good student", "ru": "Она хорошая студентка", "uk": "Вона добра студентка" } },
+  { "subject": "Ona", "adjNom": "miła", "adjInstr": "miłą", "nounNom": "kobieta", "nounInstr": "kobietą", "translations": { "en": "She is a nice woman", "ru": "Она милая женщина", "uk": "Вона мила жінка" } },
+  { "subject": "Ona", "adjNom": "młoda", "adjInstr": "młodą", "nounNom": "nauczycielka", "nounInstr": "nauczycielką", "translations": { "en": "She is a young teacher", "ru": "Она молодая учительница", "uk": "Вона молода вчителька" } },
+  { "subject": "Ona", "adjNom": "dobra", "adjInstr": "dobrą", "nounNom": "lekarka", "nounInstr": "lekarką", "translations": { "en": "She is a good doctor", "ru": "Она хороший врач", "uk": "Вона добра лікарка" } },
+  { "subject": "Ona", "adjNom": "ładna", "adjInstr": "ładną", "nounNom": "dziewczyna", "nounInstr": "dziewczyną", "translations": { "en": "She is a pretty girl", "ru": "Она красивая девушка", "uk": "Вона гарна дівчина" } },
+  { "subject": "Ona", "adjNom": "sławna", "adjInstr": "sławną", "nounNom": "aktorka", "nounInstr": "aktorką", "translations": { "en": "She is a famous actress", "ru": "Она известная актриса", "uk": "Вона відома акторка" } },
+  { "subject": "Ona", "adjNom": "polska", "adjInstr": "polską", "nounNom": "pisarka", "nounInstr": "pisarką", "translations": { "en": "She is a Polish writer", "ru": "Она польская писательница", "uk": "Вона польська письменниця" } },
+  { "subject": "Ona", "adjNom": "dobra", "adjInstr": "dobrą", "nounNom": "matka", "nounInstr": "matką", "translations": { "en": "She is a good mother", "ru": "Она хорошая мать", "uk": "Вона добра мати" } },
+  { "subject": "Ona", "adjNom": "miła", "adjInstr": "miłą", "nounNom": "sąsiadka", "nounInstr": "sąsiadką", "translations": { "en": "She is a nice neighbour", "ru": "Она милая соседка", "uk": "Вона мила сусідка" } },
+  { "subject": "Ona", "adjNom": "dobra", "adjInstr": "dobrą", "nounNom": "koleżanka", "nounInstr": "koleżanką", "translations": { "en": "She is a good friend", "ru": "Она хорошая подруга", "uk": "Вона добра подруга" } },
+
+  { "subject": "Ono", "adjNom": "dobre", "adjInstr": "dobrym", "nounNom": "dziecko", "nounInstr": "dzieckiem", "translations": { "en": "It is a good child", "ru": "Оно хороший ребёнок", "uk": "Воно добра дитина" } },
+  { "subject": "Ono", "adjNom": "małe", "adjInstr": "małym", "nounNom": "dziecko", "nounInstr": "dzieckiem", "translations": { "en": "It is a small child", "ru": "Оно маленький ребёнок", "uk": "Воно мала дитина" } },
+  { "subject": "Ono", "adjNom": "grzeczne", "adjInstr": "grzecznym", "nounNom": "dziecko", "nounInstr": "dzieckiem", "translations": { "en": "It is a polite child", "ru": "Оно вежливый ребёнок", "uk": "Воно ввічлива дитина" } },
+  { "subject": "Ono", "adjNom": "wesołe", "adjInstr": "wesołym", "nounNom": "dziecko", "nounInstr": "dzieckiem", "translations": { "en": "It is a cheerful child", "ru": "Оно весёлый ребёнок", "uk": "Воно весела дитина" } },
+  { "subject": "Ono", "adjNom": "mądre", "adjInstr": "mądrym", "nounNom": "dziecko", "nounInstr": "dzieckiem", "translations": { "en": "It is a smart child", "ru": "Оно умный ребёнок", "uk": "Воно розумна дитина" } },
+
+  { "subject": "On", "adjNom": "sławny", "adjInstr": "sławnym", "nounNom": "sportowiec", "nounInstr": "sportowcem", "translations": { "en": "He is a famous athlete", "ru": "Он известный спортсмен", "uk": "Він відомий спортсмен" } },
+  { "subject": "On", "adjNom": "młody", "adjInstr": "młodym", "nounNom": "policjant", "nounInstr": "policjantem", "translations": { "en": "He is a young policeman", "ru": "Он молодой полицейский", "uk": "Він молодий поліцейський" } },
+  { "subject": "On", "adjNom": "dobry", "adjInstr": "dobrym", "nounNom": "kucharz", "nounInstr": "kucharzem", "translations": { "en": "He is a good cook", "ru": "Он хороший повар", "uk": "Він добрий кухар" } },
+  { "subject": "On", "adjNom": "dobry", "adjInstr": "dobrym", "nounNom": "uczeń", "nounInstr": "uczniem", "translations": { "en": "He is a good pupil", "ru": "Он хороший ученик", "uk": "Він добрий учень" } },
+  { "subject": "On", "adjNom": "miły", "adjInstr": "miłym", "nounNom": "sąsiad", "nounInstr": "sąsiadem", "translations": { "en": "He is a nice neighbour", "ru": "Он милый сосед", "uk": "Він милий сусід" } },
+  { "subject": "On", "adjNom": "znany", "adjInstr": "znanym", "nounNom": "muzyk", "nounInstr": "muzykiem", "translations": { "en": "He is a famous musician", "ru": "Он известный музыкант", "uk": "Він відомий музикант" } },
+
+  { "subject": "Ona", "adjNom": "dobra", "adjInstr": "dobrą", "nounNom": "kucharka", "nounInstr": "kucharką", "translations": { "en": "She is a good cook", "ru": "Она хороший повар", "uk": "Вона добра кухарка" } },
+  { "subject": "Ona", "adjNom": "miła", "adjInstr": "miłą", "nounNom": "pielęgniarka", "nounInstr": "pielęgniarką", "translations": { "en": "She is a nice nurse", "ru": "Она милая медсестра", "uk": "Вона мила медсестра" } },
+  { "subject": "Ona", "adjNom": "znana", "adjInstr": "znaną", "nounNom": "piosenkarka", "nounInstr": "piosenkarką", "translations": { "en": "She is a famous singer", "ru": "Она известная певица", "uk": "Вона відома співачка" } },
+  { "subject": "Ona", "adjNom": "dobra", "adjInstr": "dobrą", "nounNom": "prawniczka", "nounInstr": "prawniczką", "translations": { "en": "She is a good lawyer", "ru": "Она хороший юрист", "uk": "Вона добра юристка" } },
+  { "subject": "Ona", "adjNom": "wysoka", "adjInstr": "wysoką", "nounNom": "modelka", "nounInstr": "modelką", "translations": { "en": "She is a tall model", "ru": "Она высокая модель", "uk": "Вона висока модель" } },
+
+  { "subject": "Ono", "adjNom": "zdrowe", "adjInstr": "zdrowym", "nounNom": "dziecko", "nounInstr": "dzieckiem", "translations": { "en": "It is a healthy child", "ru": "Оно здоровый ребёнок", "uk": "Воно здорова дитина" } },
+  { "subject": "Ono", "adjNom": "spokojne", "adjInstr": "spokojnym", "nounNom": "dziecko", "nounInstr": "dzieckiem", "translations": { "en": "It is a calm child", "ru": "Оно спокойный ребёнок", "uk": "Воно спокійна дитина" } },
+  { "subject": "Ono", "adjNom": "ciekawe", "adjInstr": "ciekawym", "nounNom": "dziecko", "nounInstr": "dzieckiem", "translations": { "en": "It is a curious child", "ru": "Оно любопытный ребёнок", "uk": "Воно допитлива дитина" } },
+  { "subject": "Ono", "adjNom": "śliczne", "adjInstr": "ślicznym", "nounNom": "dziecko", "nounInstr": "dzieckiem", "translations": { "en": "It is a lovely child", "ru": "Оно прелестный ребёнок", "uk": "Воно чарівна дитина" } }
+]
