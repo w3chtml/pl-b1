@@ -47,9 +47,14 @@
     "motion": "L14 · Глаголы движения (iść/chodzić/jechać/jeździć)",
     "pronounInstr": "L10 · Z kim? Z czym? (ze mną, z nim, z nami…)",
     "pronounAcc": "L14 · Винительный: kogo? co? (go, ją, ich, niego…)",
+    "pronounDat": "L17 · Дательный: komu? czemu? (mi, ci, mu, jej, nam, wam, im)",
     "instrumental": "Творительный падеж (narzędnik: kim? czym?)",
     "accusative": "Винительный падеж (biernik: kogo? co?)",
-    "genitive": "Родительный падеж (dopełniacz: kogo? czego?)"
+    "genitive": "Родительный падеж (dopełniacz: kogo? czego?)",
+    "genitivePlural": "L15 · Родительный мн. ч.: dużo… (dopełniacz l. mnogiej)",
+    "shopping": "L15 · Покупки: числа + существительные (ile? 2/5 + …)",
+    "futureByc": "L16 · Будущее время być (będę, będziesz, będzie…)",
+    "locative": "L18 · Предложный падеж (miejscownik: o kim? o czym?)"
   },
   "instrumental": {
     "prompt": "Выберите правильную форму (творительный падеж):"
@@ -59,6 +64,18 @@
   },
   "genitive": {
     "prompt": "Выберите правильную форму (родительный падеж):"
+  },
+  "genitivePlural": {
+    "prompt": "Выберите правильную форму (родительный мн. ч., после «dużo»):"
+  },
+  "shopping": {
+    "prompt": "Выберите правильную форму (следите за числом: 2–4 или 5+):"
+  },
+  "futureByc": {
+    "prompt": "Выберите правильную форму будущего времени «być»:"
+  },
+  "locative": {
+    "prompt": "Выберите правильную форму (предложный падеж, после o / w / na):"
   },
   "numbers": {
     "prompt": "Как сказать это число по-польски?"
@@ -71,7 +88,8 @@
   },
   "pronounCase": {
     "instr": "С кем? Выберите местоимение (z kim?):",
-    "acc": "Выберите местоимение в винительном падеже (kogo? co?):"
+    "acc": "Выберите местоимение в винительном падеже (kogo? co?):",
+    "dat": "Выберите местоимение в дательном падеже (komu? czemu?):"
   },
   "conjugation": {
     "prompt": "Выберите правильную форму:",

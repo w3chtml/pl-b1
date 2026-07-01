@@ -155,6 +155,42 @@
     "pronounCase": "acc"
   },
   {
+    "id": "genitive-plural-a1",
+    "level": "A1",
+    "type": "genitiveplural",
+    "titleKey": "topics.genitivePlural",
+    "enabled": true
+  },
+  {
+    "id": "shopping-a1",
+    "level": "A1",
+    "type": "shopping",
+    "titleKey": "topics.shopping",
+    "enabled": true
+  },
+  {
+    "id": "future-byc-a1",
+    "level": "A1",
+    "type": "futurebyc",
+    "titleKey": "topics.futureByc",
+    "enabled": true
+  },
+  {
+    "id": "pronoun-dat-a1",
+    "level": "A1",
+    "type": "pronouncase",
+    "titleKey": "topics.pronounDat",
+    "enabled": true,
+    "pronounCase": "dat"
+  },
+  {
+    "id": "locative-a1",
+    "level": "A1",
+    "type": "locative",
+    "titleKey": "topics.locative",
+    "enabled": true
+  },
+  {
     "id": "vocab-a2",
     "level": "A2",
     "type": "vocabulary",

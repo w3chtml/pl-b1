@@ -47,9 +47,14 @@
     "motion": "L14 · Дієслова руху (iść/chodzić/jechać/jeździć)",
     "pronounInstr": "L10 · Z kim? Z czym? (ze mną, z nim, z nami…)",
     "pronounAcc": "L14 · Знахідний: kogo? co? (go, ją, ich, niego…)",
+    "pronounDat": "L17 · Давальний: komu? czemu? (mi, ci, mu, jej, nam, wam, im)",
     "instrumental": "Орудний відмінок (narzędnik: kim? czym?)",
     "accusative": "Знахідний відмінок (biernik: kogo? co?)",
-    "genitive": "Родовий відмінок (dopełniacz: kogo? czego?)"
+    "genitive": "Родовий відмінок (dopełniacz: kogo? czego?)",
+    "genitivePlural": "L15 · Родовий множини: dużo… (dopełniacz l. mnogiej)",
+    "shopping": "L15 · Покупки: числа + іменники (ile? 2/5 + …)",
+    "futureByc": "L16 · Майбутній час być (będę, będziesz, będzie…)",
+    "locative": "L18 · Місцевий відмінок (miejscownik: o kim? o czym?)"
   },
   "instrumental": {
     "prompt": "Оберіть правильну форму (орудний відмінок):"
@@ -59,6 +64,18 @@
   },
   "genitive": {
     "prompt": "Оберіть правильну форму (родовий відмінок):"
+  },
+  "genitivePlural": {
+    "prompt": "Оберіть правильну форму (родовий множини, після «dużo»):"
+  },
+  "shopping": {
+    "prompt": "Оберіть правильну форму (зважайте на число: 2–4 чи 5+):"
+  },
+  "futureByc": {
+    "prompt": "Оберіть правильну форму майбутнього часу «być»:"
+  },
+  "locative": {
+    "prompt": "Оберіть правильну форму (місцевий відмінок, після o / w / na):"
   },
   "numbers": {
     "prompt": "Як сказати це число польською?"
@@ -71,7 +88,8 @@
   },
   "pronounCase": {
     "instr": "З ким? Оберіть займенник (z kim?):",
-    "acc": "Оберіть займенник у знахідному відмінку (kogo? co?):"
+    "acc": "Оберіть займенник у знахідному відмінку (kogo? co?):",
+    "dat": "Оберіть займенник у давальному відмінку (komu? czemu?):"
   },
   "conjugation": {
     "prompt": "Оберіть правильну форму:",

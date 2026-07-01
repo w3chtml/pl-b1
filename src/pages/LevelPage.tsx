@@ -34,6 +34,14 @@ function exampleCount(topic: Topic, data: QuizData): number {
       return data.accusatives.length
     case 'genitive':
       return data.genitives.length
+    case 'genitiveplural':
+      return data.genitivePlurals.length
+    case 'locative':
+      return data.locatives.length
+    case 'shopping':
+      return data.shopping.length
+    case 'futurebyc':
+      return data.futureByc.length
     case 'pastverb':
       return data.pastVerbs.filter((p) => p.verb === topic.pastVerb).length
     case 'motion':

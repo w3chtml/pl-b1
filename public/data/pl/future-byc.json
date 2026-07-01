@@ -1,0 +1,33 @@
+[
+  { "verb": "być", "subjectLabel": "ja ♀", "sentence": "Ja nie ___ miała czasu.", "answer": "będę", "translations": { "en": "I won't have time.", "ru": "У меня не будет времени.", "uk": "Я не матиму часу." } },
+  { "verb": "być", "subjectLabel": "ja ♂", "sentence": "Jutro ___ pracował w domu.", "answer": "będę", "translations": { "en": "Tomorrow I'll be working at home.", "ru": "Завтра я буду работать дома.", "uk": "Завтра я працюватиму вдома." } },
+  { "verb": "być", "subjectLabel": "ja ♀", "sentence": "Latem ___ odpoczywać nad morzem.", "answer": "będę", "translations": { "en": "In summer I'll be resting at the seaside.", "ru": "Летом я буду отдыхать на море.", "uk": "Влітку я відпочиватиму на морі." } },
+  { "verb": "być", "subjectLabel": "ja ♂", "sentence": "Wieczorem ___ uczył się polskiego.", "answer": "będę", "translations": { "en": "In the evening I'll be studying Polish.", "ru": "Вечером я буду учить польский.", "uk": "Увечері я вчитиму польську." } },
+
+  { "verb": "być", "subjectLabel": "ty ♀", "sentence": "Czy ___ jadła kolację?", "answer": "będziesz", "translations": { "en": "Will you be eating dinner?", "ru": "Ты будешь ужинать?", "uk": "Ти будеш вечеряти?" } },
+  { "verb": "być", "subjectLabel": "ty ♂", "sentence": "Kiedy ___ gotowy?", "answer": "będziesz", "translations": { "en": "When will you be ready?", "ru": "Когда ты будешь готов?", "uk": "Коли ти будеш готовий?" } },
+  { "verb": "być", "subjectLabel": "ty ♀", "sentence": "___ zadowolona z pracy.", "answer": "będziesz", "translations": { "en": "You'll be happy with the job.", "ru": "Ты будешь довольна работой.", "uk": "Ти будеш задоволена роботою." } },
+  { "verb": "być", "subjectLabel": "ty ♂", "sentence": "Czy ___ pił kawę?", "answer": "będziesz", "translations": { "en": "Will you be drinking coffee?", "ru": "Ты будешь пить кофе?", "uk": "Ти будеш пити каву?" } },
+
+  { "verb": "być", "subjectLabel": "on", "sentence": "On nie ___ tego robił.", "answer": "będzie", "translations": { "en": "He won't be doing this.", "ru": "Он не будет этого делать.", "uk": "Він не робитиме цього." } },
+  { "verb": "być", "subjectLabel": "ona", "sentence": "Ona ___ czekać na was.", "answer": "będzie", "translations": { "en": "She will be waiting for you.", "ru": "Она будет ждать вас.", "uk": "Вона чекатиме на вас." } },
+  { "verb": "być", "subjectLabel": "ono", "sentence": "Ono ___ jadło teraz czy potem?", "answer": "będzie", "translations": { "en": "Will it be eating now or later?", "ru": "Оно будет есть сейчас или потом?", "uk": "Воно їстиме зараз чи потім?" } },
+  { "verb": "być", "subjectLabel": "on", "sentence": "Mój syn ___ studiował w Krakowie.", "answer": "będzie", "translations": { "en": "My son will be studying in Kraków.", "ru": "Мой сын будет учиться в Кракове.", "uk": "Мій син навчатиметься в Кракові." } },
+  { "verb": "być", "subjectLabel": "ona", "sentence": "Moja siostra ___ lekarką.", "answer": "będzie", "translations": { "en": "My sister will be a doctor.", "ru": "Моя сестра будет врачом.", "uk": "Моя сестра буде лікаркою." } },
+  { "verb": "być", "subjectLabel": "ono", "sentence": "To dziecko ___ grzeczne.", "answer": "będzie", "translations": { "en": "This child will be polite.", "ru": "Этот ребёнок будет послушным.", "uk": "Ця дитина буде чемною." } },
+  { "verb": "być", "subjectLabel": "on", "sentence": "Pan Nowak ___ naszym nauczycielem.", "answer": "będzie", "translations": { "en": "Mr Nowak will be our teacher.", "ru": "Господин Новак будет нашим учителем.", "uk": "Пан Новак буде нашим учителем." } },
+
+  { "verb": "być", "subjectLabel": "my ♂", "sentence": "Jutro ___ oglądać film.", "answer": "będziemy", "translations": { "en": "Tomorrow we'll be watching a film.", "ru": "Завтра мы будем смотреть фильм.", "uk": "Завтра ми дивитимемося фільм." } },
+  { "verb": "być", "subjectLabel": "my ♀", "sentence": "___ razem gotować obiad.", "answer": "będziemy", "translations": { "en": "We'll be cooking dinner together.", "ru": "Мы будем вместе готовить обед.", "uk": "Ми разом готуватимемо обід." } },
+  { "verb": "być", "subjectLabel": "my ♂", "sentence": "___ szczęśliwi.", "answer": "będziemy", "translations": { "en": "We will be happy.", "ru": "Мы будем счастливы.", "uk": "Ми будемо щасливі." } },
+  { "verb": "być", "subjectLabel": "my ♀", "sentence": "___ czytać książki cały wieczór.", "answer": "będziemy", "translations": { "en": "We'll be reading books all evening.", "ru": "Мы будем читать книги весь вечер.", "uk": "Ми читатимемо книжки цілий вечір." } },
+
+  { "verb": "być", "subjectLabel": "wy ♂", "sentence": "Czy ___ mieli czas?", "answer": "będziecie", "translations": { "en": "Will you (all) have time?", "ru": "У вас будет время?", "uk": "Чи матимете ви час?" } },
+  { "verb": "być", "subjectLabel": "wy ♀", "sentence": "Gdzie ___ pracować?", "answer": "będziecie", "translations": { "en": "Where will you (all) be working?", "ru": "Где вы будете работать?", "uk": "Де ви працюватимете?" } },
+  { "verb": "być", "subjectLabel": "wy ♂", "sentence": "___ mieszkać w nowym domu.", "answer": "będziecie", "translations": { "en": "You (all) will be living in a new house.", "ru": "Вы будете жить в новом доме.", "uk": "Ви житимете в новому будинку." } },
+
+  { "verb": "być", "subjectLabel": "oni", "sentence": "Oni ___ czekać na dworcu.", "answer": "będą", "translations": { "en": "They will be waiting at the station.", "ru": "Они будут ждать на вокзале.", "uk": "Вони чекатимуть на вокзалі." } },
+  { "verb": "być", "subjectLabel": "one", "sentence": "One ___ tańczyć całą noc.", "answer": "będą", "translations": { "en": "They (women) will be dancing all night.", "ru": "Они будут танцевать всю ночь.", "uk": "Вони танцюватимуть цілу ніч." } },
+  { "verb": "być", "subjectLabel": "oni", "sentence": "Oni ___ w domu wieczorem.", "answer": "będą", "translations": { "en": "They will be at home in the evening.", "ru": "Они будут дома вечером.", "uk": "Вони будуть удома ввечері." } },
+  { "verb": "być", "subjectLabel": "oni", "sentence": "Studenci ___ zdawać egzamin.", "answer": "będą", "translations": { "en": "The students will be taking an exam.", "ru": "Студенты будут сдавать экзамен.", "uk": "Студенти складатимуть іспит." } }
+]

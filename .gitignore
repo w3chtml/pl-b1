@@ -12,6 +12,9 @@ dist-ssr
 # Source PDFs and extraction artifacts — copyrighted; never commit/publish
 data-pdfs/
 
+# Claude Code local settings
+.claude/settings.local.json
+
 # Editor
 .vscode/*
 !.vscode/extensions.json

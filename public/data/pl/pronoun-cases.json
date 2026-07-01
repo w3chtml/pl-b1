@@ -35,5 +35,25 @@
   { "case": "acc", "label": "ty", "sentence": "Czekam na ___.", "answer": "ciebie", "translations": { "en": "I'm waiting for you.", "ru": "Я жду тебя.", "uk": "Я чекаю на тебе." } },
   { "case": "acc", "label": "my", "sentence": "Oni czekają na ___.", "answer": "nas", "translations": { "en": "They're waiting for us.", "ru": "Они ждут нас.", "uk": "Вони чекають на нас." } },
   { "case": "acc", "label": "wy", "sentence": "Pytam o ___.", "answer": "was", "translations": { "en": "I ask about you.", "ru": "Я спрашиваю о вас.", "uk": "Я питаю про вас." } },
-  { "case": "acc", "label": "one", "sentence": "Patrzę na ___ (dziewczyny).", "answer": "nie", "translations": { "en": "I look at them (the girls).", "ru": "Я смотрю на них (девушек).", "uk": "Я дивлюся на них (дівчат)." } }
+  { "case": "acc", "label": "one", "sentence": "Patrzę na ___ (dziewczyny).", "answer": "nie", "translations": { "en": "I look at them (the girls).", "ru": "Я смотрю на них (девушек).", "uk": "Я дивлюся на них (дівчат)." } },
+
+  { "case": "dat", "label": "ja", "sentence": "Daj ___ tę książkę.", "answer": "mi", "translations": { "en": "Give me that book.", "ru": "Дай мне эту книгу.", "uk": "Дай мені цю книжку." } },
+  { "case": "dat", "label": "ja", "sentence": "Czy możesz ___ pomóc?", "answer": "mi", "translations": { "en": "Can you help me?", "ru": "Ты можешь мне помочь?", "uk": "Чи можеш ти мені допомогти?" } },
+  { "case": "dat", "label": "ja", "sentence": "Ten sweter ___ się podoba.", "answer": "mi", "translations": { "en": "I like this sweater.", "ru": "Мне нравится этот свитер.", "uk": "Мені подобається цей светр." } },
+  { "case": "dat", "label": "ty", "sentence": "Pokażę ___ moje zdjęcia.", "answer": "ci", "translations": { "en": "I'll show you my photos.", "ru": "Я покажу тебе свои фотографии.", "uk": "Я покажу тобі свої світлини." } },
+  { "case": "dat", "label": "ty", "sentence": "Kupię ___ prezent.", "answer": "ci", "translations": { "en": "I'll buy you a present.", "ru": "Я куплю тебе подарок.", "uk": "Я куплю тобі подарунок." } },
+  { "case": "dat", "label": "ty", "sentence": "Dziękuję ___ za pomoc.", "answer": "ci", "translations": { "en": "Thank you for the help.", "ru": "Спасибо тебе за помощь.", "uk": "Дякую тобі за допомогу." } },
+  { "case": "dat", "label": "on", "sentence": "Powiedziałem ___ prawdę.", "answer": "mu", "translations": { "en": "I told him the truth.", "ru": "Я сказал ему правду.", "uk": "Я сказав йому правду." } },
+  { "case": "dat", "label": "on", "sentence": "Pomagam ___ w pracy.", "answer": "mu", "translations": { "en": "I help him at work.", "ru": "Я помогаю ему на работе.", "uk": "Я допомагаю йому на роботі." } },
+  { "case": "dat", "label": "ono", "sentence": "Dziecko płacze — daj ___ zabawkę.", "answer": "mu", "translations": { "en": "The child is crying — give it a toy.", "ru": "Ребёнок плачет — дай ему игрушку.", "uk": "Дитина плаче — дай їй іграшку." } },
+  { "case": "dat", "label": "ona", "sentence": "Kupiłem ___ kwiaty.", "answer": "jej", "translations": { "en": "I bought her flowers.", "ru": "Я купил ей цветы.", "uk": "Я купив їй квіти." } },
+  { "case": "dat", "label": "ona", "sentence": "Pokazuję ___ miasto.", "answer": "jej", "translations": { "en": "I'm showing her the city.", "ru": "Я показываю ей город.", "uk": "Я показую їй місто." } },
+  { "case": "dat", "label": "ona", "sentence": "Ta sukienka ___ się podoba.", "answer": "jej", "translations": { "en": "She likes this dress.", "ru": "Ей нравится это платье.", "uk": "Їй подобається ця сукня." } },
+  { "case": "dat", "label": "my", "sentence": "Nauczyciel ___ tłumaczy gramatykę.", "answer": "nam", "translations": { "en": "The teacher explains grammar to us.", "ru": "Учитель объясняет нам грамматику.", "uk": "Учитель пояснює нам граматику." } },
+  { "case": "dat", "label": "my", "sentence": "Pomóż ___, proszę.", "answer": "nam", "translations": { "en": "Help us, please.", "ru": "Помоги нам, пожалуйста.", "uk": "Допоможи нам, будь ласка." } },
+  { "case": "dat", "label": "wy", "sentence": "Dam ___ znać jutro.", "answer": "wam", "translations": { "en": "I'll let you know tomorrow.", "ru": "Я дам вам знать завтра.", "uk": "Я дам вам знати завтра." } },
+  { "case": "dat", "label": "wy", "sentence": "Życzę ___ wszystkiego dobrego.", "answer": "wam", "translations": { "en": "I wish you all the best.", "ru": "Желаю вам всего хорошего.", "uk": "Бажаю вам усього найкращого." } },
+  { "case": "dat", "label": "oni", "sentence": "Kupuję ___ bilety.", "answer": "im", "translations": { "en": "I'm buying them tickets.", "ru": "Я покупаю им билеты.", "uk": "Я купую їм квитки." } },
+  { "case": "dat", "label": "oni", "sentence": "Powiedz ___ o spotkaniu.", "answer": "im", "translations": { "en": "Tell them about the meeting.", "ru": "Скажи им о встрече.", "uk": "Скажи їм про зустріч." } },
+  { "case": "dat", "label": "one", "sentence": "Te dziewczyny są głodne — daj ___ jeść.", "answer": "im", "translations": { "en": "Those girls are hungry — give them (something) to eat.", "ru": "Эти девушки голодные — дай им поесть.", "uk": "Ці дівчата голодні — дай їм поїсти." } }
 ]

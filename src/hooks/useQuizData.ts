@@ -2,13 +2,17 @@ import { useEffect, useState } from 'react'
 import type {
   AccusativeItem,
   Countable,
+  FutureBycItem,
   GenitiveItem,
+  GenitivePluralItem,
   InstrumentalItem,
   Level,
+  LocativeItem,
   MotionItem,
   NumberWord,
   PastVerbItem,
   PronounCaseItem,
+  ShoppingItem,
   Topic,
   Verb,
   VocabularyItem,
@@ -34,7 +38,11 @@ export interface QuizData {
   instrumentals: InstrumentalItem[]
   accusatives: AccusativeItem[]
   genitives: GenitiveItem[]
+  genitivePlurals: GenitivePluralItem[]
+  locatives: LocativeItem[]
+  shopping: ShoppingItem[]
   pastVerbs: PastVerbItem[]
+  futureByc: FutureBycItem[]
   motion: MotionItem[]
   pronounCases: PronounCaseItem[]
 }
@@ -55,7 +63,11 @@ export function useQuizData() {
       fetchJson<InstrumentalItem[]>('instrumental.json'),
       fetchJson<AccusativeItem[]>('accusative.json'),
       fetchJson<GenitiveItem[]>('genitive.json'),
+      fetchJson<GenitivePluralItem[]>('genitive-plural.json'),
+      fetchJson<LocativeItem[]>('locative.json'),
+      fetchJson<ShoppingItem[]>('shopping.json'),
       fetchJson<PastVerbItem[]>('past-verbs.json'),
+      fetchJson<FutureBycItem[]>('future-byc.json'),
       fetchJson<MotionItem[]>('motion-verbs.json'),
       fetchJson<PronounCaseItem[]>('pronoun-cases.json'),
     ])
@@ -70,7 +82,11 @@ export function useQuizData() {
           instrumentals,
           accusatives,
           genitives,
+          genitivePlurals,
+          locatives,
+          shopping,
           pastVerbs,
+          futureByc,
           motion,
           pronounCases,
         ]) => {
@@ -85,7 +101,11 @@ export function useQuizData() {
             instrumentals,
             accusatives,
             genitives,
+            genitivePlurals,
+            locatives,
+            shopping,
             pastVerbs,
+            futureByc,
             motion,
             pronounCases,
           })

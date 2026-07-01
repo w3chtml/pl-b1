@@ -48,7 +48,11 @@ export interface Topic {
     | 'instrumental'
     | 'accusative'
     | 'genitive'
+    | 'genitiveplural'
+    | 'locative'
+    | 'shopping'
     | 'pastverb'
+    | 'futurebyc'
     | 'motion'
     | 'pronouncase'
   titleKey: string // i18n key, e.g. "topics.vocabulary"
@@ -105,6 +109,37 @@ export interface GenitiveItem {
   translations: Partial<Record<NativeLanguage, string>>
 }
 
+/** A "{frame} dużo [adjective noun]" example for the genitive-PLURAL quiz
+ *  (dopełniacz liczby mnogiej), framed by a quantifier like "dużo" (many).
+ *  Same shape as GenitiveItem, but `*Nom` hold the singular dictionary form
+ *  and `*Gen` the genitive-plural form. Covers all three genders. */
+export type GenitivePluralItem = GenitiveItem
+
+/** A "{frame} [adjective noun]" example for the locative-case quiz (miejscownik:
+ *  o kim? o czym?), framed by a preposition (o / w / na / po). All genders soften
+ *  in the locative. Stored in nominative and locative so options differ only in
+ *  endings. */
+export interface LocativeItem {
+  frame: string // Myślę o / Byłem w / Mieszkam na
+  adjNom: string
+  adjLoc: string
+  nounNom: string
+  nounLoc: string
+  translations: Partial<Record<NativeLanguage, string>>
+}
+
+/** A shopping "quantity + noun (+ adjective)" counting exercise. The Polish
+ *  count form depends on the number (2–4 → nominative plural, 5+ → genitive
+ *  plural) and on measure words (karton/butelka/kg + genitive). `prompt` shows
+ *  the dictionary pieces (e.g. "5 + jogurt + owocowy"); `answer` is the correct
+ *  phrase and `distractors` are wrong count forms. */
+export interface ShoppingItem {
+  prompt: string
+  answer: string
+  distractors: string[]
+  translations: Partial<Record<NativeLanguage, string>>
+}
+
 /** A past-tense sentence with a blank — pick the verb form matching the
  *  subject's person/gender/number (byłem/była/czytaliśmy…). Distractors are
  *  drawn from the other past forms of the same `verb`. */
@@ -115,6 +150,11 @@ export interface PastVerbItem {
   answer: string
   translations: Partial<Record<NativeLanguage, string>>
 }
+
+/** A future-tense sentence for the compound future of być — pick the auxiliary
+ *  (będę/będziesz/będzie/będziemy/będziecie/będą) matching the subject. Same
+ *  shape as PastVerbItem; distractors are the other future forms of być. */
+export type FutureBycItem = PastVerbItem
 
 /** A present-tense verbs-of-motion sentence. The 4 verbs (iść/chodzić/jechać/
  *  jeździć) are conjugated for `person`; the time + mode cues in the sentence

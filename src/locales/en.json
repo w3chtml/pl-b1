@@ -47,9 +47,14 @@
     "motion": "L14 · Verbs of motion (iść/chodzić/jechać/jeździć)",
     "pronounInstr": "L10 · Z kim? Z czym? (ze mną, z nim, z nami…)",
     "pronounAcc": "L14 · Biernik: kogo? co? (go, ją, ich, niego…)",
+    "pronounDat": "L17 · Celownik: komu? czemu? (mi, ci, mu, jej, nam, wam, im)",
     "instrumental": "Instrumental case (narzędnik: kim? czym?)",
     "accusative": "Accusative case (biernik: kogo? co?)",
-    "genitive": "Genitive case (dopełniacz: kogo? czego?)"
+    "genitive": "Genitive case (dopełniacz: kogo? czego?)",
+    "genitivePlural": "L15 · Genitive plural: dużo… (dopełniacz l. mnogiej)",
+    "shopping": "L15 · Shopping: numbers + nouns (ile? 2/5 + …)",
+    "futureByc": "L16 · Future of być (będę, będziesz, będzie…)",
+    "locative": "L18 · Locative case (miejscownik: o kim? o czym?)"
   },
   "instrumental": {
     "prompt": "Choose the correct instrumental form:"
@@ -59,6 +64,18 @@
   },
   "genitive": {
     "prompt": "Choose the correct genitive form:"
+  },
+  "genitivePlural": {
+    "prompt": "Choose the correct genitive plural form (after 'dużo'):"
+  },
+  "shopping": {
+    "prompt": "Choose the correct form (mind the number: 2–4 vs 5+):"
+  },
+  "futureByc": {
+    "prompt": "Choose the correct future form of 'być':"
+  },
+  "locative": {
+    "prompt": "Choose the correct locative form (after o / w / na):"
   },
   "numbers": {
     "prompt": "How do you say this number in Polish?"
@@ -71,7 +88,8 @@
   },
   "pronounCase": {
     "instr": "With whom? Pick the pronoun (z kim?):",
-    "acc": "Pick the accusative pronoun (kogo? co?):"
+    "acc": "Pick the accusative pronoun (kogo? co?):",
+    "dat": "Pick the dative pronoun (komu? czemu?):"
   },
   "conjugation": {
     "prompt": "Choose the correct form:",

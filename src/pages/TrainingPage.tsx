@@ -56,6 +56,18 @@ const AccusativeQuiz = lazy(() =>
 const GenitiveQuiz = lazy(() =>
   import('./GenitiveQuiz').then((m) => ({ default: m.GenitiveQuiz })),
 )
+const GenitivePluralQuiz = lazy(() =>
+  import('./GenitivePluralQuiz').then((m) => ({ default: m.GenitivePluralQuiz })),
+)
+const LocativeQuiz = lazy(() =>
+  import('./LocativeQuiz').then((m) => ({ default: m.LocativeQuiz })),
+)
+const ShoppingQuiz = lazy(() =>
+  import('./ShoppingQuiz').then((m) => ({ default: m.ShoppingQuiz })),
+)
+const FutureBycQuiz = lazy(() =>
+  import('./FutureBycQuiz').then((m) => ({ default: m.FutureBycQuiz })),
+)
 const PastVerbQuiz = lazy(() =>
   import('./PastVerbQuiz').then((m) => ({ default: m.PastVerbQuiz })),
 )
@@ -77,7 +89,11 @@ const SPECIAL_QUIZZES: Partial<Record<Topic['type'], React.LazyExoticComponent<(
   instrumental: InstrumentalQuiz,
   accusative: AccusativeQuiz,
   genitive: GenitiveQuiz,
+  genitiveplural: GenitivePluralQuiz,
+  locative: LocativeQuiz,
+  shopping: ShoppingQuiz,
   pastverb: PastVerbQuiz,
+  futurebyc: FutureBycQuiz,
   motion: MotionVerbQuiz,
   pronouncase: PronounCaseQuiz,
 }
