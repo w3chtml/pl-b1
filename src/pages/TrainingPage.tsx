@@ -68,6 +68,9 @@ const ShoppingQuiz = lazy(() =>
 const FutureBycQuiz = lazy(() =>
   import('./FutureBycQuiz').then((m) => ({ default: m.FutureBycQuiz })),
 )
+const PrepositionQuiz = lazy(() =>
+  import('./PrepositionQuiz').then((m) => ({ default: m.PrepositionQuiz })),
+)
 const PastVerbQuiz = lazy(() =>
   import('./PastVerbQuiz').then((m) => ({ default: m.PastVerbQuiz })),
 )
@@ -94,6 +97,7 @@ const SPECIAL_QUIZZES: Partial<Record<Topic['type'], React.LazyExoticComponent<(
   shopping: ShoppingQuiz,
   pastverb: PastVerbQuiz,
   futurebyc: FutureBycQuiz,
+  preposition: PrepositionQuiz,
   motion: MotionVerbQuiz,
   pronouncase: PronounCaseQuiz,
 }

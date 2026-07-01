@@ -54,7 +54,8 @@
     "genitivePlural": "L15 · Genitive plural: dużo… (dopełniacz l. mnogiej)",
     "shopping": "L15 · Shopping: numbers + nouns (ile? 2/5 + …)",
     "futureByc": "L16 · Future of być (będę, będziesz, będzie…)",
-    "locative": "L18 · Locative case (miejscownik: o kim? o czym?)"
+    "locative": "L18 · Locative case (miejscownik: o kim? o czym?)",
+    "prepositions": "L19 · Prepositions of place (na, w, pod, nad, obok…)"
   },
   "instrumental": {
     "prompt": "Choose the correct instrumental form:"
@@ -76,6 +77,10 @@
   },
   "locative": {
     "prompt": "Choose the correct locative form (after o / w / na):"
+  },
+  "preposition": {
+    "prompt": "Choose the correct preposition of place:",
+    "showHint": "Show hint"
   },
   "numbers": {
     "prompt": "How do you say this number in Polish?"

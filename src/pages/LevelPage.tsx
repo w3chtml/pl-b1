@@ -48,6 +48,8 @@ function exampleCount(topic: Topic, data: QuizData): number {
       return data.motion.length
     case 'pronouncase':
       return data.pronounCases.filter((p) => p.case === topic.pronounCase).length
+    case 'preposition':
+      return data.prepositions.length
     case 'conjugation':
       return (
         data.verbs.filter((v) => !topic.verbGroup || v.group === topic.verbGroup).length * 6

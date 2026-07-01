@@ -11,6 +11,7 @@ import type {
   MotionItem,
   NumberWord,
   PastVerbItem,
+  PrepositionItem,
   PronounCaseItem,
   ShoppingItem,
   Topic,
@@ -45,6 +46,7 @@ export interface QuizData {
   futureByc: FutureBycItem[]
   motion: MotionItem[]
   pronounCases: PronounCaseItem[]
+  prepositions: PrepositionItem[]
 }
 
 export function useQuizData() {
@@ -70,6 +72,7 @@ export function useQuizData() {
       fetchJson<FutureBycItem[]>('future-byc.json'),
       fetchJson<MotionItem[]>('motion-verbs.json'),
       fetchJson<PronounCaseItem[]>('pronoun-cases.json'),
+      fetchJson<PrepositionItem[]>('prepositions.json'),
     ])
       .then(
         ([
@@ -89,6 +92,7 @@ export function useQuizData() {
           futureByc,
           motion,
           pronounCases,
+          prepositions,
         ]) => {
           if (cancelled) return
           setData({
@@ -108,6 +112,7 @@ export function useQuizData() {
             futureByc,
             motion,
             pronounCases,
+            prepositions,
           })
         },
       )

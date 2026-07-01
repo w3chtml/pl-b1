@@ -191,6 +191,13 @@
     "enabled": true
   },
   {
+    "id": "prepositions-a1",
+    "level": "A1",
+    "type": "preposition",
+    "titleKey": "topics.prepositions",
+    "enabled": true
+  },
+  {
     "id": "vocab-a2",
     "level": "A2",
     "type": "vocabulary",

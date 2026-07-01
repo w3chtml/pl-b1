@@ -54,7 +54,8 @@
     "genitivePlural": "L15 · Родительный мн. ч.: dużo… (dopełniacz l. mnogiej)",
     "shopping": "L15 · Покупки: числа + существительные (ile? 2/5 + …)",
     "futureByc": "L16 · Будущее время być (będę, będziesz, będzie…)",
-    "locative": "L18 · Предложный падеж (miejscownik: o kim? o czym?)"
+    "locative": "L18 · Предложный падеж (miejscownik: o kim? o czym?)",
+    "prepositions": "L19 · Предлоги места (na, w, pod, nad, obok…)"
   },
   "instrumental": {
     "prompt": "Выберите правильную форму (творительный падеж):"
@@ -76,6 +77,10 @@
   },
   "locative": {
     "prompt": "Выберите правильную форму (предложный падеж, после o / w / na):"
+  },
+  "preposition": {
+    "prompt": "Выберите правильный предлог места:",
+    "showHint": "Показать подсказку"
   },
   "numbers": {
     "prompt": "Как сказать это число по-польски?"

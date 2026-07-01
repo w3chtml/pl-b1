@@ -54,7 +54,8 @@
     "genitivePlural": "L15 · Родовий множини: dużo… (dopełniacz l. mnogiej)",
     "shopping": "L15 · Покупки: числа + іменники (ile? 2/5 + …)",
     "futureByc": "L16 · Майбутній час być (będę, będziesz, będzie…)",
-    "locative": "L18 · Місцевий відмінок (miejscownik: o kim? o czym?)"
+    "locative": "L18 · Місцевий відмінок (miejscownik: o kim? o czym?)",
+    "prepositions": "L19 · Прийменники місця (na, w, pod, nad, obok…)"
   },
   "instrumental": {
     "prompt": "Оберіть правильну форму (орудний відмінок):"
@@ -76,6 +77,10 @@
   },
   "locative": {
     "prompt": "Оберіть правильну форму (місцевий відмінок, після o / w / na):"
+  },
+  "preposition": {
+    "prompt": "Оберіть правильний прийменник місця:",
+    "showHint": "Показати підказку"
   },
   "numbers": {
     "prompt": "Як сказати це число польською?"

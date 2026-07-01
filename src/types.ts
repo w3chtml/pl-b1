@@ -53,6 +53,7 @@ export interface Topic {
     | 'shopping'
     | 'pastverb'
     | 'futurebyc'
+    | 'preposition'
     | 'motion'
     | 'pronouncase'
   titleKey: string // i18n key, e.g. "topics.vocabulary"
@@ -155,6 +156,16 @@ export interface PastVerbItem {
  *  (będę/będziesz/będzie/będziemy/będziecie/będą) matching the subject. Same
  *  shape as PastVerbItem; distractors are the other future forms of być. */
 export type FutureBycItem = PastVerbItem
+
+/** A "where is it?" sentence with a blank — pick the preposition of place
+ *  (na/w/przy/po/obok/koło/pod/nad/przed/za/między…) matching the meaning. The
+ *  translated sentence is shown as a cue since several prepositions are
+ *  grammatical; distractors are the other prepositions. */
+export interface PrepositionItem {
+  sentence: string // contains "___"
+  answer: string
+  translations: Partial<Record<NativeLanguage, string>>
+}
 
 /** A present-tense verbs-of-motion sentence. The 4 verbs (iść/chodzić/jechać/
  *  jeździć) are conjugated for `person`; the time + mode cues in the sentence
