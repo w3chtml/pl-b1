@@ -1,6 +1,6 @@
 import type { NativeLanguage } from './i18n'
 
-export type LevelId = 'A1' | 'A2' | 'B1'
+export type LevelId = 'A1' | 'A1TEST' | 'A2' | 'B1'
 
 export type PartOfSpeech =
   | 'noun'
@@ -54,6 +54,8 @@ export interface Topic {
     | 'pastverb'
     | 'futurebyc'
     | 'preposition'
+    | 'year'
+    | 'exam'
     | 'motion'
     | 'pronouncase'
   titleKey: string // i18n key, e.g. "topics.vocabulary"
@@ -68,6 +70,27 @@ export interface Topic {
     pos?: PartOfSpeech
     category?: string
   }
+}
+
+/** One multiple-choice question in the big A1 exam. `prompt` is shown (often a
+ *  sentence with a blank + a hint in parentheses); `answer` is correct and
+ *  `distractors` are the wrong choices. Covers all A1 grammar from the workbook. */
+export interface ExamItem {
+  prompt: string
+  answer: string
+  distractors: string[]
+  translations: Partial<Record<NativeLanguage, string>>
+}
+
+/** A year and its Polish ordinal name in three cases, for the years quiz.
+ *  `nom` = how the year is written/said; `loc` = "w którym roku?" (…-ym roku);
+ *  `gen` = "kiedy?" (…-ego roku). The quiz drills the endings by offering the
+ *  same year in all three cases as options. */
+export interface YearItem {
+  year: number
+  nom: string
+  loc: string
+  gen: string
 }
 
 /** A number and its Polish word, for the numbers quiz. */

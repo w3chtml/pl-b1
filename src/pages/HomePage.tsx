@@ -40,11 +40,13 @@ export function HomePage() {
               <Card key={level.id} shadow="sm" padding="lg" radius="md" withBorder>
                 <Group justify="space-between" mb="xs">
                   <Badge size="lg" color="red" variant="filled">
-                    {level.id}
+                    {t(`levels.${level.id}.badge`, { defaultValue: level.id })}
                   </Badge>
-                  <Text size="sm" c="dimmed">
-                    {t('home.wordCount', { count })}
-                  </Text>
+                  {count > 0 && (
+                    <Text size="sm" c="dimmed">
+                      {t('home.wordCount', { count })}
+                    </Text>
+                  )}
                 </Group>
                 <Title order={3}>{t(`levels.${level.id}.title`)}</Title>
                 <Text c="dimmed" size="sm" mt={4} mb="md">

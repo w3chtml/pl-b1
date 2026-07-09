@@ -27,9 +27,11 @@
   "levels": {
     "A1": { "title": "Beginner", "desc": "First words & everyday phrases" },
     "A2": { "title": "Elementary", "desc": "Everyday situations" },
-    "B1": { "title": "Intermediate", "desc": "Opinions & connectors" }
+    "B1": { "title": "Intermediate", "desc": "Opinions & connectors" },
+    "A1TEST": { "title": "A1 Test", "desc": "Big exam — all A1 grammar & vocab", "badge": "A1 ✓" }
   },
   "topics": {
+    "examA1": "Big A1 exam (all topics)",
     "vocabulary": "Vocabulary training",
     "opisOsoby": "Describing a person (opis osoby)",
     "gender": "He / She / It (ten / ta / to)",
@@ -55,16 +57,17 @@
     "shopping": "L15 · Shopping: numbers + nouns (ile? 2/5 + …)",
     "futureByc": "L16 · Future of być (będę, będziesz, będzie…)",
     "locative": "L18 · Locative case (miejscownik: o kim? o czym?)",
-    "prepositions": "L19 · Prepositions of place (na, w, pod, nad, obok…)"
+    "prepositions": "L19 · Prepositions of place (na, w, pod, nad, obok…)",
+    "years": "L21 · Years in Polish (który rok? / kiedy?)"
   },
   "instrumental": {
     "prompt": "Choose the correct instrumental form:"
   },
   "accusative": {
-    "prompt": "Choose the correct accusative form:"
+    "prompt": "Choose the correct accusative form (biernik: kogo? co?):"
   },
   "genitive": {
-    "prompt": "Choose the correct genitive form:"
+    "prompt": "Choose the correct genitive form (dopełniacz: kogo? czego?):"
   },
   "genitivePlural": {
     "prompt": "Choose the correct genitive plural form (after 'dużo'):"
@@ -81,6 +84,18 @@
   "preposition": {
     "prompt": "Choose the correct preposition of place:",
     "showHint": "Show hint"
+  },
+  "years": {
+    "spell": "How is this year written in Polish?",
+    "wktorym": "W którym roku? (locative)",
+    "kiedy": "Kiedy? (genitive)"
+  },
+  "exam": {
+    "prompt": "Choose the correct answer:",
+    "masteredProgress": "Mastered {{learned}} / {{total}}",
+    "mastered": "Exam mastered! 🎉",
+    "masteredAll": "You've mastered all {{total}} questions. Reset progress to start over.",
+    "modeCount": "All questions"
   },
   "numbers": {
     "prompt": "How do you say this number in Polish?"

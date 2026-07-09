@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import type {
   AccusativeItem,
   Countable,
+  ExamItem,
   FutureBycItem,
   GenitiveItem,
   GenitivePluralItem,
@@ -17,6 +18,7 @@ import type {
   Topic,
   Verb,
   VocabularyItem,
+  YearItem,
 } from '../types'
 
 // Target language to learn. A future "learn Czech" would add public/data/cs/.
@@ -47,6 +49,8 @@ export interface QuizData {
   motion: MotionItem[]
   pronounCases: PronounCaseItem[]
   prepositions: PrepositionItem[]
+  years: YearItem[]
+  examA1: ExamItem[]
 }
 
 export function useQuizData() {
@@ -73,6 +77,8 @@ export function useQuizData() {
       fetchJson<MotionItem[]>('motion-verbs.json'),
       fetchJson<PronounCaseItem[]>('pronoun-cases.json'),
       fetchJson<PrepositionItem[]>('prepositions.json'),
+      fetchJson<YearItem[]>('years.json'),
+      fetchJson<ExamItem[]>('exam-a1.json'),
     ])
       .then(
         ([
@@ -93,6 +99,8 @@ export function useQuizData() {
           motion,
           pronounCases,
           prepositions,
+          years,
+          examA1,
         ]) => {
           if (cancelled) return
           setData({
@@ -113,6 +121,8 @@ export function useQuizData() {
             motion,
             pronounCases,
             prepositions,
+            years,
+            examA1,
           })
         },
       )

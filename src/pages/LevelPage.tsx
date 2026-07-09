@@ -50,6 +50,10 @@ function exampleCount(topic: Topic, data: QuizData): number {
       return data.pronounCases.filter((p) => p.case === topic.pronounCase).length
     case 'preposition':
       return data.prepositions.length
+    case 'year':
+      return data.years.length * 3 // spell / w którym roku / kiedy
+    case 'exam':
+      return data.examA1.length
     case 'conjugation':
       return (
         data.verbs.filter((v) => !topic.verbGroup || v.group === topic.verbGroup).length * 6
