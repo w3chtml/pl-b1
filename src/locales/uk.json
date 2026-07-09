@@ -96,7 +96,8 @@
     "mastered": "Іспит складено! 🎉",
     "masteredAll": "Ви освоїли всі {{total}} запитань. Скиньте прогрес, щоб почати знову.",
     "modeCount": "Усі запитання",
-    "accuracy": "✓ {{correct}} / ✗ {{incorrect}} ({{pct}}%)"
+    "accuracy": "✓ {{correct}} / ✗ {{incorrect}} ({{pct}}%)",
+    "learnIn": "Повторіть цю тему в уроці {{lesson}}"
   },
   "numbers": {
     "prompt": "Як сказати це число польською?"

@@ -275,6 +275,11 @@ export function ExamQuiz() {
                   </Text>{' '}
                   — {meaning}
                 </Text>
+                {picked !== correctAnswer && (
+                  <Text size="sm" c="dimmed" ta="center">
+                    📖 {t('exam.learnIn', { lesson: current.lesson })}
+                  </Text>
+                )}
                 <Button color="red" onClick={next} mt="xs">
                   {t('gender.next')}
                 </Button>

@@ -96,7 +96,8 @@
     "mastered": "Exam mastered! 🎉",
     "masteredAll": "You've mastered all {{total}} questions. Reset progress to start over.",
     "modeCount": "All questions",
-    "accuracy": "✓ {{correct}} / ✗ {{incorrect}} ({{pct}}%)"
+    "accuracy": "✓ {{correct}} / ✗ {{incorrect}} ({{pct}}%)",
+    "learnIn": "Revise this topic in lesson {{lesson}}"
   },
   "numbers": {
     "prompt": "How do you say this number in Polish?"

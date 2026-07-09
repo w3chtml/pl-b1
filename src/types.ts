@@ -79,6 +79,7 @@ export interface ExamItem {
   prompt: string
   answer: string
   distractors: string[]
+  lesson: string // Krok po kroku lesson to revise, e.g. "L05"
   translations: Partial<Record<NativeLanguage, string>>
 }
 
