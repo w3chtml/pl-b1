@@ -1,0 +1,55 @@
+[
+  { "frame": "Nie mam", "adjNom": "czarna", "adjGen": "czarnej", "nounNom": "kawa", "nounGen": "kawy", "translations": { "en": "I don't have black coffee", "ru": "У меня нет чёрного кофе", "uk": "У мене немає чорної кави" } },
+  { "frame": "Szukam", "adjNom": "nowa", "adjGen": "nowej", "nounNom": "książka", "nounGen": "książki", "translations": { "en": "I'm looking for a new book", "ru": "Я ищу новую книгу", "uk": "Я шукаю нову книгу" } },
+  { "frame": "Nie ma", "adjNom": "zimna", "adjGen": "zimnej", "nounNom": "woda", "nounGen": "wody", "translations": { "en": "There's no cold water", "ru": "Нет холодной воды", "uk": "Немає холодної води" } },
+  { "frame": "Nie mam", "adjNom": "dobra", "adjGen": "dobrej", "nounNom": "praca", "nounGen": "pracy", "translations": { "en": "I don't have a good job", "ru": "У меня нет хорошей работы", "uk": "У мене немає доброї роботи" } },
+  { "frame": "Szukam", "adjNom": "miła", "adjGen": "miłej", "nounNom": "kobieta", "nounGen": "kobiety", "translations": { "en": "I'm looking for a nice woman", "ru": "Я ищу милую женщину", "uk": "Я шукаю милу жінку" } },
+  { "frame": "Nie mam", "adjNom": "starsza", "adjGen": "starszej", "nounNom": "siostra", "nounGen": "siostry", "translations": { "en": "I don't have an older sister", "ru": "У меня нет старшей сестры", "uk": "У мене немає старшої сестри" } },
+  { "frame": "Nie ma", "adjNom": "gorąca", "adjGen": "gorącej", "nounNom": "herbata", "nounGen": "herbaty", "translations": { "en": "There's no hot tea", "ru": "Нет горячего чая", "uk": "Немає гарячого чаю" } },
+  { "frame": "Szukam", "adjNom": "dobra", "adjGen": "dobrej", "nounNom": "szkoła", "nounGen": "szkoły", "translations": { "en": "I'm looking for a good school", "ru": "Я ищу хорошую школу", "uk": "Я шукаю добру школу" } },
+  { "frame": "Nie mam", "adjNom": "polska", "adjGen": "polskiej", "nounNom": "gazeta", "nounGen": "gazety", "translations": { "en": "I don't have a Polish newspaper", "ru": "У меня нет польской газеты", "uk": "У мене немає польської газети" } },
+  { "frame": "Nie ma", "adjNom": "ładna", "adjGen": "ładnej", "nounNom": "pogoda", "nounGen": "pogody", "translations": { "en": "There's no nice weather", "ru": "Нет хорошей погоды", "uk": "Немає гарної погоди" } },
+
+  { "frame": "Nie mam", "adjNom": "mały", "adjGen": "małego", "nounNom": "pies", "nounGen": "psa", "translations": { "en": "I don't have a small dog", "ru": "У меня нет маленькой собаки", "uk": "У мене немає маленького пса" } },
+  { "frame": "Szukam", "adjNom": "dobry", "adjGen": "dobrego", "nounNom": "lekarz", "nounGen": "lekarza", "translations": { "en": "I'm looking for a good doctor", "ru": "Я ищу хорошего врача", "uk": "Я шукаю доброго лікаря" } },
+  { "frame": "Nie ma", "adjNom": "stary", "adjGen": "starego", "nounNom": "nauczyciel", "nounGen": "nauczyciela", "translations": { "en": "There's no old teacher", "ru": "Нет старого учителя", "uk": "Немає старого вчителя" } },
+  { "frame": "Nie mam", "adjNom": "starszy", "adjGen": "starszego", "nounNom": "brat", "nounGen": "brata", "translations": { "en": "I don't have an older brother", "ru": "У меня нет старшего брата", "uk": "У мене немає старшого брата" } },
+  { "frame": "Szukam", "adjNom": "dobry", "adjGen": "dobrego", "nounNom": "student", "nounGen": "studenta", "translations": { "en": "I'm looking for a good student", "ru": "Я ищу хорошего студента", "uk": "Я шукаю доброго студента" } },
+  { "frame": "Nie mam", "adjNom": "czarny", "adjGen": "czarnego", "nounNom": "kot", "nounGen": "kota", "translations": { "en": "I don't have a black cat", "ru": "У меня нет чёрного кота", "uk": "У мене немає чорного кота" } },
+
+  { "frame": "Nie mam", "adjNom": "zimne", "adjGen": "zimnego", "nounNom": "mleko", "nounGen": "mleka", "translations": { "en": "I don't have cold milk", "ru": "У меня нет холодного молока", "uk": "У мене немає холодного молока" } },
+  { "frame": "Nie ma", "adjNom": "małe", "adjGen": "małego", "nounNom": "dziecko", "nounGen": "dziecka", "translations": { "en": "There's no small child", "ru": "Нет маленького ребёнка", "uk": "Немає малої дитини" } },
+  { "frame": "Szukam", "adjNom": "duże", "adjGen": "dużego", "nounNom": "okno", "nounGen": "okna", "translations": { "en": "I'm looking for a big window", "ru": "Я ищу большое окно", "uk": "Я шукаю велике вікно" } },
+  { "frame": "Nie mam", "adjNom": "dobre", "adjGen": "dobrego", "nounNom": "wino", "nounGen": "wina", "translations": { "en": "I don't have good wine", "ru": "У меня нет хорошего вина", "uk": "У мене немає доброго вина" } },
+
+  { "frame": "Nie mam", "adjNom": "świeży", "adjGen": "świeżego", "nounNom": "chleb", "nounGen": "chleba", "translations": { "en": "I don't have fresh bread", "ru": "У меня нет свежего хлеба", "uk": "У мене немає свіжого хліба" } },
+  { "frame": "Nie ma", "adjNom": "żółty", "adjGen": "żółtego", "nounNom": "ser", "nounGen": "sera", "translations": { "en": "There's no yellow cheese", "ru": "Нет жёлтого сыра", "uk": "Немає жовтого сиру" } },
+  { "frame": "Szukam", "adjNom": "nowy", "adjGen": "nowego", "nounNom": "dom", "nounGen": "domu", "translations": { "en": "I'm looking for a new house", "ru": "Я ищу новый дом", "uk": "Я шукаю новий дім" } },
+  { "frame": "Nie mam", "adjNom": "wolny", "adjGen": "wolnego", "nounNom": "czas", "nounGen": "czasu", "translations": { "en": "I don't have free time", "ru": "У меня нет свободного времени", "uk": "У мене немає вільного часу" } },
+  { "frame": "Nie ma", "adjNom": "zimny", "adjGen": "zimnego", "nounNom": "sok", "nounGen": "soku", "translations": { "en": "There's no cold juice", "ru": "Нет холодного сока", "uk": "Немає холодного соку" } },
+  { "frame": "Nie mam", "adjNom": "nowy", "adjGen": "nowego", "nounNom": "samochód", "nounGen": "samochodu", "translations": { "en": "I don't have a new car", "ru": "У меня нет новой машины", "uk": "У мене немає нового автомобіля" } },
+
+  { "frame": "Nie lubię", "adjNom": "gorzka", "adjGen": "gorzkiej", "nounNom": "kawa", "nounGen": "kawy", "translations": { "en": "I don't like bitter coffee", "ru": "Я не люблю горький кофе", "uk": "Я не люблю гірку каву" } },
+  { "frame": "Szukam", "adjNom": "dobra", "adjGen": "dobrej", "nounNom": "restauracja", "nounGen": "restauracji", "translations": { "en": "I'm looking for a good restaurant", "ru": "Я ищу хороший ресторан", "uk": "Я шукаю добрий ресторан" } },
+  { "frame": "Nie ma", "adjNom": "świeża", "adjGen": "świeżej", "nounNom": "bułka", "nounGen": "bułki", "translations": { "en": "There's no fresh roll", "ru": "Нет свежей булки", "uk": "Немає свіжої булки" } },
+  { "frame": "Nie mam", "adjNom": "duża", "adjGen": "dużej", "nounNom": "rodzina", "nounGen": "rodziny", "translations": { "en": "I don't have a big family", "ru": "У меня нет большой семьи", "uk": "У мене немає великої родини" } },
+  { "frame": "Nie lubię", "adjNom": "głośna", "adjGen": "głośnej", "nounNom": "muzyka", "nounGen": "muzyki", "translations": { "en": "I don't like loud music", "ru": "Я не люблю громкую музыку", "uk": "Я не люблю гучну музику" } },
+  { "frame": "Szukam", "adjNom": "ciekawa", "adjGen": "ciekawej", "nounNom": "praca", "nounGen": "pracy", "translations": { "en": "I'm looking for an interesting job", "ru": "Я ищу интересную работу", "uk": "Я шукаю цікаву роботу" } },
+  { "frame": "Nie ma", "adjNom": "czysta", "adjGen": "czystej", "nounNom": "woda", "nounGen": "wody", "translations": { "en": "There's no clean water", "ru": "Нет чистой воды", "uk": "Немає чистої води" } },
+  { "frame": "Nie mam", "adjNom": "nowa", "adjGen": "nowej", "nounNom": "sukienka", "nounGen": "sukienki", "translations": { "en": "I don't have a new dress", "ru": "У меня нет нового платья", "uk": "У мене немає нової сукні" } },
+
+  { "frame": "Nie mam", "adjNom": "dobry", "adjGen": "dobrego", "nounNom": "przyjaciel", "nounGen": "przyjaciela", "translations": { "en": "I don't have a good friend", "ru": "У меня нет хорошего друга", "uk": "У мене немає доброго друга" } },
+  { "frame": "Szukam", "adjNom": "młody", "adjGen": "młodego", "nounNom": "kucharz", "nounGen": "kucharza", "translations": { "en": "I'm looking for a young cook", "ru": "Я ищу молодого повара", "uk": "Я шукаю молодого кухаря" } },
+  { "frame": "Nie ma", "adjNom": "stary", "adjGen": "starego", "nounNom": "pan", "nounGen": "pana", "translations": { "en": "There's no old gentleman", "ru": "Нет пожилого мужчины", "uk": "Немає літнього пана" } },
+  { "frame": "Szukam", "adjNom": "sławny", "adjGen": "sławnego", "nounNom": "aktor", "nounGen": "aktora", "translations": { "en": "I'm looking for a famous actor", "ru": "Я ищу известного актёра", "uk": "Я шукаю відомого актора" } },
+
+  { "frame": "Nie mam", "adjNom": "dobry", "adjGen": "dobrego", "nounNom": "telefon", "nounGen": "telefonu", "translations": { "en": "I don't have a good phone", "ru": "У меня нет хорошего телефона", "uk": "У мене немає доброго телефону" } },
+  { "frame": "Szukam", "adjNom": "tani", "adjGen": "taniego", "nounNom": "bilet", "nounGen": "biletu", "translations": { "en": "I'm looking for a cheap ticket", "ru": "Я ищу дешёвый билет", "uk": "Я шукаю дешевий квиток" } },
+  { "frame": "Nie mam", "adjNom": "nowy", "adjGen": "nowego", "nounNom": "komputer", "nounGen": "komputera", "translations": { "en": "I don't have a new computer", "ru": "У меня нет нового компьютера", "uk": "У мене немає нового комп'ютера" } },
+  { "frame": "Szukam", "adjNom": "duży", "adjGen": "dużego", "nounNom": "sklep", "nounGen": "sklepu", "translations": { "en": "I'm looking for a big shop", "ru": "Я ищу большой магазин", "uk": "Я шукаю великий магазин" } },
+
+  { "frame": "Nie mam", "adjNom": "dobre", "adjGen": "dobrego", "nounNom": "zdjęcie", "nounGen": "zdjęcia", "translations": { "en": "I don't have a good photo", "ru": "У меня нет хорошей фотографии", "uk": "У мене немає доброго фото" } },
+  { "frame": "Nie ma", "adjNom": "zimne", "adjGen": "zimnego", "nounNom": "piwo", "nounGen": "piwa", "translations": { "en": "There's no cold beer", "ru": "Нет холодного пива", "uk": "Немає холодного пива" } },
+  { "frame": "Szukam", "adjNom": "wygodne", "adjGen": "wygodnego", "nounNom": "mieszkanie", "nounGen": "mieszkania", "translations": { "en": "I'm looking for a comfortable apartment", "ru": "Я ищу удобную квартиру", "uk": "Я шукаю зручну квартиру" } },
+  { "frame": "Nie mam", "adjNom": "świeże", "adjGen": "świeżego", "nounNom": "jajko", "nounGen": "jajka", "translations": { "en": "I don't have a fresh egg", "ru": "У меня нет свежего яйца", "uk": "У мене немає свіжого яйця" } }
+]

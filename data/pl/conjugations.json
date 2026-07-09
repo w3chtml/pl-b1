@@ -1,0 +1,166 @@
+[
+  {
+    "infinitive": "mieć",
+    "group": "m-sz",
+    "translations": { "en": "to have", "ru": "иметь", "uk": "мати" },
+    "forms": { "ja": "mam", "ty": "masz", "on": "ma", "my": "mamy", "wy": "macie", "oni": "mają" }
+  },
+  {
+    "infinitive": "grać",
+    "group": "m-sz",
+    "translations": { "en": "to play", "ru": "играть", "uk": "грати" },
+    "forms": { "ja": "gram", "ty": "grasz", "on": "gra", "my": "gramy", "wy": "gracie", "oni": "grają" }
+  },
+  {
+    "infinitive": "rozumieć",
+    "group": "m-sz",
+    "translations": { "en": "to understand", "ru": "понимать", "uk": "розуміти" },
+    "forms": { "ja": "rozumiem", "ty": "rozumiesz", "on": "rozumie", "my": "rozumiemy", "wy": "rozumiecie", "oni": "rozumieją" }
+  },
+  {
+    "infinitive": "mieszkać",
+    "group": "m-sz",
+    "translations": { "en": "to live (reside)", "ru": "жить", "uk": "жити" },
+    "forms": { "ja": "mieszkam", "ty": "mieszkasz", "on": "mieszka", "my": "mieszkamy", "wy": "mieszkacie", "oni": "mieszkają" }
+  },
+  {
+    "infinitive": "czytać",
+    "group": "m-sz",
+    "translations": { "en": "to read", "ru": "читать", "uk": "читати" },
+    "forms": { "ja": "czytam", "ty": "czytasz", "on": "czyta", "my": "czytamy", "wy": "czytacie", "oni": "czytają" }
+  },
+  {
+    "infinitive": "kochać",
+    "group": "m-sz",
+    "translations": { "en": "to love", "ru": "любить", "uk": "любити" },
+    "forms": { "ja": "kocham", "ty": "kochasz", "on": "kocha", "my": "kochamy", "wy": "kochacie", "oni": "kochają" }
+  },
+  {
+    "infinitive": "znać",
+    "group": "m-sz",
+    "translations": { "en": "to know", "ru": "знать", "uk": "знати" },
+    "forms": { "ja": "znam", "ty": "znasz", "on": "zna", "my": "znamy", "wy": "znacie", "oni": "znają" }
+  },
+  {
+    "infinitive": "śpiewać",
+    "group": "m-sz",
+    "translations": { "en": "to sing", "ru": "петь", "uk": "співати" },
+    "forms": { "ja": "śpiewam", "ty": "śpiewasz", "on": "śpiewa", "my": "śpiewamy", "wy": "śpiewacie", "oni": "śpiewają" }
+  },
+  {
+    "infinitive": "czekać",
+    "group": "m-sz",
+    "translations": { "en": "to wait", "ru": "ждать", "uk": "чекати" },
+    "forms": { "ja": "czekam", "ty": "czekasz", "on": "czeka", "my": "czekamy", "wy": "czekacie", "oni": "czekają" }
+  },
+  {
+    "infinitive": "pytać",
+    "group": "m-sz",
+    "translations": { "en": "to ask", "ru": "спрашивать", "uk": "питати" },
+    "forms": { "ja": "pytam", "ty": "pytasz", "on": "pyta", "my": "pytamy", "wy": "pytacie", "oni": "pytają" }
+  },
+
+  {
+    "infinitive": "myśleć",
+    "group": "e-isz",
+    "translations": { "en": "to think", "ru": "думать", "uk": "думати" },
+    "forms": { "ja": "myślę", "ty": "myślisz", "on": "myśli", "my": "myślimy", "wy": "myślicie", "oni": "myślą" }
+  },
+  {
+    "infinitive": "uczyć",
+    "group": "e-isz",
+    "translations": { "en": "to teach", "ru": "учить", "uk": "вчити" },
+    "forms": { "ja": "uczę", "ty": "uczysz", "on": "uczy", "my": "uczymy", "wy": "uczycie", "oni": "uczą" }
+  },
+  {
+    "infinitive": "mówić",
+    "group": "e-isz",
+    "translations": { "en": "to speak", "ru": "говорить", "uk": "говорити" },
+    "forms": { "ja": "mówię", "ty": "mówisz", "on": "mówi", "my": "mówimy", "wy": "mówicie", "oni": "mówią" }
+  },
+  {
+    "infinitive": "lubić",
+    "group": "e-isz",
+    "translations": { "en": "to like", "ru": "любить", "uk": "любити" },
+    "forms": { "ja": "lubię", "ty": "lubisz", "on": "lubi", "my": "lubimy", "wy": "lubicie", "oni": "lubią" }
+  },
+  {
+    "infinitive": "tańczyć",
+    "group": "e-isz",
+    "translations": { "en": "to dance", "ru": "танцевать", "uk": "танцювати" },
+    "forms": { "ja": "tańczę", "ty": "tańczysz", "on": "tańczy", "my": "tańczymy", "wy": "tańczycie", "oni": "tańczą" }
+  },
+  {
+    "infinitive": "robić",
+    "group": "e-isz",
+    "translations": { "en": "to do / make", "ru": "делать", "uk": "робити" },
+    "forms": { "ja": "robię", "ty": "robisz", "on": "robi", "my": "robimy", "wy": "robicie", "oni": "robią" }
+  },
+  {
+    "infinitive": "chodzić",
+    "group": "e-isz",
+    "translations": { "en": "to walk / go", "ru": "ходить", "uk": "ходити" },
+    "forms": { "ja": "chodzę", "ty": "chodzisz", "on": "chodzi", "my": "chodzimy", "wy": "chodzicie", "oni": "chodzą" }
+  },
+  {
+    "infinitive": "prosić",
+    "group": "e-isz",
+    "translations": { "en": "to ask (request)", "ru": "просить", "uk": "просити" },
+    "forms": { "ja": "proszę", "ty": "prosisz", "on": "prosi", "my": "prosimy", "wy": "prosicie", "oni": "proszą" }
+  },
+  {
+    "infinitive": "widzieć",
+    "group": "e-isz",
+    "translations": { "en": "to see", "ru": "видеть", "uk": "бачити" },
+    "forms": { "ja": "widzę", "ty": "widzisz", "on": "widzi", "my": "widzimy", "wy": "widzicie", "oni": "widzą" }
+  },
+  {
+    "infinitive": "słyszeć",
+    "group": "e-isz",
+    "translations": { "en": "to hear", "ru": "слышать", "uk": "чути" },
+    "forms": { "ja": "słyszę", "ty": "słyszysz", "on": "słyszy", "my": "słyszymy", "wy": "słyszycie", "oni": "słyszą" }
+  },
+
+  {
+    "infinitive": "pisać",
+    "group": "e-esz",
+    "translations": { "en": "to write", "ru": "писать", "uk": "писати" },
+    "forms": { "ja": "piszę", "ty": "piszesz", "on": "pisze", "my": "piszemy", "wy": "piszecie", "oni": "piszą" }
+  },
+  {
+    "infinitive": "gotować",
+    "group": "e-esz",
+    "translations": { "en": "to cook", "ru": "готовить", "uk": "готувати" },
+    "forms": { "ja": "gotuję", "ty": "gotujesz", "on": "gotuje", "my": "gotujemy", "wy": "gotujecie", "oni": "gotują" }
+  },
+  {
+    "infinitive": "pracować",
+    "group": "e-esz",
+    "translations": { "en": "to work", "ru": "работать", "uk": "працювати" },
+    "forms": { "ja": "pracuję", "ty": "pracujesz", "on": "pracuje", "my": "pracujemy", "wy": "pracujecie", "oni": "pracują" }
+  },
+  {
+    "infinitive": "studiować",
+    "group": "e-esz",
+    "translations": { "en": "to study", "ru": "учиться", "uk": "навчатися" },
+    "forms": { "ja": "studiuję", "ty": "studiujesz", "on": "studiuje", "my": "studiujemy", "wy": "studiujecie", "oni": "studiują" }
+  },
+  {
+    "infinitive": "kupować",
+    "group": "e-esz",
+    "translations": { "en": "to buy", "ru": "покупать", "uk": "купувати" },
+    "forms": { "ja": "kupuję", "ty": "kupujesz", "on": "kupuje", "my": "kupujemy", "wy": "kupujecie", "oni": "kupują" }
+  },
+  {
+    "infinitive": "pić",
+    "group": "e-esz",
+    "translations": { "en": "to drink", "ru": "пить", "uk": "пити" },
+    "forms": { "ja": "piję", "ty": "pijesz", "on": "pije", "my": "pijemy", "wy": "pijecie", "oni": "piją" }
+  },
+  {
+    "infinitive": "chcieć",
+    "group": "e-esz",
+    "translations": { "en": "to want", "ru": "хотеть", "uk": "хотіти" },
+    "forms": { "ja": "chcę", "ty": "chcesz", "on": "chce", "my": "chcemy", "wy": "chcecie", "oni": "chcą" }
+  }
+]

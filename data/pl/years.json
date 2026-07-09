@@ -1,0 +1,22 @@
+[
+  { "year": 1901, "nom": "tysiąc dziewięćset pierwszy", "loc": "tysiąc dziewięćset pierwszym", "gen": "tysiąc dziewięćset pierwszego" },
+  { "year": 1918, "nom": "tysiąc dziewięćset osiemnasty", "loc": "tysiąc dziewięćset osiemnastym", "gen": "tysiąc dziewięćset osiemnastego" },
+  { "year": 1945, "nom": "tysiąc dziewięćset czterdziesty piąty", "loc": "tysiąc dziewięćset czterdziestym piątym", "gen": "tysiąc dziewięćset czterdziestego piątego" },
+  { "year": 1956, "nom": "tysiąc dziewięćset pięćdziesiąty szósty", "loc": "tysiąc dziewięćset pięćdziesiątym szóstym", "gen": "tysiąc dziewięćset pięćdziesiątego szóstego" },
+  { "year": 1961, "nom": "tysiąc dziewięćset sześćdziesiąty pierwszy", "loc": "tysiąc dziewięćset sześćdziesiątym pierwszym", "gen": "tysiąc dziewięćset sześćdziesiątego pierwszego" },
+  { "year": 1972, "nom": "tysiąc dziewięćset siedemdziesiąty drugi", "loc": "tysiąc dziewięćset siedemdziesiątym drugim", "gen": "tysiąc dziewięćset siedemdziesiątego drugiego" },
+  { "year": 1980, "nom": "tysiąc dziewięćset osiemdziesiąty", "loc": "tysiąc dziewięćset osiemdziesiątym", "gen": "tysiąc dziewięćset osiemdziesiątego" },
+  { "year": 1989, "nom": "tysiąc dziewięćset osiemdziesiąty dziewiąty", "loc": "tysiąc dziewięćset osiemdziesiątym dziewiątym", "gen": "tysiąc dziewięćset osiemdziesiątego dziewiątego" },
+  { "year": 1991, "nom": "tysiąc dziewięćset dziewięćdziesiąty pierwszy", "loc": "tysiąc dziewięćset dziewięćdziesiątym pierwszym", "gen": "tysiąc dziewięćset dziewięćdziesiątego pierwszego" },
+  { "year": 1999, "nom": "tysiąc dziewięćset dziewięćdziesiąty dziewiąty", "loc": "tysiąc dziewięćset dziewięćdziesiątym dziewiątym", "gen": "tysiąc dziewięćset dziewięćdziesiątego dziewiątego" },
+  { "year": 2000, "nom": "dwutysięczny", "loc": "dwutysięcznym", "gen": "dwutysięcznego" },
+  { "year": 2001, "nom": "dwa tysiące pierwszy", "loc": "dwa tysiące pierwszym", "gen": "dwa tysiące pierwszego" },
+  { "year": 2003, "nom": "dwa tysiące trzeci", "loc": "dwa tysiące trzecim", "gen": "dwa tysiące trzeciego" },
+  { "year": 2007, "nom": "dwa tysiące siódmy", "loc": "dwa tysiące siódmym", "gen": "dwa tysiące siódmego" },
+  { "year": 2010, "nom": "dwa tysiące dziesiąty", "loc": "dwa tysiące dziesiątym", "gen": "dwa tysiące dziesiątego" },
+  { "year": 2015, "nom": "dwa tysiące piętnasty", "loc": "dwa tysiące piętnastym", "gen": "dwa tysiące piętnastego" },
+  { "year": 2018, "nom": "dwa tysiące osiemnasty", "loc": "dwa tysiące osiemnastym", "gen": "dwa tysiące osiemnastego" },
+  { "year": 2020, "nom": "dwa tysiące dwudziesty", "loc": "dwa tysiące dwudziestym", "gen": "dwa tysiące dwudziestego" },
+  { "year": 2023, "nom": "dwa tysiące dwudziesty trzeci", "loc": "dwa tysiące dwudziestym trzecim", "gen": "dwa tysiące dwudziestego trzeciego" },
+  { "year": 2024, "nom": "dwa tysiące dwudziesty czwarty", "loc": "dwa tysiące dwudziestym czwartym", "gen": "dwa tysiące dwudziestego czwartego" }
+]
