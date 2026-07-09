@@ -2,6 +2,7 @@ import { AppShell, Center, Loader } from '@mantine/core'
 import { lazy, Suspense } from 'react'
 import { Route, Routes } from 'react-router-dom'
 import { Header } from './components/Header'
+import { LanguagePicker } from './components/LanguagePicker'
 
 const HomePage = lazy(() =>
   import('./pages/HomePage').then((m) => ({ default: m.HomePage })),
@@ -24,6 +25,7 @@ function RouteFallback() {
 export default function App() {
   return (
     <AppShell header={{ height: 60 }} padding="md">
+      <LanguagePicker />
       <AppShell.Header>
         <Header />
       </AppShell.Header>
