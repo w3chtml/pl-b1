@@ -52,12 +52,17 @@ export function Header() {
   return (
     <Group h="100%" px="md" justify="space-between" wrap="nowrap">
       <Link to="/" style={{ textDecoration: 'none' }}>
-        <Title order={3} c="red">
+        <Title
+          order={3}
+          c="red"
+          fz="clamp(1rem, 3.5vw, 1.35rem)"
+          style={{ whiteSpace: 'nowrap', lineHeight: 1.1 }}
+        >
           🇵🇱 pl-b1
         </Title>
       </Link>
 
-      <Group gap="xs" wrap="nowrap">
+      <Group gap={6} wrap="nowrap">
         <Text size="sm" c="dimmed" visibleFrom="xs">
           {t('header.iSpeak')}
         </Text>
@@ -68,7 +73,7 @@ export function Header() {
           onChange={(value) => value && i18n.changeLanguage(value)}
           allowDeselect={false}
           checkIconPosition="right"
-          w={130}
+          w={{ base: 104, sm: 130 }}
           size="sm"
         />
         <Menu shadow="md" width={170} position="bottom-end">
