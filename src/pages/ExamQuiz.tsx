@@ -200,9 +200,20 @@ export function ExamQuiz() {
                     ? t('training.answered', { count: index })
                     : t('training.progress', { current: index + 1, total })}
                 </Text>
-                <Text size="sm" c="dimmed">
-                  {t('exam.masteredProgress', { learned: masteredCount, total: bank.length })}
-                </Text>
+                <Group gap="xs">
+                  {infinite && index > 0 && (
+                    <Text size="sm" c="dimmed">
+                      {t('exam.accuracy', {
+                        correct,
+                        incorrect: index - correct,
+                        pct: Math.round((correct / index) * 100),
+                      })}
+                    </Text>
+                  )}
+                  <Text size="sm" c="dimmed">
+                    {t('exam.masteredProgress', { learned: masteredCount, total: bank.length })}
+                  </Text>
+                </Group>
               </Group>
               {!infinite && <Progress value={(index / total) * 100} color="red" />}
             </Box>

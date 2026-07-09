@@ -95,7 +95,8 @@
     "masteredProgress": "Освоєно {{learned}} / {{total}}",
     "mastered": "Іспит складено! 🎉",
     "masteredAll": "Ви освоїли всі {{total}} запитань. Скиньте прогрес, щоб почати знову.",
-    "modeCount": "Усі запитання"
+    "modeCount": "Усі запитання",
+    "accuracy": "✓ {{correct}} / ✗ {{incorrect}} ({{pct}}%)"
   },
   "numbers": {
     "prompt": "Як сказати це число польською?"
