@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import type {
   AccusativeItem,
+  AdjDegreeItem,
   Countable,
   ExamItem,
   FutureBycItem,
@@ -51,6 +52,8 @@ export interface QuizData {
   prepositions: PrepositionItem[]
   years: YearItem[]
   examA1: ExamItem[]
+  degrees: AdjDegreeItem[]
+  adverbDegrees: AdjDegreeItem[]
 }
 
 export function useQuizData() {
@@ -79,6 +82,8 @@ export function useQuizData() {
       fetchJson<PrepositionItem[]>('prepositions.json'),
       fetchJson<YearItem[]>('years.json'),
       fetchJson<ExamItem[]>('exam-a1.json'),
+      fetchJson<AdjDegreeItem[]>('adjective-degrees.json'),
+      fetchJson<AdjDegreeItem[]>('adverb-degrees.json'),
     ])
       .then(
         ([
@@ -101,6 +106,8 @@ export function useQuizData() {
           prepositions,
           years,
           examA1,
+          degrees,
+          adverbDegrees,
         ]) => {
           if (cancelled) return
           setData({
@@ -123,6 +130,8 @@ export function useQuizData() {
             prepositions,
             years,
             examA1,
+            degrees,
+            adverbDegrees,
           })
         },
       )

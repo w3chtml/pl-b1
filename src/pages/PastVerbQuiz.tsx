@@ -7,6 +7,7 @@ import {
   Container,
   Group,
   Progress,
+  SegmentedControl,
   Stack,
   Text,
   Title,
@@ -15,9 +16,39 @@ import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams } from 'react-router-dom'
 import { DataState } from '../components/DataState'
+import { FormTable } from '../components/FormTable'
 import type { NativeLanguage } from '../i18n'
 import { useQuizData } from '../hooks/useQuizData'
 import { shuffle } from '../lib/quizEngine'
+import { getVocabProgress, recordVocabAnswer } from '../lib/progress'
+import type { PastVerbItem } from '../types'
+
+// Infinite mode: progress-weighted practice. Each sentence has a Leitner box
+// (shared progress store): correct → box up (shown less), wrong → box 0
+// (shown most) and it also comes back RETRY_GAP questions later.
+const BOX_WEIGHT = [12, 6, 3, 2, 1, 1]
+const MASTERED_BOX = 3
+const RETRY_GAP = 3
+
+const itemId = (it: PastVerbItem) => `pv:${it.verb}|${it.sentence}`
+
+function boxOf(it: PastVerbItem, prog = getVocabProgress()): number {
+  return prog[itemId(it)]?.box ?? 0
+}
+
+/** Weighted random pick (low box = likelier), avoiding an immediate repeat. */
+function pickWeighted(pool: PastVerbItem[], exclude?: PastVerbItem): PastVerbItem | undefined {
+  const prog = getVocabProgress()
+  const cands = pool.length > 1 && exclude ? pool.filter((p) => p !== exclude) : pool
+  if (cands.length === 0) return undefined
+  const w = cands.map((it) => BOX_WEIGHT[Math.min(boxOf(it, prog), BOX_WEIGHT.length - 1)])
+  let r = Math.random() * w.reduce((a, b) => a + b, 0)
+  for (let i = 0; i < cands.length; i++) {
+    r -= w[i]
+    if (r <= 0) return cands[i]
+  }
+  return cands[cands.length - 1]
+}
 
 export function PastVerbQuiz() {
   const { t, i18n } = useTranslation()
@@ -38,26 +69,46 @@ export function PastVerbQuiz() {
     [verbItems],
   )
 
+  // 'count' = 30 random questions; 'infinite' = endless weighted practice.
+  const [mode, setMode] = useState<'count' | 'infinite'>('count')
+  const infinite = mode === 'infinite'
   const [version, setVersion] = useState(0)
-  const items = useMemo(
-    () => shuffle(verbItems).slice(0, 30),
+  const base = useMemo(
+    () => {
+      if (!infinite) return shuffle(verbItems).slice(0, 30)
+      const first = pickWeighted(verbItems)
+      return first ? [first] : []
+    },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [verbItems, version],
+    [verbItems, version, mode],
   )
 
+  // Infinite mode appends questions as you go; wrong ones are re-queued.
+  const [extra, setExtra] = useState<PastVerbItem[]>([])
+  const [retries, setRetries] = useState<{ item: PastVerbItem; due: number }[]>([])
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<string | null>(null)
   const [correct, setCorrect] = useState(0)
+  const [progressTick, setProgressTick] = useState(0)
 
   useEffect(() => {
+    setExtra([])
+    setRetries([])
     setIndex(0)
     setPicked(null)
     setCorrect(0)
-  }, [items])
+  }, [base])
 
+  const items = useMemo(() => [...base, ...extra], [base, extra])
   const total = items.length
-  const finished = total > 0 && index >= total
+  const finished = !infinite && total > 0 && index >= total
   const current = items[index]
+
+  const mastered = useMemo(() => {
+    const prog = getVocabProgress()
+    return verbItems.filter((it) => boxOf(it, prog) >= MASTERED_BOX).length
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [verbItems, progressTick])
   const answer = current?.answer ?? ''
 
   const options = useMemo(() => {
@@ -68,13 +119,24 @@ export function PastVerbQuiz() {
   }, [current, index, forms])
 
   const choose = (option: string) => {
-    if (picked) return
+    if (picked || !current) return
     setPicked(option)
-    if (option === answer) setCorrect((c) => c + 1)
+    const ok = option === answer
+    if (ok) setCorrect((c) => c + 1)
+    recordVocabAnswer(itemId(current), ok)
+    setProgressTick((n) => n + 1)
+    if (!ok && infinite) setRetries((r) => [...r, { item: current, due: index + RETRY_GAP }])
   }
 
   const next = () => {
     setPicked(null)
+    if (infinite) {
+      const nextIndex = index + 1
+      const due = retries.find((r) => r.due <= nextIndex && r.item !== current)
+      const nextItem = due ? due.item : pickWeighted(verbItems, current)
+      if (due) setRetries((r) => r.filter((x) => x !== due))
+      if (nextItem) setExtra((e) => [...e, nextItem])
+    }
     setIndex((i) => i + 1)
   }
 
@@ -106,7 +168,7 @@ export function PastVerbQuiz() {
                 <Button color="red" onClick={restart}>
                   {t('results.retry')}
                 </Button>
-                <Button component={Link} to="/" variant="default">
+                <Button component={Link} to={backTo} variant="default">
                   {t('results.home')}
                 </Button>
               </Group>
@@ -114,17 +176,45 @@ export function PastVerbQuiz() {
           </Card>
         ) : (
           <Stack gap="md">
+            <SegmentedControl
+              value={mode}
+              onChange={(v) => setMode(v as 'count' | 'infinite')}
+              data={[
+                { value: 'count', label: t('pastVerb.modeCount') },
+                { value: 'infinite', label: t('training.modeInfinite') },
+              ]}
+              size="xs"
+              fullWidth
+            />
             <Box>
-              <Text size="sm" c="dimmed" ta="center" mb={4}>
-                {t('training.progress', { current: index + 1, total })}
-              </Text>
-              <Progress value={(index / total) * 100} color="red" />
+              <Group justify="space-between" mb={4}>
+                <Text size="sm" c="dimmed">
+                  {infinite
+                    ? t('training.answered', { count: index })
+                    : t('training.progress', { current: index + 1, total })}
+                </Text>
+                <Group gap="xs">
+                  {infinite && index > 0 && (
+                    <Text size="sm" c="dimmed">
+                      {t('exam.accuracy', {
+                        correct,
+                        incorrect: index - correct,
+                        pct: Math.round((correct / index) * 100),
+                      })}
+                    </Text>
+                  )}
+                  <Text size="sm" c="dimmed">
+                    {t('exam.masteredProgress', { learned: mastered, total: verbItems.length })}
+                  </Text>
+                </Group>
+              </Group>
+              {!infinite && <Progress value={(index / total) * 100} color="red" />}
             </Box>
 
             <Card shadow="sm" padding="xl" radius="md" withBorder mih={160}>
               <Stack align="center" justify="center" gap={8} h="100%">
                 <Text size="sm" c="dimmed">
-                  {t('pastVerb.prompt', { verb: current.verb })}
+                  {t(topic?.promptKey ?? 'pastVerb.prompt', { verb: current.verb })}
                 </Text>
                 <Badge size="lg" color="red" variant="light">
                   {current.subjectLabel}
@@ -181,6 +271,7 @@ export function PastVerbQuiz() {
                 <Button color="red" onClick={next} mt="xs">
                   {t('gender.next')}
                 </Button>
+                {topic?.formTable && <FormTable table={topic.formTable} highlight={answer} />}
               </Stack>
             )}
           </Stack>

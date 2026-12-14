@@ -150,7 +150,7 @@ export function ExamQuiz() {
               <Text c="dimmed" ta="center">
                 {t('exam.masteredAll', { total: bank.length })}
               </Text>
-              <Button component={Link} to="/" variant="default">
+              <Button component={Link} to={backTo} variant="default">
                 {t('results.home')}
               </Button>
             </Stack>
@@ -171,7 +171,7 @@ export function ExamQuiz() {
                 <Button color="red" onClick={restart}>
                   {t('results.retry')}
                 </Button>
-                <Button component={Link} to="/" variant="default">
+                <Button component={Link} to={backTo} variant="default">
                   {t('results.home')}
                 </Button>
               </Group>

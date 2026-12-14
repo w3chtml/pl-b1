@@ -1,12 +1,10 @@
 import {
   Badge,
-  Box,
   Button,
   Card,
   Center,
   Container,
   Group,
-  Progress,
   Stack,
   Text,
   Title,
@@ -15,6 +13,9 @@ import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams } from 'react-router-dom'
 import { DataState } from '../components/DataState'
+import { SessionHeader } from '../components/SessionHeader'
+import { useAdaptiveSession } from '../hooks/useAdaptiveSession'
+import { FormTable } from '../components/FormTable'
 import type { NativeLanguage } from '../i18n'
 import { useQuizData } from '../hooks/useQuizData'
 import { shuffle } from '../lib/quizEngine'
@@ -44,31 +45,31 @@ export function ConjugationQuiz() {
 
   const topic = data?.topics.find((tp) => tp.id === topicId)
 
-  const [version, setVersion] = useState(0)
-  const questions = useMemo<Question[]>(() => {
+  const sessionPool = useMemo<Question[]>(() => {
     if (!data) return []
-    const verbs = data.verbs.filter(
-      (v) => !topic?.verbGroup || v.group === topic.verbGroup,
-    )
-    const all = verbs.flatMap((verb) =>
-      PERSONS.map((person) => ({ verb, person })),
-    )
-    return shuffle(all).slice(0, 30)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, topic, version])
+    const verbs = data.verbs.filter((v) => !topic?.verbGroup || v.group === topic.verbGroup)
+    return verbs.flatMap((verb) => PERSONS.map((person) => ({ verb, person })))
+  }, [data, topic])
+  const s = useAdaptiveSession({
+    pool: sessionPool,
+    keyOf: (q) => `conj:${q.verb.infinitive}|${q.person}`,
+    buildCount: () => shuffle(sessionPool).slice(0, 30),
+    make: (q) => q,
+    itemOf: (q) => q,
+    deps: [data, topic],
+  })
+  const questions = s.items
+  const index = s.index
+  const correct = s.correct
 
-  const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<string | null>(null)
-  const [correct, setCorrect] = useState(0)
 
   useEffect(() => {
-    setIndex(0)
     setPicked(null)
-    setCorrect(0)
-  }, [questions])
+  }, [s.session])
 
   const total = questions.length
-  const finished = total > 0 && index >= total
+  const finished = s.finished
   const current = questions[index]
   const correctAnswer = current ? current.verb.forms[current.person] : ''
 
@@ -85,15 +86,15 @@ export function ConjugationQuiz() {
   const choose = (option: string) => {
     if (picked) return
     setPicked(option)
-    if (option === correctAnswer) setCorrect((c) => c + 1)
+    s.record(option === correctAnswer)
   }
 
   const next = () => {
     setPicked(null)
-    setIndex((i) => i + 1)
+    s.advance()
   }
 
-  const restart = () => setVersion((v) => v + 1)
+  const restart = s.restart
   const backTo = topic ? `/level/${topic.level}` : '/'
 
   return (
@@ -118,7 +119,7 @@ export function ConjugationQuiz() {
                 <Button color="red" onClick={restart}>
                   {t('results.retry')}
                 </Button>
-                <Button component={Link} to="/" variant="default">
+                <Button component={Link} to={backTo} variant="default">
                   {t('results.home')}
                 </Button>
               </Group>
@@ -126,12 +127,7 @@ export function ConjugationQuiz() {
           </Card>
         ) : (
           <Stack gap="md">
-            <Box>
-              <Text size="sm" c="dimmed" ta="center" mb={4}>
-                {t('training.progress', { current: index + 1, total })}
-              </Text>
-              <Progress value={(index / total) * 100} color="red" />
-            </Box>
+            <SessionHeader s={s} />
 
             <Card shadow="sm" padding="xl" radius="md" withBorder mih={160}>
               <Stack align="center" justify="center" gap={6} h="100%">
@@ -198,6 +194,20 @@ export function ConjugationQuiz() {
                 <Button color="red" onClick={next} mt="xs">
                   {t('gender.next')}
                 </Button>
+                <FormTable
+                  highlight={correctAnswer}
+                  table={{
+                    head: ['', current.verb.infinitive],
+                    rows: [
+                      ['ja', current.verb.forms.ja],
+                      ['ty', current.verb.forms.ty],
+                      ['on / ona / ono', current.verb.forms.on],
+                      ['my', current.verb.forms.my],
+                      ['wy', current.verb.forms.wy],
+                      ['oni / one', current.verb.forms.oni],
+                    ],
+                  }}
+                />
               </Stack>
             )}
           </Stack>

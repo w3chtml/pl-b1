@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "adv-001",
+    "pos": "tanio",
+    "comp": "taniej",
+    "sup": "najtaniej",
+    "verb": "kupuje",
+    "fake": "tańszy",
+    "translations": {
+      "en": [
+        "cheaply",
+        "more cheaply",
+        "the most cheaply"
+      ],
+      "ru": [
+        "дёшево",
+        "дешевле",
+        "дешевле всего"
+      ],
+      "uk": [
+        "дешево",
+        "дешевше",
+        "найдешевше"
+      ]
+    }
+  },
+  {
+    "id": "adv-002",
+    "pos": "drogo",
+    "comp": "drożej",
+    "sup": "najdrożej",
+    "verb": "płaci",
+    "fake": "droższy",
+    "translations": {
+      "en": [
+        "expensively",
+        "more expensively",
+        "the most expensively"
+      ],
+      "ru": [
+        "дорого",
+        "дороже",
+        "дороже всего"
+      ],
+      "uk": [
+        "дорого",
+        "дорожче",
+        "найдорожче"
+      ]
+    }
+  },
+  {
+    "id": "adv-003",
+    "pos": "miło",
+    "comp": "milej",
+    "sup": "najmilej",
+    "verb": "rozmawia",
+    "fake": "milszy",
+    "translations": {
+      "en": [
+        "nicely / pleasantly",
+        "more pleasantly",
+        "the most pleasantly"
+      ],
+      "ru": [
+        "мило",
+        "милее",
+        "милее всего"
+      ],
+      "uk": [
+        "мило",
+        "миліше",
+        "наймиліше"
+      ]
+    }
+  },
+  {
+    "id": "adv-004",
+    "pos": "długo",
+    "comp": "dłużej",
+    "sup": "najdłużej",
+    "verb": "śpi",
+    "fake": "dłuższy",
+    "translations": {
+      "en": [
+        "for a long time",
+        "longer",
+        "the longest"
+      ],
+      "ru": [
+        "долго",
+        "дольше",
+        "дольше всего"
+      ],
+      "uk": [
+        "довго",
+        "довше",
+        "найдовше"
+      ]
+    }
+  },
+  {
+    "id": "adv-005",
+    "pos": "krótko",
+    "comp": "krócej",
+    "sup": "najkrócej",
+    "verb": "śpi",
+    "fake": "krótszy",
+    "translations": {
+      "en": [
+        "briefly",
+        "more briefly",
+        "the most briefly"
+      ],
+      "ru": [
+        "коротко",
+        "короче",
+        "короче всего"
+      ],
+      "uk": [
+        "коротко",
+        "коротше",
+        "найкоротше"
+      ]
+    }
+  },
+  {
+    "id": "adv-006",
+    "pos": "cicho",
+    "comp": "ciszej",
+    "sup": "najciszej",
+    "verb": "mówi",
+    "fake": "cichszy",
+    "translations": {
+      "en": [
+        "quietly",
+        "more quietly",
+        "the most quietly"
+      ],
+      "ru": [
+        "тихо",
+        "тише",
+        "тише всего"
+      ],
+      "uk": [
+        "тихо",
+        "тихіше",
+        "найтихіше"
+      ]
+    }
+  },
+  {
+    "id": "adv-007",
+    "pos": "głośno",
+    "comp": "głośniej",
+    "sup": "najgłośniej",
+    "verb": "mówi",
+    "fake": "głośniejszy",
+    "translations": {
+      "en": [
+        "loudly",
+        "more loudly",
+        "the most loudly"
+      ],
+      "ru": [
+        "громко",
+        "громче",
+        "громче всего"
+      ],
+      "uk": [
+        "голосно",
+        "голосніше",
+        "найголосніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-008",
+    "pos": "często",
+    "comp": "częściej",
+    "sup": "najczęściej",
+    "verb": "gotuje",
+    "fake": "częstszy",
+    "translations": {
+      "en": [
+        "often",
+        "more often",
+        "the most often"
+      ],
+      "ru": [
+        "часто",
+        "чаще",
+        "чаще всего"
+      ],
+      "uk": [
+        "часто",
+        "частіше",
+        "найчастіше"
+      ]
+    }
+  },
+  {
+    "id": "adv-009",
+    "pos": "rzadko",
+    "comp": "rzadziej",
+    "sup": "najrzadziej",
+    "verb": "gotuje",
+    "fake": "rzadszy",
+    "translations": {
+      "en": [
+        "rarely",
+        "more rarely",
+        "the most rarely"
+      ],
+      "ru": [
+        "редко",
+        "реже",
+        "реже всего"
+      ],
+      "uk": [
+        "рідко",
+        "рідше",
+        "найрідше"
+      ]
+    }
+  },
+  {
+    "id": "adv-010",
+    "pos": "daleko",
+    "comp": "dalej",
+    "sup": "najdalej",
+    "verb": "mieszka",
+    "fake": "dalszy",
+    "translations": {
+      "en": [
+        "far away",
+        "farther",
+        "the farthest"
+      ],
+      "ru": [
+        "далеко",
+        "дальше",
+        "дальше всего"
+      ],
+      "uk": [
+        "далеко",
+        "далі",
+        "найдалі"
+      ]
+    }
+  },
+  {
+    "id": "adv-011",
+    "pos": "blisko",
+    "comp": "bliżej",
+    "sup": "najbliżej",
+    "verb": "mieszka",
+    "fake": "bliższy",
+    "translations": {
+      "en": [
+        "near / close",
+        "closer",
+        "the closest"
+      ],
+      "ru": [
+        "близко",
+        "ближе",
+        "ближе всего"
+      ],
+      "uk": [
+        "близько",
+        "ближче",
+        "найближче"
+      ]
+    }
+  },
+  {
+    "id": "adv-012",
+    "pos": "szeroko",
+    "comp": "szerzej",
+    "sup": "najszerzej",
+    "verb": "uśmiecha się",
+    "fake": "szerszy",
+    "translations": {
+      "en": [
+        "widely",
+        "more widely",
+        "the most widely"
+      ],
+      "ru": [
+        "широко",
+        "шире",
+        "шире всего"
+      ],
+      "uk": [
+        "широко",
+        "ширше",
+        "найширше"
+      ]
+    }
+  },
+  {
+    "id": "adv-013",
+    "pos": "wąsko",
+    "comp": "węziej",
+    "sup": "najwęziej",
+    "fake": "węższy",
+    "translations": {
+      "en": [
+        "narrowly",
+        "more narrowly",
+        "the most narrowly"
+      ],
+      "ru": [
+        "узко",
+        "уже",
+        "уже всего"
+      ],
+      "uk": [
+        "вузько",
+        "вужче",
+        "найвужче"
+      ]
+    }
+  },
+  {
+    "id": "adv-014",
+    "pos": "wysoko",
+    "comp": "wyżej",
+    "sup": "najwyżej",
+    "verb": "skacze",
+    "fake": "wyższy",
+    "translations": {
+      "en": [
+        "high (up)",
+        "higher",
+        "the highest"
+      ],
+      "ru": [
+        "высоко",
+        "выше",
+        "выше всего"
+      ],
+      "uk": [
+        "високо",
+        "вище",
+        "найвище"
+      ]
+    }
+  },
+  {
+    "id": "adv-015",
+    "pos": "nisko",
+    "comp": "niżej",
+    "sup": "najniżej",
+    "verb": "kłania się",
+    "fake": "niższy",
+    "translations": {
+      "en": [
+        "low (down)",
+        "lower",
+        "the lowest"
+      ],
+      "ru": [
+        "низко",
+        "ниже",
+        "ниже всего"
+      ],
+      "uk": [
+        "низько",
+        "нижче",
+        "найнижче"
+      ]
+    }
+  },
+  {
+    "id": "adv-016",
+    "pos": "głęboko",
+    "comp": "głębiej",
+    "sup": "najgłębiej",
+    "verb": "nurkuje",
+    "fake": "głębszy",
+    "translations": {
+      "en": [
+        "deeply",
+        "more deeply",
+        "the most deeply"
+      ],
+      "ru": [
+        "глубоко",
+        "глубже",
+        "глубже всего"
+      ],
+      "uk": [
+        "глибоко",
+        "глибше",
+        "найглибше"
+      ]
+    }
+  },
+  {
+    "id": "adv-017",
+    "pos": "szybko",
+    "comp": "szybciej",
+    "sup": "najszybciej",
+    "verb": "biega",
+    "fake": "szybszy",
+    "translations": {
+      "en": [
+        "quickly",
+        "more quickly",
+        "the most quickly"
+      ],
+      "ru": [
+        "быстро",
+        "быстрее",
+        "быстрее всего"
+      ],
+      "uk": [
+        "швидко",
+        "швидше",
+        "найшвидше"
+      ]
+    }
+  },
+  {
+    "id": "adv-018",
+    "pos": "wolno",
+    "comp": "wolniej",
+    "sup": "najwolniej",
+    "verb": "chodzi",
+    "fake": "wolniejszy",
+    "translations": {
+      "en": [
+        "slowly",
+        "more slowly",
+        "the most slowly"
+      ],
+      "ru": [
+        "медленно",
+        "медленнее",
+        "медленнее всего"
+      ],
+      "uk": [
+        "повільно",
+        "повільніше",
+        "найповільніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-019",
+    "pos": "łatwo",
+    "comp": "łatwiej",
+    "sup": "najłatwiej",
+    "verb": "uczy się",
+    "fake": "łatwiejszy",
+    "translations": {
+      "en": [
+        "easily",
+        "more easily",
+        "the most easily"
+      ],
+      "ru": [
+        "легко",
+        "легче",
+        "легче всего"
+      ],
+      "uk": [
+        "легко",
+        "легше",
+        "найлегше"
+      ]
+    }
+  },
+  {
+    "id": "adv-020",
+    "pos": "trudno",
+    "comp": "trudniej",
+    "sup": "najtrudniej",
+    "fake": "trudniejszy",
+    "translations": {
+      "en": [
+        "with difficulty",
+        "with more difficulty",
+        "with the most difficulty"
+      ],
+      "ru": [
+        "трудно",
+        "труднее",
+        "труднее всего"
+      ],
+      "uk": [
+        "складно",
+        "складніше",
+        "найскладніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-021",
+    "pos": "ciężko",
+    "comp": "ciężej",
+    "sup": "najciężej",
+    "verb": "pracuje",
+    "fake": "cięższy",
+    "translations": {
+      "en": [
+        "heavily / hard",
+        "harder",
+        "the hardest"
+      ],
+      "ru": [
+        "тяжело",
+        "тяжелее",
+        "тяжелее всего"
+      ],
+      "uk": [
+        "тяжко",
+        "тяжче",
+        "найтяжче"
+      ]
+    }
+  },
+  {
+    "id": "adv-022",
+    "pos": "ciepło",
+    "comp": "cieplej",
+    "sup": "najcieplej",
+    "verb": "ubiera się",
+    "fake": "cieplejszy",
+    "translations": {
+      "en": [
+        "warmly",
+        "more warmly",
+        "the most warmly"
+      ],
+      "ru": [
+        "тепло",
+        "теплее",
+        "теплее всего"
+      ],
+      "uk": [
+        "тепло",
+        "тепліше",
+        "найтепліше"
+      ]
+    }
+  },
+  {
+    "id": "adv-023",
+    "pos": "zimno",
+    "comp": "zimniej",
+    "sup": "najzimniej",
+    "verb": "patrzy",
+    "fake": "zimniejszy",
+    "translations": {
+      "en": [
+        "coldly",
+        "more coldly",
+        "the most coldly"
+      ],
+      "ru": [
+        "холодно",
+        "холоднее",
+        "холоднее всего"
+      ],
+      "uk": [
+        "холодно",
+        "холодніше",
+        "найхолодніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-024",
+    "pos": "gorąco",
+    "comp": "goręcej",
+    "sup": "najgoręcej",
+    "verb": "kibicuje",
+    "fake": "gorętszy",
+    "translations": {
+      "en": [
+        "hotly",
+        "more hotly",
+        "the most hotly"
+      ],
+      "ru": [
+        "жарко",
+        "жарче",
+        "жарче всего"
+      ],
+      "uk": [
+        "спекотно",
+        "спекотніше",
+        "найспекотніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-025",
+    "pos": "ładnie",
+    "comp": "ładniej",
+    "sup": "najładniej",
+    "verb": "śpiewa",
+    "fake": "ładniejszy",
+    "translations": {
+      "en": [
+        "nicely / prettily",
+        "more nicely",
+        "the most nicely"
+      ],
+      "ru": [
+        "красиво",
+        "красивее",
+        "красивее всего"
+      ],
+      "uk": [
+        "гарно",
+        "гарніше",
+        "найгарніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-026",
+    "pos": "pięknie",
+    "comp": "piękniej",
+    "sup": "najpiękniej",
+    "verb": "tańczy",
+    "fake": "piękniejszy",
+    "translations": {
+      "en": [
+        "beautifully",
+        "more beautifully",
+        "the most beautifully"
+      ],
+      "ru": [
+        "прекрасно",
+        "прекраснее",
+        "прекраснее всего"
+      ],
+      "uk": [
+        "прекрасно",
+        "прекрасніше",
+        "найпрекрасніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-027",
+    "pos": "wesoło",
+    "comp": "weselej",
+    "sup": "najweselej",
+    "verb": "śmieje się",
+    "fake": "weselszy",
+    "translations": {
+      "en": [
+        "cheerfully",
+        "more cheerfully",
+        "the most cheerfully"
+      ],
+      "ru": [
+        "весело",
+        "веселее",
+        "веселее всего"
+      ],
+      "uk": [
+        "весело",
+        "веселіше",
+        "найвеселіше"
+      ]
+    }
+  },
+  {
+    "id": "adv-028",
+    "pos": "smutno",
+    "comp": "smutniej",
+    "sup": "najsmutniej",
+    "verb": "patrzy",
+    "fake": "smutniejszy",
+    "translations": {
+      "en": [
+        "sadly",
+        "more sadly",
+        "the most sadly"
+      ],
+      "ru": [
+        "грустно",
+        "грустнее",
+        "грустнее всего"
+      ],
+      "uk": [
+        "сумно",
+        "сумніше",
+        "найсумніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-029",
+    "pos": "mądrze",
+    "comp": "mądrzej",
+    "sup": "najmądrzej",
+    "verb": "mówi",
+    "fake": "mądrzejszy",
+    "translations": {
+      "en": [
+        "wisely",
+        "more wisely",
+        "the most wisely"
+      ],
+      "ru": [
+        "умно",
+        "умнее",
+        "умнее всего"
+      ],
+      "uk": [
+        "розумно",
+        "розумніше",
+        "найрозумніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-030",
+    "pos": "głupio",
+    "comp": "głupiej",
+    "sup": "najgłupiej",
+    "verb": "zachowuje się",
+    "fake": "głupszy",
+    "translations": {
+      "en": [
+        "stupidly",
+        "more stupidly",
+        "the most stupidly"
+      ],
+      "ru": [
+        "глупо",
+        "глупее",
+        "глупее всего"
+      ],
+      "uk": [
+        "нерозумно",
+        "нерозумніше",
+        "найнерозумніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-031",
+    "pos": "jasno",
+    "comp": "jaśniej",
+    "sup": "najjaśniej",
+    "verb": "tłumaczy",
+    "fake": "jaśniejszy",
+    "translations": {
+      "en": [
+        "brightly / clearly",
+        "more clearly",
+        "the most clearly"
+      ],
+      "ru": [
+        "ясно",
+        "яснее",
+        "яснее всего"
+      ],
+      "uk": [
+        "ясно",
+        "ясніше",
+        "найясніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-032",
+    "pos": "ciemno",
+    "comp": "ciemniej",
+    "sup": "najciemniej",
+    "fake": "ciemniejszy",
+    "translations": {
+      "en": [
+        "darkly",
+        "more darkly",
+        "the most darkly"
+      ],
+      "ru": [
+        "темно",
+        "темнее",
+        "темнее всего"
+      ],
+      "uk": [
+        "темно",
+        "темніше",
+        "найтемніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-033",
+    "pos": "czysto",
+    "comp": "czyściej",
+    "sup": "najczyściej",
+    "verb": "sprząta",
+    "fake": "czystszy",
+    "translations": {
+      "en": [
+        "cleanly",
+        "more cleanly",
+        "the most cleanly"
+      ],
+      "ru": [
+        "чисто",
+        "чище",
+        "чище всего"
+      ],
+      "uk": [
+        "чисто",
+        "чистіше",
+        "найчистіше"
+      ]
+    }
+  },
+  {
+    "id": "adv-034",
+    "pos": "brudno",
+    "comp": "brudniej",
+    "sup": "najbrudniej",
+    "fake": "brudniejszy",
+    "translations": {
+      "en": [
+        "dirtily",
+        "more dirtily",
+        "the most dirtily"
+      ],
+      "ru": [
+        "грязно",
+        "грязнее",
+        "грязнее всего"
+      ],
+      "uk": [
+        "брудно",
+        "брудніше",
+        "найбрудніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-035",
+    "pos": "wygodnie",
+    "comp": "wygodniej",
+    "sup": "najwygodniej",
+    "verb": "siedzi",
+    "fake": "wygodniejszy",
+    "translations": {
+      "en": [
+        "comfortably",
+        "more comfortably",
+        "the most comfortably"
+      ],
+      "ru": [
+        "удобно",
+        "удобнее",
+        "удобнее всего"
+      ],
+      "uk": [
+        "зручно",
+        "зручніше",
+        "найзручніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-036",
+    "pos": "ciekawie",
+    "comp": "ciekawiej",
+    "sup": "najciekawiej",
+    "verb": "opowiada",
+    "fake": "ciekawszy",
+    "translations": {
+      "en": [
+        "interestingly",
+        "more interestingly",
+        "the most interestingly"
+      ],
+      "ru": [
+        "интересно",
+        "интереснее",
+        "интереснее всего"
+      ],
+      "uk": [
+        "цікаво",
+        "цікавіше",
+        "найцікавіше"
+      ]
+    }
+  },
+  {
+    "id": "adv-037",
+    "pos": "nudno",
+    "comp": "nudniej",
+    "sup": "najnudniej",
+    "verb": "opowiada",
+    "fake": "nudniejszy",
+    "translations": {
+      "en": [
+        "boringly",
+        "more boringly",
+        "the most boringly"
+      ],
+      "ru": [
+        "скучно",
+        "скучнее",
+        "скучнее всего"
+      ],
+      "uk": [
+        "нудно",
+        "нудніше",
+        "найнудніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-038",
+    "pos": "bogato",
+    "comp": "bogaciej",
+    "sup": "najbogaciej",
+    "verb": "żyje",
+    "fake": "bogatszy",
+    "translations": {
+      "en": [
+        "richly",
+        "more richly",
+        "the most richly"
+      ],
+      "ru": [
+        "богато",
+        "богаче",
+        "богаче всего"
+      ],
+      "uk": [
+        "заможно",
+        "заможніше",
+        "найзаможніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-039",
+    "pos": "wcześnie",
+    "comp": "wcześniej",
+    "sup": "najwcześniej",
+    "verb": "wstaje",
+    "fake": "wcześniejszy",
+    "translations": {
+      "en": [
+        "early",
+        "earlier",
+        "the earliest"
+      ],
+      "ru": [
+        "рано",
+        "раньше",
+        "раньше всего"
+      ],
+      "uk": [
+        "рано",
+        "раніше",
+        "найраніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-040",
+    "pos": "późno",
+    "comp": "później",
+    "sup": "najpóźniej",
+    "verb": "wraca",
+    "fake": "późniejszy",
+    "translations": {
+      "en": [
+        "late",
+        "later",
+        "the latest"
+      ],
+      "ru": [
+        "поздно",
+        "позже",
+        "позже всего"
+      ],
+      "uk": [
+        "пізно",
+        "пізніше",
+        "найпізніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-041",
+    "pos": "mocno",
+    "comp": "mocniej",
+    "sup": "najmocniej",
+    "verb": "trzyma",
+    "fake": "mocniejszy",
+    "translations": {
+      "en": [
+        "strongly",
+        "more strongly",
+        "the most strongly"
+      ],
+      "ru": [
+        "сильно",
+        "сильнее",
+        "сильнее всего"
+      ],
+      "uk": [
+        "сильно",
+        "сильніше",
+        "найсильніше"
+      ]
+    }
+  },
+  {
+    "id": "adv-042",
+    "pos": "chętnie",
+    "comp": "chętniej",
+    "sup": "najchętniej",
+    "verb": "pomaga",
+    "fake": "chętniejszy",
+    "translations": {
+      "en": [
+        "willingly / gladly",
+        "more willingly",
+        "the most willingly"
+      ],
+      "ru": [
+        "охотно",
+        "охотнее",
+        "охотнее всего"
+      ],
+      "uk": [
+        "охоче",
+        "охочіше",
+        "найохочіше"
+      ]
+    }
+  },
+  {
+    "id": "adv-043",
+    "pos": "dobrze",
+    "comp": "lepiej",
+    "sup": "najlepiej",
+    "verb": "gotuje",
+    "fake": "dobrzej",
+    "irregular": true,
+    "translations": {
+      "en": [
+        "well",
+        "better",
+        "the best"
+      ],
+      "ru": [
+        "хорошо",
+        "лучше",
+        "лучше всего"
+      ],
+      "uk": [
+        "добре",
+        "краще",
+        "найкраще"
+      ]
+    }
+  },
+  {
+    "id": "adv-044",
+    "pos": "źle",
+    "comp": "gorzej",
+    "sup": "najgorzej",
+    "verb": "śpi",
+    "fake": "źlej",
+    "irregular": true,
+    "translations": {
+      "en": [
+        "badly",
+        "worse",
+        "the worst"
+      ],
+      "ru": [
+        "плохо",
+        "хуже",
+        "хуже всего"
+      ],
+      "uk": [
+        "погано",
+        "гірше",
+        "найгірше"
+      ]
+    }
+  },
+  {
+    "id": "adv-045",
+    "pos": "dużo",
+    "comp": "więcej",
+    "sup": "najwięcej",
+    "verb": "je",
+    "fake": "dużej",
+    "irregular": true,
+    "translations": {
+      "en": [
+        "a lot / much",
+        "more",
+        "the most"
+      ],
+      "ru": [
+        "много",
+        "больше",
+        "больше всего"
+      ],
+      "uk": [
+        "багато",
+        "більше",
+        "найбільше"
+      ]
+    }
+  },
+  {
+    "id": "adv-046",
+    "pos": "mało",
+    "comp": "mniej",
+    "sup": "najmniej",
+    "verb": "je",
+    "fake": "małej",
+    "irregular": true,
+    "translations": {
+      "en": [
+        "a little / few",
+        "less",
+        "the least"
+      ],
+      "ru": [
+        "мало",
+        "меньше",
+        "меньше всего"
+      ],
+      "uk": [
+        "мало",
+        "менше",
+        "найменше"
+      ]
+    }
+  },
+  {
+    "id": "adv-047",
+    "pos": "kolorowo",
+    "comp": "bardziej kolorowo",
+    "sup": "najbardziej kolorowo",
+    "verb": "ubiera się",
+    "fake": "kolorowiej",
+    "analytic": true,
+    "translations": {
+      "en": [
+        "colourfully",
+        "more colourfully",
+        "the most colourfully"
+      ],
+      "ru": [
+        "ярко",
+        "ярче",
+        "ярче всего"
+      ],
+      "uk": [
+        "барвисто",
+        "барвистіше",
+        "найбарвистіше"
+      ]
+    }
+  }
+]

@@ -58,13 +58,22 @@ export interface Topic {
     | 'exam'
     | 'motion'
     | 'pronouncase'
+    | 'wordpick'
+    | 'degree'
+    | 'degreeusage'
   titleKey: string // i18n key, e.g. "topics.vocabulary"
   enabled: boolean // false => shown as "coming soon"
   generator?: string // for type:"generated", maps to a function in lib/generators
   countableId?: string // for type:"counting", which Countable to drill
   verbGroup?: string // for type:"conjugation", which verb group to drill
   pastVerb?: string // for type:"pastverb", which verb's past tense to drill
+  promptKey?: string // optional i18n key overriding the quiz's default prompt
+  // optional cheat-sheet table shown after answering (row = label + 1–2 forms;
+  // a row with one form spans both columns)
+  formTable?: { head: string[]; rows: string[][] }
   pronounCase?: string // for type:"pronouncase", which case (instr/acc/…) to drill
+  degreeMode?: 'translate' | 'transform' // for type:"degree"
+  degreeSet?: 'adj' | 'adv' // for type:"degree": adjectives (default) or adverbs
   filter?: {
     level?: LevelId
     pos?: PartOfSpeech
@@ -238,4 +247,21 @@ export interface Exercise {
   id: string
   prompt: string // shown first (Polish term, or generated sentence)
   answer: string // revealed (native translation, or expected form)
+}
+
+/** An adjective (or adverb) with its three degrees (stopniowanie przymiotników):
+ *  stopień równy / wyższy / najwyższy. `translations[lang]` holds the three
+ *  forms in the same order. `irregular` = nieregularne (dobry → lepszy);
+ *  `analytic` = formed with bardziej / najbardziej. */
+export interface AdjDegreeItem {
+  id: string
+  pos: string
+  comp: string
+  sup: string
+  verb?: string // adverbs only: 3rd-person verb, "Mój brat {verb} lepiej niż my"
+  noun?: string // adjectives only: masculine example noun: "Twój {noun} jest grubszy niż mój"
+  fake?: string // hand-made wrong comparative used as a distractor
+  irregular?: boolean
+  analytic?: boolean
+  translations: Partial<Record<NativeLanguage, [string, string, string]>>
 }

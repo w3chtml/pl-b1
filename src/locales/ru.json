@@ -58,7 +58,20 @@
     "futureByc": "L16 · Будущее время być (będę, będziesz, będzie…)",
     "locative": "L18 · Предложный падеж (miejscownik: o kim? o czym?)",
     "prepositions": "L19 · Предлоги места (na, w, pod, nad, obok…)",
-    "years": "L21 · Годы по-польски (który rok? / kiedy?)"
+    "years": "L21 · Годы по-польски (który rok? / kiedy?)",
+    "clothes": "L23 · Одежда (ubrania)",
+    "clothesQuiz": "L23 · Тест: одежда (ubrania)",
+    "degreeTranslate": "L23 · Степени сравнения: перевод (gruby, grubszy, najgrubszy)",
+    "degreeTransform": "L23 · Степени сравнения: формы (gruby → najgrubszy)",
+    "degreeUsage": "L23 · Сравнение: niż / od / z(e) (grubszy niż mój, najgrubszy ze wszystkich)",
+    "face": "L23 · Лицо (twarz)",
+    "faceQuiz": "L23 · Тест: лицо (twarz)",
+    "advDegreeTranslate": "L24 · Степени сравнения наречий: перевод (tanio, taniej, najtaniej)",
+    "advDegreeTransform": "L24 · Степени сравнения наречий: формы (tanio → najtaniej)",
+    "advDegreeUsage": "L24 · Сравнение наречий: niż / od / z(e) (lepiej niż my, najlepiej ze wszystkich)",
+    "powinien": "L25 · Powinien / powinna / powinno (должен)",
+    "mocConditional": "L26 · Сослагательное наклонение móc (mógłbym, mogłabym…)",
+    "chciecConditional": "L26 · Сослагательное наклонение chcieć (chciałbym, chciałabym…)"
   },
   "instrumental": {
     "prompt": "Выберите правильную форму (творительный падеж):"
@@ -103,7 +116,8 @@
     "prompt": "Как сказать это число по-польски?"
   },
   "pastVerb": {
-    "prompt": "Выберите правильную форму прошедшего времени '{{verb}}':"
+    "prompt": "Выберите правильную форму прошедшего времени '{{verb}}':",
+    "modeCount": "30 вопросов"
   },
   "motion": {
     "prompt": "Выберите правильный глагол движения (учтите: сейчас или обычно, пешком или на транспорте):"
@@ -165,6 +179,37 @@
     "title": "Сессия завершена!",
     "score": "Вы знали {{correct}} из {{total}}",
     "retry": "Тренировать снова",
-    "home": "К уровням"
+    "home": "К темам"
+  },
+  "wordPick": {
+    "toPolish": "Как это по-польски?",
+    "fromPolish": "Что это значит?"
+  },
+  "degree": {
+    "pos": "положительная (stopień równy)",
+    "comp": "сравнительная (stopień wyższy)",
+    "sup": "превосходная (stopień najwyższy)",
+    "toPolish": "Выберите польскую форму:",
+    "fromPolish": "Что это значит?",
+    "given": "Дана форма:",
+    "ask": "Выберите: {{degree}}",
+    "irregular": "Неправильное (nieregularne)",
+    "analytic": "С bardziej / najbardziej"
+  },
+  "degreeUsage": {
+    "prompt": "Выберите ВСЕ правильные варианты:",
+    "check": "Проверить",
+    "ruleComp": "Сравнительная: niż + именительный (niż mój) или od + родительный (od mojego)",
+    "ruleSup": "Превосходная: z / ze + родительный мн. ч. (ze wszystkich)",
+    "ruleCompAdv": "Сравнительная наречий: niż + именительный (niż my) или od + родительный (od nas, ode mnie)"
+  },
+  "powinien": {
+    "prompt": "Выберите правильную форму 'powinien' (должен):"
+  },
+  "session": {
+    "count": "{{count}} вопросов"
+  },
+  "personForm": {
+    "prompt": "Выберите правильную форму '{{verb}}':"
   }
 }

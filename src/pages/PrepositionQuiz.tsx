@@ -1,11 +1,9 @@
 import {
-  Box,
   Button,
   Card,
   Center,
   Container,
   Group,
-  Progress,
   Stack,
   Text,
   Title,
@@ -14,6 +12,9 @@ import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams } from 'react-router-dom'
 import { DataState } from '../components/DataState'
+import { SessionHeader } from '../components/SessionHeader'
+import { useAdaptiveSession } from '../hooks/useAdaptiveSession'
+import { FormTable } from '../components/FormTable'
 import type { NativeLanguage } from '../i18n'
 import { useQuizData } from '../hooks/useQuizData'
 import { shuffle } from '../lib/quizEngine'
@@ -32,27 +33,30 @@ export function PrepositionQuiz() {
     [data],
   )
 
-  const [version, setVersion] = useState(0)
-  const items = useMemo(
-    () => (data ? shuffle(data.prepositions).slice(0, 30) : []),
-    [data, version],
-  )
+  const sessionPool = useMemo(() => data?.prepositions ?? [], [data])
+  const s = useAdaptiveSession({
+    pool: sessionPool,
+    keyOf: (q) => `prep:${q.sentence}`,
+    buildCount: () => shuffle(sessionPool).slice(0, 30),
+    make: (q) => q,
+    itemOf: (q) => q,
+    deps: [data],
+  })
+  const items = s.items
+  const index = s.index
+  const correct = s.correct
 
-  const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<string | null>(null)
-  const [correct, setCorrect] = useState(0)
   // Meaning is a strong giveaway, so it stays hidden until the user asks for it.
   const [showHint, setShowHint] = useState(false)
 
   useEffect(() => {
-    setIndex(0)
     setPicked(null)
-    setCorrect(0)
     setShowHint(false)
-  }, [items])
+  }, [s.session])
 
   const total = items.length
-  const finished = total > 0 && index >= total
+  const finished = s.finished
   const current = items[index]
   const answer = current?.answer ?? ''
 
@@ -66,16 +70,16 @@ export function PrepositionQuiz() {
   const choose = (option: string) => {
     if (picked) return
     setPicked(option)
-    if (option === answer) setCorrect((c) => c + 1)
+    s.record(option === answer)
   }
 
   const next = () => {
     setPicked(null)
     setShowHint(false)
-    setIndex((i) => i + 1)
+    s.advance()
   }
 
-  const restart = () => setVersion((v) => v + 1)
+  const restart = s.restart
   const backTo = topic ? `/level/${topic.level}` : '/'
   const meaning = current
     ? current.translations[nativeLang] ?? current.translations.en ?? ''
@@ -103,7 +107,7 @@ export function PrepositionQuiz() {
                 <Button color="red" onClick={restart}>
                   {t('results.retry')}
                 </Button>
-                <Button component={Link} to="/" variant="default">
+                <Button component={Link} to={backTo} variant="default">
                   {t('results.home')}
                 </Button>
               </Group>
@@ -111,12 +115,7 @@ export function PrepositionQuiz() {
           </Card>
         ) : (
           <Stack gap="md">
-            <Box>
-              <Text size="sm" c="dimmed" ta="center" mb={4}>
-                {t('training.progress', { current: index + 1, total })}
-              </Text>
-              <Progress value={(index / total) * 100} color="red" />
-            </Box>
+            <SessionHeader s={s} />
 
             <Card shadow="sm" padding="xl" radius="md" withBorder mih={160}>
               <Stack align="center" justify="center" gap={8} h="100%">
@@ -189,6 +188,7 @@ export function PrepositionQuiz() {
                 <Button color="red" onClick={next} mt="xs">
                   {t('gender.next')}
                 </Button>
+                {topic?.formTable && <FormTable table={topic.formTable} highlight={answer} />}
               </Stack>
             )}
           </Stack>

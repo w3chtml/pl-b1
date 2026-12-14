@@ -13,7 +13,15 @@
     "type": "gender",
     "titleKey": "topics.gender",
     "enabled": true,
-    "filter": { "level": "A1" }
+    "filter": { "level": "A1" },
+    "formTable": {
+      "head": ["", "ten / ta / to"],
+      "rows": [
+        ["on ♂", "ten"],
+        ["ona ♀", "ta"],
+        ["ono", "to"]
+      ]
+    }
   },
   {
     "id": "counting-years-a1",
@@ -21,7 +29,15 @@
     "type": "counting",
     "titleKey": "topics.countingYears",
     "enabled": true,
-    "countableId": "rok"
+    "countableId": "rok",
+    "formTable": {
+      "head": ["", "rok"],
+      "rows": [
+        ["1", "rok"],
+        ["2–4, 22–24, 32–34…", "lata"],
+        ["5–21, 25–31, 35–41…", "lat"]
+      ]
+    }
   },
   {
     "id": "intro-a1",
@@ -67,21 +83,45 @@
     "level": "A1",
     "type": "instrumental",
     "titleKey": "topics.instrumental",
-    "enabled": true
+    "enabled": true,
+    "formTable": {
+      "head": ["kim? czym?", "przymiotnik", "rzeczownik", "przykład"],
+      "rows": [
+        ["on ♂", "-ym / -im", "-em", "dobrym studentem"],
+        ["ona ♀", "-ą", "-ą", "dobrą studentką"],
+        ["ono", "-ym / -im", "-em", "małym dzieckiem"]
+      ]
+    }
   },
   {
     "id": "accusative-a1",
     "level": "A1",
     "type": "accusative",
     "titleKey": "topics.accusative",
-    "enabled": true
+    "enabled": true,
+    "formTable": {
+      "head": ["kogo? co?", "przymiotnik", "rzeczownik", "przykład"],
+      "rows": [
+        ["ona ♀", "-ą", "-ę", "czarną kawę"],
+        ["on ♂ (osoba, zwierzę)", "-ego", "-a", "dobrego lekarza"],
+        ["on ♂ (rzecz), ono", "= mianownik", "= mianownik", "nowy dom, nowe auto"]
+      ]
+    }
   },
   {
     "id": "genitive-a1",
     "level": "A1",
     "type": "genitive",
     "titleKey": "topics.genitive",
-    "enabled": true
+    "enabled": true,
+    "formTable": {
+      "head": ["kogo? czego?", "przymiotnik", "rzeczownik", "przykład"],
+      "rows": [
+        ["ona ♀", "-ej", "-y / -i", "czarnej kawy"],
+        ["on ♂", "-ego", "-a / -u", "dobrego lekarza, wolnego czasu"],
+        ["ono", "-ego", "-a", "nowego auta"]
+      ]
+    }
   },
   {
     "id": "opis-osoby-a1",
@@ -97,7 +137,19 @@
     "type": "pastverb",
     "titleKey": "topics.pastBe",
     "enabled": true,
-    "pastVerb": "być"
+    "pastVerb": "być",
+    "formTable": {
+      "head": ["", "♂", "♀"],
+      "rows": [
+        ["ja", "byłem", "byłam"],
+        ["ty", "byłeś", "byłaś"],
+        ["on / ona", "był", "była"],
+        ["ono", "było"],
+        ["my", "byliśmy", "byłyśmy"],
+        ["wy", "byliście", "byłyście"],
+        ["oni / one", "byli", "były"]
+      ]
+    }
   },
   {
     "id": "past-czytac-a1",
@@ -105,7 +157,19 @@
     "type": "pastverb",
     "titleKey": "topics.pastRead",
     "enabled": true,
-    "pastVerb": "czytać"
+    "pastVerb": "czytać",
+    "formTable": {
+      "head": ["", "♂", "♀"],
+      "rows": [
+        ["ja", "czytałem", "czytałam"],
+        ["ty", "czytałeś", "czytałaś"],
+        ["on / ona", "czytał", "czytała"],
+        ["ono", "czytało"],
+        ["my", "czytaliśmy", "czytałyśmy"],
+        ["wy", "czytaliście", "czytałyście"],
+        ["oni / one", "czytali", "czytały"]
+      ]
+    }
   },
   {
     "id": "past-miec-a1",
@@ -113,7 +177,19 @@
     "type": "pastverb",
     "titleKey": "topics.pastHave",
     "enabled": true,
-    "pastVerb": "mieć"
+    "pastVerb": "mieć",
+    "formTable": {
+      "head": ["", "♂", "♀"],
+      "rows": [
+        ["ja", "miałem", "miałam"],
+        ["ty", "miałeś", "miałaś"],
+        ["on / ona", "miał", "miała"],
+        ["ono", "miało"],
+        ["my", "mieliśmy", "miałyśmy"],
+        ["wy", "mieliście", "miałyście"],
+        ["oni / one", "mieli", "miały"]
+      ]
+    }
   },
   {
     "id": "past-jesc-a1",
@@ -121,7 +197,19 @@
     "type": "pastverb",
     "titleKey": "topics.pastEat",
     "enabled": true,
-    "pastVerb": "jeść"
+    "pastVerb": "jeść",
+    "formTable": {
+      "head": ["", "♂", "♀"],
+      "rows": [
+        ["ja", "jadłem", "jadłam"],
+        ["ty", "jadłeś", "jadłaś"],
+        ["on / ona", "jadł", "jadła"],
+        ["ono", "jadło"],
+        ["my", "jedliśmy", "jadłyśmy"],
+        ["wy", "jedliście", "jadłyście"],
+        ["oni / one", "jedli", "jadły"]
+      ]
+    }
   },
   {
     "id": "past-isc-a1",
@@ -129,14 +217,38 @@
     "type": "pastverb",
     "titleKey": "topics.pastGo",
     "enabled": true,
-    "pastVerb": "iść / pójść"
+    "pastVerb": "iść / pójść",
+    "formTable": {
+      "head": ["", "♂", "♀"],
+      "rows": [
+        ["ja", "szedłem · poszedłem", "szłam · poszłam"],
+        ["ty", "szedłeś · poszedłeś", "szłaś · poszłaś"],
+        ["on / ona", "szedł · poszedł", "szła · poszła"],
+        ["ono", "szło · poszło"],
+        ["my", "szliśmy · poszliśmy", "szłyśmy · poszłyśmy"],
+        ["wy", "szliście · poszliście", "szłyście · poszłyście"],
+        ["oni / one", "szli · poszli", "szły · poszły"]
+      ]
+    }
   },
   {
     "id": "motion-a1",
     "level": "A1",
     "type": "motion",
     "titleKey": "topics.motion",
-    "enabled": true
+    "enabled": true,
+    "formTable": {
+      "head": ["", "iść", "chodzić", "jechać", "jeździć"],
+      "rows": [
+        ["kiedy? jak?", "teraz · pieszo", "zwykle · pieszo", "teraz · pojazdem", "zwykle · pojazdem"],
+        ["ja", "idę", "chodzę", "jadę", "jeżdżę"],
+        ["ty", "idziesz", "chodzisz", "jedziesz", "jeździsz"],
+        ["on / ona / ono", "idzie", "chodzi", "jedzie", "jeździ"],
+        ["my", "idziemy", "chodzimy", "jedziemy", "jeździmy"],
+        ["wy", "idziecie", "chodzicie", "jedziecie", "jeździcie"],
+        ["oni / one", "idą", "chodzą", "jadą", "jeżdżą"]
+      ]
+    }
   },
   {
     "id": "pronoun-instr-a1",
@@ -144,7 +256,19 @@
     "type": "pronouncase",
     "titleKey": "topics.pronounInstr",
     "enabled": true,
-    "pronounCase": "instr"
+    "pronounCase": "instr",
+    "formTable": {
+      "head": ["", "z kim?"],
+      "rows": [
+        ["ja", "ze mną"],
+        ["ty", "z tobą"],
+        ["on / ono", "z nim"],
+        ["ona", "z nią"],
+        ["my", "z nami"],
+        ["wy", "z wami"],
+        ["oni / one", "z nimi"]
+      ]
+    }
   },
   {
     "id": "pronoun-acc-a1",
@@ -152,28 +276,69 @@
     "type": "pronouncase",
     "titleKey": "topics.pronounAcc",
     "enabled": true,
-    "pronounCase": "acc"
+    "pronounCase": "acc",
+    "formTable": {
+      "head": ["", "kogo? co?", "po przyimku"],
+      "rows": [
+        ["ja", "mnie", "mnie"],
+        ["ty", "cię", "ciebie"],
+        ["on", "go", "niego"],
+        ["ona", "ją", "nią"],
+        ["ono", "je", "nie"],
+        ["my", "nas", "nas"],
+        ["wy", "was", "was"],
+        ["oni", "ich", "nich"],
+        ["one", "je", "nie"]
+      ]
+    }
   },
   {
     "id": "genitive-plural-a1",
     "level": "A1",
     "type": "genitiveplural",
     "titleKey": "topics.genitivePlural",
-    "enabled": true
+    "enabled": true,
+    "formTable": {
+      "head": ["dużo…", "przymiotnik", "rzeczownik", "przykład"],
+      "rows": [
+        ["♂", "-ych / -ich", "-ów (-y / -i)", "miłych studentów, nowych domów"],
+        ["♀", "-ych / -ich", "— (bez końcówki)", "ładnych książek"],
+        ["ono", "-ych / -ich", "— (bez końcówki)", "dużych okien"]
+      ]
+    }
   },
   {
     "id": "shopping-a1",
     "level": "A1",
     "type": "shopping",
     "titleKey": "topics.shopping",
-    "enabled": true
+    "enabled": true,
+    "formTable": {
+      "head": ["ile?", "forma", "przykład"],
+      "rows": [
+        ["1", "mianownik l. poj.", "1 pomidor"],
+        ["2, 3, 4 (22–24…)", "mianownik l. mn.", "2 pomidory"],
+        ["5–21 (25–31…)", "dopełniacz l. mn.", "5 pomidorów"]
+      ]
+    }
   },
   {
     "id": "future-byc-a1",
     "level": "A1",
     "type": "futurebyc",
     "titleKey": "topics.futureByc",
-    "enabled": true
+    "enabled": true,
+    "formTable": {
+      "head": ["", "być"],
+      "rows": [
+        ["ja", "będę"],
+        ["ty", "będziesz"],
+        ["on / ona / ono", "będzie"],
+        ["my", "będziemy"],
+        ["wy", "będziecie"],
+        ["oni / one", "będą"]
+      ]
+    }
   },
   {
     "id": "pronoun-dat-a1",
@@ -181,21 +346,59 @@
     "type": "pronouncase",
     "titleKey": "topics.pronounDat",
     "enabled": true,
-    "pronounCase": "dat"
+    "pronounCase": "dat",
+    "formTable": {
+      "head": ["", "komu? czemu?"],
+      "rows": [
+        ["ja", "mi"],
+        ["ty", "ci"],
+        ["on / ono", "mu"],
+        ["ona", "jej"],
+        ["my", "nam"],
+        ["wy", "wam"],
+        ["oni / one", "im"]
+      ]
+    }
   },
   {
     "id": "locative-a1",
     "level": "A1",
     "type": "locative",
     "titleKey": "topics.locative",
-    "enabled": true
+    "enabled": true,
+    "formTable": {
+      "head": ["o kim? o czym?", "przymiotnik", "rzeczownik", "przykład"],
+      "rows": [
+        ["on ♂", "-ym / -im", "-e / -u", "o starym Krakowie, w nowym domu"],
+        ["ona ♀", "-ej", "-e / -i / -y", "w dużej szkole"],
+        ["ono", "-ym / -im", "-e / -u", "w małym mieście"]
+      ]
+    }
   },
   {
     "id": "prepositions-a1",
     "level": "A1",
     "type": "preposition",
     "titleKey": "topics.prepositions",
-    "enabled": true
+    "enabled": true,
+    "formTable": {
+      "head": ["", "+ przypadek", "przykład"],
+      "rows": [
+        ["na", "miejscownik", "na biurku"],
+        ["w", "miejscownik", "w szafie"],
+        ["przy", "miejscownik", "przy oknie"],
+        ["po", "miejscownik", "po prawej stronie"],
+        ["pod", "narzędnik", "pod stołem"],
+        ["nad", "narzędnik", "nad łóżkiem"],
+        ["przed", "narzędnik", "przed domem"],
+        ["za", "narzędnik", "za drzwiami"],
+        ["między", "narzędnik", "między oknem a drzwiami"],
+        ["obok", "dopełniacz", "obok szafy"],
+        ["koło", "dopełniacz", "koło okna"],
+        ["na wprost", "dopełniacz", "na wprost drzwi"],
+        ["wzdłuż", "dopełniacz", "wzdłuż ściany"]
+      ]
+    }
   },
   {
     "id": "years-a1",
@@ -226,6 +429,150 @@
     "titleKey": "topics.gender",
     "enabled": true,
     "filter": { "level": "A2" }
+  },
+  {
+    "id": "clothes-a2",
+    "level": "A2",
+    "type": "vocabulary",
+    "titleKey": "topics.clothes",
+    "enabled": true,
+    "filter": { "level": "A2", "category": "clothes-l23" }
+  },
+  {
+    "id": "clothes-quiz-a2",
+    "level": "A2",
+    "type": "wordpick",
+    "titleKey": "topics.clothesQuiz",
+    "enabled": true,
+    "filter": { "level": "A2", "category": "clothes-l23" }
+  },
+  {
+    "id": "degree-translate-a2",
+    "level": "A2",
+    "type": "degree",
+    "degreeMode": "translate",
+    "titleKey": "topics.degreeTranslate",
+    "enabled": true
+  },
+  {
+    "id": "degree-transform-a2",
+    "level": "A2",
+    "type": "degree",
+    "degreeMode": "transform",
+    "titleKey": "topics.degreeTransform",
+    "enabled": true
+  },
+  {
+    "id": "degree-usage-a2",
+    "level": "A2",
+    "type": "degreeusage",
+    "titleKey": "topics.degreeUsage",
+    "enabled": true
+  },
+  {
+    "id": "face-a2",
+    "level": "A2",
+    "type": "vocabulary",
+    "titleKey": "topics.face",
+    "enabled": true,
+    "filter": { "level": "A2", "category": "face-l23" }
+  },
+  {
+    "id": "face-quiz-a2",
+    "level": "A2",
+    "type": "wordpick",
+    "titleKey": "topics.faceQuiz",
+    "enabled": true,
+    "filter": { "level": "A2", "category": "face-l23" }
+  },
+  {
+    "id": "adv-degree-translate-a2",
+    "level": "A2",
+    "type": "degree",
+    "degreeMode": "translate",
+    "degreeSet": "adv",
+    "titleKey": "topics.advDegreeTranslate",
+    "enabled": true
+  },
+  {
+    "id": "adv-degree-transform-a2",
+    "level": "A2",
+    "type": "degree",
+    "degreeMode": "transform",
+    "degreeSet": "adv",
+    "titleKey": "topics.advDegreeTransform",
+    "enabled": true
+  },
+  {
+    "id": "adv-degree-usage-a2",
+    "level": "A2",
+    "type": "degreeusage",
+    "degreeSet": "adv",
+    "titleKey": "topics.advDegreeUsage",
+    "enabled": true
+  },
+  {
+    "id": "powinien-a2",
+    "level": "A2",
+    "type": "pastverb",
+    "titleKey": "topics.powinien",
+    "promptKey": "powinien.prompt",
+    "enabled": true,
+    "pastVerb": "powinien",
+    "formTable": {
+      "head": ["", "♂", "♀"],
+      "rows": [
+        ["ja", "powinienem", "powinnam"],
+        ["ty", "powinieneś", "powinnaś"],
+        ["on / ona", "powinien", "powinna"],
+        ["ono, dziecko", "powinno"],
+        ["my", "powinniśmy", "powinnyśmy"],
+        ["wy", "powinniście", "powinnyście"],
+        ["oni / one, dzieci", "powinni", "powinny"]
+      ]
+    }
+  },
+  {
+    "id": "moc-conditional-a2",
+    "level": "A2",
+    "type": "pastverb",
+    "titleKey": "topics.mocConditional",
+    "promptKey": "personForm.prompt",
+    "enabled": true,
+    "pastVerb": "móc (tryb przypuszczający)",
+    "formTable": {
+      "head": ["", "♂", "♀"],
+      "rows": [
+        ["ja", "mógłbym", "mogłabym"],
+        ["ty", "mógłbyś", "mogłabyś"],
+        ["on / ona", "mógłby", "mogłaby"],
+        ["ono, dziecko", "mogłoby"],
+        ["my", "moglibyśmy", "mogłybyśmy"],
+        ["wy", "moglibyście", "mogłybyście"],
+        ["oni / one, dzieci", "mogliby", "mogłyby"]
+      ]
+    }
+  },
+  {
+    "id": "chciec-conditional-a2",
+    "level": "A2",
+    "type": "pastverb",
+    "titleKey": "topics.chciecConditional",
+    "promptKey": "personForm.prompt",
+    "enabled": true,
+    "pastVerb": "chcieć (tryb przypuszczający)",
+    "formTable": {
+      "head": ["", "♂", "♀"],
+      "rows": [
+        ["ja", "chciałbym", "chciałabym"],
+        ["ty", "chciałbyś", "chciałabyś"],
+        ["on / ona", "chciałby", "chciałaby"],
+        ["ono, dziecko", "chciałoby"],
+        ["my", "chcielibyśmy", "chciałybyśmy"],
+        ["wy", "chcielibyście", "chciałybyście"],
+        ["oni / one, dzieci", "chcieliby", "chciałyby"]
+      ]
+    }
   },
   {
     "id": "vocab-b1",

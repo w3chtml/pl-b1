@@ -1,11 +1,9 @@
 import {
-  Box,
   Button,
   Card,
   Center,
   Container,
   Group,
-  Progress,
   Stack,
   Text,
   Title,
@@ -14,6 +12,9 @@ import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams } from 'react-router-dom'
 import { DataState } from '../components/DataState'
+import { SessionHeader } from '../components/SessionHeader'
+import { useAdaptiveSession } from '../hooks/useAdaptiveSession'
+import { FormTable } from '../components/FormTable'
 import type { NativeLanguage } from '../i18n'
 import { useQuizData } from '../hooks/useQuizData'
 import { buildCountingQuiz, polishCountForm, type CountForm } from '../lib/quizEngine'
@@ -27,36 +28,43 @@ export function CountingQuiz() {
   const topic = data?.topics.find((tp) => tp.id === topicId)
   const countable = data?.countables.find((c) => c.id === topic?.countableId)
 
-  const [version, setVersion] = useState(0)
-  const numbers = useMemo(() => buildCountingQuiz(40), [version])
+  const sessionPool = useMemo(() => Array.from({ length: 99 }, (_, i) => i + 1), [])
+  const s = useAdaptiveSession({
+    pool: sessionPool,
+    keyOf: (n) => `cnt:${topic?.countableId}:${n}`,
+    buildCount: () => buildCountingQuiz(40),
+    make: (n) => n,
+    itemOf: (n) => n,
+    deps: [topic],
+    size: 40,
+  })
+  const numbers = s.items
+  const index = s.index
+  const correct = s.correct
 
-  const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<CountForm | null>(null)
-  const [correct, setCorrect] = useState(0)
 
   useEffect(() => {
-    setIndex(0)
     setPicked(null)
-    setCorrect(0)
-  }, [numbers])
+  }, [s.session])
 
   const total = numbers.length
-  const finished = total > 0 && index >= total
+  const finished = s.finished
   const n = numbers[index]
   const answerForm = n != null ? polishCountForm(n) : 'one'
 
   const choose = (form: CountForm) => {
     if (picked) return
     setPicked(form)
-    if (form === answerForm) setCorrect((c) => c + 1)
+    s.record(form === answerForm)
   }
 
   const next = () => {
     setPicked(null)
-    setIndex((i) => i + 1)
+    s.advance()
   }
 
-  const restart = () => setVersion((v) => v + 1)
+  const restart = s.restart
   const backTo = topic ? `/level/${topic.level}` : '/'
 
   const forms: CountForm[] = ['one', 'few', 'many']
@@ -84,7 +92,7 @@ export function CountingQuiz() {
                 <Button color="red" onClick={restart}>
                   {t('results.retry')}
                 </Button>
-                <Button component={Link} to="/" variant="default">
+                <Button component={Link} to={backTo} variant="default">
                   {t('results.home')}
                 </Button>
               </Group>
@@ -92,12 +100,7 @@ export function CountingQuiz() {
           </Card>
         ) : (
           <Stack gap="md">
-            <Box>
-              <Text size="sm" c="dimmed" ta="center" mb={4}>
-                {t('training.progress', { current: index + 1, total })}
-              </Text>
-              <Progress value={(index / total) * 100} color="red" />
-            </Box>
+            <SessionHeader s={s} />
 
             <Card shadow="sm" padding="xl" radius="md" withBorder mih={160}>
               <Stack align="center" justify="center" gap={4} h="100%">
@@ -155,6 +158,7 @@ export function CountingQuiz() {
                 <Button color="red" onClick={next} mt="xs">
                   {t('gender.next')}
                 </Button>
+                {topic?.formTable && <FormTable table={topic.formTable} highlight={countable[answerForm]} />}
               </Stack>
             )}
           </Stack>

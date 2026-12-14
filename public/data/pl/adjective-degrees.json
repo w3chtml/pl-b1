@@ -1,0 +1,1571 @@
+[
+  {
+    "id": "deg-001",
+    "pos": "gruby",
+    "comp": "grubszy",
+    "sup": "najgrubszy",
+    "noun": "kot",
+    "translations": {
+      "en": [
+        "fat / thick",
+        "fatter",
+        "the fattest"
+      ],
+      "ru": [
+        "толстый",
+        "толще",
+        "самый толстый"
+      ],
+      "uk": [
+        "товстий",
+        "товщий",
+        "найтовщий"
+      ]
+    }
+  },
+  {
+    "id": "deg-002",
+    "pos": "chudy",
+    "comp": "chudszy",
+    "sup": "najchudszy",
+    "noun": "kot",
+    "translations": {
+      "en": [
+        "thin / skinny",
+        "thinner",
+        "the thinnest"
+      ],
+      "ru": [
+        "худой",
+        "худее",
+        "самый худой"
+      ],
+      "uk": [
+        "худий",
+        "худіший",
+        "найхудіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-003",
+    "pos": "młody",
+    "comp": "młodszy",
+    "sup": "najmłodszy",
+    "noun": "brat",
+    "translations": {
+      "en": [
+        "young",
+        "younger",
+        "the youngest"
+      ],
+      "ru": [
+        "молодой",
+        "моложе",
+        "самый молодой"
+      ],
+      "uk": [
+        "молодий",
+        "молодший",
+        "наймолодший"
+      ]
+    }
+  },
+  {
+    "id": "deg-004",
+    "pos": "stary",
+    "comp": "starszy",
+    "sup": "najstarszy",
+    "noun": "samochód",
+    "translations": {
+      "en": [
+        "old",
+        "older",
+        "the oldest"
+      ],
+      "ru": [
+        "старый",
+        "старше",
+        "самый старый"
+      ],
+      "uk": [
+        "старий",
+        "старший",
+        "найстарший"
+      ]
+    }
+  },
+  {
+    "id": "deg-005",
+    "pos": "nowy",
+    "comp": "nowszy",
+    "sup": "najnowszy",
+    "noun": "telefon",
+    "translations": {
+      "en": [
+        "new",
+        "newer",
+        "the newest"
+      ],
+      "ru": [
+        "новый",
+        "новее",
+        "самый новый"
+      ],
+      "uk": [
+        "новий",
+        "новіший",
+        "найновіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-006",
+    "pos": "ładny",
+    "comp": "ładniejszy",
+    "sup": "najładniejszy",
+    "noun": "ogród",
+    "translations": {
+      "en": [
+        "pretty",
+        "prettier",
+        "the prettiest"
+      ],
+      "ru": [
+        "красивый",
+        "красивее",
+        "самый красивый"
+      ],
+      "uk": [
+        "гарний",
+        "гарніший",
+        "найгарніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-007",
+    "pos": "piękny",
+    "comp": "piękniejszy",
+    "sup": "najpiękniejszy",
+    "noun": "ogród",
+    "translations": {
+      "en": [
+        "beautiful",
+        "more beautiful",
+        "the most beautiful"
+      ],
+      "ru": [
+        "прекрасный",
+        "прекраснее",
+        "самый прекрасный"
+      ],
+      "uk": [
+        "прекрасний",
+        "прекрасніший",
+        "найпрекрасніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-008",
+    "pos": "brzydki",
+    "comp": "brzydszy",
+    "sup": "najbrzydszy",
+    "noun": "obraz",
+    "translations": {
+      "en": [
+        "ugly",
+        "uglier",
+        "the ugliest"
+      ],
+      "ru": [
+        "некрасивый",
+        "некрасивее",
+        "самый некрасивый"
+      ],
+      "uk": [
+        "негарний",
+        "негарніший",
+        "найнегарніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-009",
+    "pos": "tani",
+    "comp": "tańszy",
+    "sup": "najtańszy",
+    "noun": "bilet",
+    "translations": {
+      "en": [
+        "cheap",
+        "cheaper",
+        "the cheapest"
+      ],
+      "ru": [
+        "дешёвый",
+        "дешевле",
+        "самый дешёвый"
+      ],
+      "uk": [
+        "дешевий",
+        "дешевший",
+        "найдешевший"
+      ]
+    }
+  },
+  {
+    "id": "deg-010",
+    "pos": "drogi",
+    "comp": "droższy",
+    "sup": "najdroższy",
+    "noun": "samochód",
+    "translations": {
+      "en": [
+        "expensive",
+        "more expensive",
+        "the most expensive"
+      ],
+      "ru": [
+        "дорогой",
+        "дороже",
+        "самый дорогой"
+      ],
+      "uk": [
+        "дорогий",
+        "дорожчий",
+        "найдорожчий"
+      ]
+    }
+  },
+  {
+    "id": "deg-011",
+    "pos": "wysoki",
+    "comp": "wyższy",
+    "sup": "najwyższy",
+    "noun": "brat",
+    "translations": {
+      "en": [
+        "tall / high",
+        "taller",
+        "the tallest"
+      ],
+      "ru": [
+        "высокий",
+        "выше",
+        "самый высокий"
+      ],
+      "uk": [
+        "високий",
+        "вищий",
+        "найвищий"
+      ]
+    }
+  },
+  {
+    "id": "deg-012",
+    "pos": "niski",
+    "comp": "niższy",
+    "sup": "najniższy",
+    "noun": "stół",
+    "translations": {
+      "en": [
+        "short / low",
+        "lower",
+        "the lowest"
+      ],
+      "ru": [
+        "низкий",
+        "ниже",
+        "самый низкий"
+      ],
+      "uk": [
+        "низький",
+        "нижчий",
+        "найнижчий"
+      ]
+    }
+  },
+  {
+    "id": "deg-013",
+    "pos": "szybki",
+    "comp": "szybszy",
+    "sup": "najszybszy",
+    "noun": "samochód",
+    "translations": {
+      "en": [
+        "fast",
+        "faster",
+        "the fastest"
+      ],
+      "ru": [
+        "быстрый",
+        "быстрее",
+        "самый быстрый"
+      ],
+      "uk": [
+        "швидкий",
+        "швидший",
+        "найшвидший"
+      ]
+    }
+  },
+  {
+    "id": "deg-014",
+    "pos": "wolny",
+    "comp": "wolniejszy",
+    "sup": "najwolniejszy",
+    "noun": "komputer",
+    "translations": {
+      "en": [
+        "slow",
+        "slower",
+        "the slowest"
+      ],
+      "ru": [
+        "медленный",
+        "медленнее",
+        "самый медленный"
+      ],
+      "uk": [
+        "повільний",
+        "повільніший",
+        "найповільніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-015",
+    "pos": "długi",
+    "comp": "dłuższy",
+    "sup": "najdłuższy",
+    "noun": "film",
+    "translations": {
+      "en": [
+        "long",
+        "longer",
+        "the longest"
+      ],
+      "ru": [
+        "длинный",
+        "длиннее",
+        "самый длинный"
+      ],
+      "uk": [
+        "довгий",
+        "довший",
+        "найдовший"
+      ]
+    }
+  },
+  {
+    "id": "deg-016",
+    "pos": "krótki",
+    "comp": "krótszy",
+    "sup": "najkrótszy",
+    "noun": "film",
+    "translations": {
+      "en": [
+        "short",
+        "shorter",
+        "the shortest"
+      ],
+      "ru": [
+        "короткий",
+        "короче",
+        "самый короткий"
+      ],
+      "uk": [
+        "короткий",
+        "коротший",
+        "найкоротший"
+      ]
+    }
+  },
+  {
+    "id": "deg-017",
+    "pos": "szeroki",
+    "comp": "szerszy",
+    "sup": "najszerszy",
+    "noun": "korytarz",
+    "translations": {
+      "en": [
+        "wide",
+        "wider",
+        "the widest"
+      ],
+      "ru": [
+        "широкий",
+        "шире",
+        "самый широкий"
+      ],
+      "uk": [
+        "широкий",
+        "ширший",
+        "найширший"
+      ]
+    }
+  },
+  {
+    "id": "deg-018",
+    "pos": "wąski",
+    "comp": "węższy",
+    "sup": "najwęższy",
+    "noun": "korytarz",
+    "translations": {
+      "en": [
+        "narrow",
+        "narrower",
+        "the narrowest"
+      ],
+      "ru": [
+        "узкий",
+        "уже",
+        "самый узкий"
+      ],
+      "uk": [
+        "вузький",
+        "вужчий",
+        "найвужчий"
+      ]
+    }
+  },
+  {
+    "id": "deg-019",
+    "pos": "głęboki",
+    "comp": "głębszy",
+    "sup": "najgłębszy",
+    "noun": "basen",
+    "translations": {
+      "en": [
+        "deep",
+        "deeper",
+        "the deepest"
+      ],
+      "ru": [
+        "глубокий",
+        "глубже",
+        "самый глубокий"
+      ],
+      "uk": [
+        "глибокий",
+        "глибший",
+        "найглибший"
+      ]
+    }
+  },
+  {
+    "id": "deg-020",
+    "pos": "bliski",
+    "comp": "bliższy",
+    "sup": "najbliższy",
+    "noun": "sklep",
+    "translations": {
+      "en": [
+        "near / close",
+        "nearer",
+        "the nearest"
+      ],
+      "ru": [
+        "близкий",
+        "ближе",
+        "самый близкий"
+      ],
+      "uk": [
+        "близький",
+        "ближчий",
+        "найближчий"
+      ]
+    }
+  },
+  {
+    "id": "deg-021",
+    "pos": "daleki",
+    "comp": "dalszy",
+    "sup": "najdalszy",
+    "noun": "dom",
+    "translations": {
+      "en": [
+        "far",
+        "farther",
+        "the farthest"
+      ],
+      "ru": [
+        "далёкий",
+        "дальше",
+        "самый далёкий"
+      ],
+      "uk": [
+        "далекий",
+        "дальший",
+        "найдальший"
+      ]
+    }
+  },
+  {
+    "id": "deg-022",
+    "pos": "ciężki",
+    "comp": "cięższy",
+    "sup": "najcięższy",
+    "noun": "plecak",
+    "translations": {
+      "en": [
+        "heavy",
+        "heavier",
+        "the heaviest"
+      ],
+      "ru": [
+        "тяжёлый",
+        "тяжелее",
+        "самый тяжёлый"
+      ],
+      "uk": [
+        "важкий",
+        "важчий",
+        "найважчий"
+      ]
+    }
+  },
+  {
+    "id": "deg-023",
+    "pos": "lekki",
+    "comp": "lżejszy",
+    "sup": "najlżejszy",
+    "noun": "plecak",
+    "translations": {
+      "en": [
+        "light (weight)",
+        "lighter",
+        "the lightest"
+      ],
+      "ru": [
+        "лёгкий",
+        "легче",
+        "самый лёгкий"
+      ],
+      "uk": [
+        "легкий",
+        "легший",
+        "найлегший"
+      ]
+    }
+  },
+  {
+    "id": "deg-024",
+    "pos": "łatwy",
+    "comp": "łatwiejszy",
+    "sup": "najłatwiejszy",
+    "noun": "test",
+    "translations": {
+      "en": [
+        "easy",
+        "easier",
+        "the easiest"
+      ],
+      "ru": [
+        "простой",
+        "проще",
+        "самый простой"
+      ],
+      "uk": [
+        "простий",
+        "простіший",
+        "найпростіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-025",
+    "pos": "trudny",
+    "comp": "trudniejszy",
+    "sup": "najtrudniejszy",
+    "noun": "test",
+    "translations": {
+      "en": [
+        "difficult",
+        "more difficult",
+        "the most difficult"
+      ],
+      "ru": [
+        "трудный",
+        "труднее",
+        "самый трудный"
+      ],
+      "uk": [
+        "складний",
+        "складніший",
+        "найскладніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-026",
+    "pos": "ciepły",
+    "comp": "cieplejszy",
+    "sup": "najcieplejszy",
+    "noun": "sweter",
+    "translations": {
+      "en": [
+        "warm",
+        "warmer",
+        "the warmest"
+      ],
+      "ru": [
+        "тёплый",
+        "теплее",
+        "самый тёплый"
+      ],
+      "uk": [
+        "теплий",
+        "тепліший",
+        "найтепліший"
+      ]
+    }
+  },
+  {
+    "id": "deg-027",
+    "pos": "zimny",
+    "comp": "zimniejszy",
+    "sup": "najzimniejszy",
+    "noun": "pokój",
+    "translations": {
+      "en": [
+        "cold",
+        "colder",
+        "the coldest"
+      ],
+      "ru": [
+        "холодный",
+        "холоднее",
+        "самый холодный"
+      ],
+      "uk": [
+        "холодний",
+        "холодніший",
+        "найхолодніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-028",
+    "pos": "gorący",
+    "comp": "gorętszy",
+    "sup": "najgorętszy",
+    "noun": "obiad",
+    "translations": {
+      "en": [
+        "hot",
+        "hotter",
+        "the hottest"
+      ],
+      "ru": [
+        "горячий",
+        "горячее",
+        "самый горячий"
+      ],
+      "uk": [
+        "гарячий",
+        "гарячіший",
+        "найгарячіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-029",
+    "pos": "miły",
+    "comp": "milszy",
+    "sup": "najmilszy",
+    "noun": "sąsiad",
+    "translations": {
+      "en": [
+        "nice / kind",
+        "nicer",
+        "the nicest"
+      ],
+      "ru": [
+        "милый",
+        "милее",
+        "самый милый"
+      ],
+      "uk": [
+        "милий",
+        "миліший",
+        "наймиліший"
+      ]
+    }
+  },
+  {
+    "id": "deg-030",
+    "pos": "wesoły",
+    "comp": "weselszy",
+    "sup": "najweselszy",
+    "noun": "pies",
+    "translations": {
+      "en": [
+        "cheerful",
+        "more cheerful",
+        "the most cheerful"
+      ],
+      "ru": [
+        "весёлый",
+        "веселее",
+        "самый весёлый"
+      ],
+      "uk": [
+        "веселий",
+        "веселіший",
+        "найвеселіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-031",
+    "pos": "smutny",
+    "comp": "smutniejszy",
+    "sup": "najsmutniejszy",
+    "noun": "pies",
+    "translations": {
+      "en": [
+        "sad",
+        "sadder",
+        "the saddest"
+      ],
+      "ru": [
+        "грустный",
+        "грустнее",
+        "самый грустный"
+      ],
+      "uk": [
+        "сумний",
+        "сумніший",
+        "найсумніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-032",
+    "pos": "mądry",
+    "comp": "mądrzejszy",
+    "sup": "najmądrzejszy",
+    "noun": "pies",
+    "translations": {
+      "en": [
+        "wise / clever",
+        "wiser",
+        "the wisest"
+      ],
+      "ru": [
+        "умный",
+        "умнее",
+        "самый умный"
+      ],
+      "uk": [
+        "розумний",
+        "розумніший",
+        "найрозумніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-033",
+    "pos": "głupi",
+    "comp": "głupszy",
+    "sup": "najgłupszy",
+    "noun": "pomysł",
+    "translations": {
+      "en": [
+        "stupid",
+        "more stupid",
+        "the most stupid"
+      ],
+      "ru": [
+        "глупый",
+        "глупее",
+        "самый глупый"
+      ],
+      "uk": [
+        "дурний",
+        "дурніший",
+        "найдурніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-034",
+    "pos": "biały",
+    "comp": "bielszy",
+    "sup": "najbielszy",
+    "noun": "samochód",
+    "translations": {
+      "en": [
+        "white",
+        "whiter",
+        "the whitest"
+      ],
+      "ru": [
+        "белый",
+        "белее",
+        "самый белый"
+      ],
+      "uk": [
+        "білий",
+        "біліший",
+        "найбіліший"
+      ]
+    }
+  },
+  {
+    "id": "deg-035",
+    "pos": "czarny",
+    "comp": "czarniejszy",
+    "sup": "najczarniejszy",
+    "noun": "samochód",
+    "translations": {
+      "en": [
+        "black",
+        "blacker",
+        "the blackest"
+      ],
+      "ru": [
+        "чёрный",
+        "чернее",
+        "самый чёрный"
+      ],
+      "uk": [
+        "чорний",
+        "чорніший",
+        "найчорніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-036",
+    "pos": "jasny",
+    "comp": "jaśniejszy",
+    "sup": "najjaśniejszy",
+    "noun": "pokój",
+    "translations": {
+      "en": [
+        "bright / light",
+        "brighter",
+        "the brightest"
+      ],
+      "ru": [
+        "светлый",
+        "светлее",
+        "самый светлый"
+      ],
+      "uk": [
+        "світлий",
+        "світліший",
+        "найсвітліший"
+      ]
+    }
+  },
+  {
+    "id": "deg-037",
+    "pos": "ciemny",
+    "comp": "ciemniejszy",
+    "sup": "najciemniejszy",
+    "noun": "pokój",
+    "translations": {
+      "en": [
+        "dark",
+        "darker",
+        "the darkest"
+      ],
+      "ru": [
+        "тёмный",
+        "темнее",
+        "самый тёмный"
+      ],
+      "uk": [
+        "темний",
+        "темніший",
+        "найтемніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-038",
+    "pos": "grzeczny",
+    "comp": "grzeczniejszy",
+    "sup": "najgrzeczniejszy",
+    "noun": "syn",
+    "translations": {
+      "en": [
+        "polite / well-behaved",
+        "more polite",
+        "the most polite"
+      ],
+      "ru": [
+        "вежливый",
+        "вежливее",
+        "самый вежливый"
+      ],
+      "uk": [
+        "чемний",
+        "чемніший",
+        "найчемніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-039",
+    "pos": "silny",
+    "comp": "silniejszy",
+    "sup": "najsilniejszy",
+    "noun": "brat",
+    "translations": {
+      "en": [
+        "strong",
+        "stronger",
+        "the strongest"
+      ],
+      "ru": [
+        "сильный",
+        "сильнее",
+        "самый сильный"
+      ],
+      "uk": [
+        "сильний",
+        "сильніший",
+        "найсильніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-040",
+    "pos": "słaby",
+    "comp": "słabszy",
+    "sup": "najsłabszy",
+    "noun": "komputer",
+    "translations": {
+      "en": [
+        "weak",
+        "weaker",
+        "the weakest"
+      ],
+      "ru": [
+        "слабый",
+        "слабее",
+        "самый слабый"
+      ],
+      "uk": [
+        "слабкий",
+        "слабший",
+        "найслабший"
+      ]
+    }
+  },
+  {
+    "id": "deg-041",
+    "pos": "bogaty",
+    "comp": "bogatszy",
+    "sup": "najbogatszy",
+    "noun": "sąsiad",
+    "translations": {
+      "en": [
+        "rich",
+        "richer",
+        "the richest"
+      ],
+      "ru": [
+        "богатый",
+        "богаче",
+        "самый богатый"
+      ],
+      "uk": [
+        "багатий",
+        "багатший",
+        "найбагатший"
+      ]
+    }
+  },
+  {
+    "id": "deg-042",
+    "pos": "biedny",
+    "comp": "biedniejszy",
+    "sup": "najbiedniejszy",
+    "noun": "sąsiad",
+    "translations": {
+      "en": [
+        "poor",
+        "poorer",
+        "the poorest"
+      ],
+      "ru": [
+        "бедный",
+        "беднее",
+        "самый бедный"
+      ],
+      "uk": [
+        "бідний",
+        "бідніший",
+        "найбідніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-043",
+    "pos": "czysty",
+    "comp": "czystszy",
+    "sup": "najczystszy",
+    "noun": "pokój",
+    "translations": {
+      "en": [
+        "clean",
+        "cleaner",
+        "the cleanest"
+      ],
+      "ru": [
+        "чистый",
+        "чище",
+        "самый чистый"
+      ],
+      "uk": [
+        "чистий",
+        "чистіший",
+        "найчистіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-044",
+    "pos": "brudny",
+    "comp": "brudniejszy",
+    "sup": "najbrudniejszy",
+    "noun": "pokój",
+    "translations": {
+      "en": [
+        "dirty",
+        "dirtier",
+        "the dirtiest"
+      ],
+      "ru": [
+        "грязный",
+        "грязнее",
+        "самый грязный"
+      ],
+      "uk": [
+        "брудний",
+        "брудніший",
+        "найбрудніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-045",
+    "pos": "cichy",
+    "comp": "cichszy",
+    "sup": "najcichszy",
+    "noun": "sąsiad",
+    "translations": {
+      "en": [
+        "quiet",
+        "quieter",
+        "the quietest"
+      ],
+      "ru": [
+        "тихий",
+        "тише",
+        "самый тихий"
+      ],
+      "uk": [
+        "тихий",
+        "тихіший",
+        "найтихіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-046",
+    "pos": "głośny",
+    "comp": "głośniejszy",
+    "sup": "najgłośniejszy",
+    "noun": "sąsiad",
+    "translations": {
+      "en": [
+        "loud",
+        "louder",
+        "the loudest"
+      ],
+      "ru": [
+        "громкий",
+        "громче",
+        "самый громкий"
+      ],
+      "uk": [
+        "гучний",
+        "гучніший",
+        "найгучніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-047",
+    "pos": "zdrowy",
+    "comp": "zdrowszy",
+    "sup": "najzdrowszy",
+    "noun": "obiad",
+    "translations": {
+      "en": [
+        "healthy",
+        "healthier",
+        "the healthiest"
+      ],
+      "ru": [
+        "здоровый",
+        "здоровее",
+        "самый здоровый"
+      ],
+      "uk": [
+        "здоровий",
+        "здоровіший",
+        "найздоровіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-048",
+    "pos": "częsty",
+    "comp": "częstszy",
+    "sup": "najczęstszy",
+    "noun": "błąd",
+    "translations": {
+      "en": [
+        "frequent",
+        "more frequent",
+        "the most frequent"
+      ],
+      "ru": [
+        "частый",
+        "чаще",
+        "самый частый"
+      ],
+      "uk": [
+        "частий",
+        "частіший",
+        "найчастіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-049",
+    "pos": "rzadki",
+    "comp": "rzadszy",
+    "sup": "najrzadszy",
+    "noun": "znaczek",
+    "translations": {
+      "en": [
+        "rare",
+        "rarer",
+        "the rarest"
+      ],
+      "ru": [
+        "редкий",
+        "реже",
+        "самый редкий"
+      ],
+      "uk": [
+        "рідкісний",
+        "рідкісніший",
+        "найрідкісніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-050",
+    "pos": "gęsty",
+    "comp": "gęstszy",
+    "sup": "najgęstszy",
+    "noun": "las",
+    "translations": {
+      "en": [
+        "dense / thick",
+        "denser",
+        "the densest"
+      ],
+      "ru": [
+        "густой",
+        "гуще",
+        "самый густой"
+      ],
+      "uk": [
+        "густий",
+        "густіший",
+        "найгустіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-051",
+    "pos": "słodki",
+    "comp": "słodszy",
+    "sup": "najsłodszy",
+    "noun": "deser",
+    "translations": {
+      "en": [
+        "sweet",
+        "sweeter",
+        "the sweetest"
+      ],
+      "ru": [
+        "сладкий",
+        "слаще",
+        "самый сладкий"
+      ],
+      "uk": [
+        "солодкий",
+        "солодший",
+        "найсолодший"
+      ]
+    }
+  },
+  {
+    "id": "deg-052",
+    "pos": "ostry",
+    "comp": "ostrzejszy",
+    "sup": "najostrzejszy",
+    "noun": "nóż",
+    "translations": {
+      "en": [
+        "sharp / spicy",
+        "sharper",
+        "the sharpest"
+      ],
+      "ru": [
+        "острый",
+        "острее",
+        "самый острый"
+      ],
+      "uk": [
+        "гострий",
+        "гостріший",
+        "найгостріший"
+      ]
+    }
+  },
+  {
+    "id": "deg-053",
+    "pos": "wygodny",
+    "comp": "wygodniejszy",
+    "sup": "najwygodniejszy",
+    "noun": "fotel",
+    "translations": {
+      "en": [
+        "comfortable",
+        "more comfortable",
+        "the most comfortable"
+      ],
+      "ru": [
+        "удобный",
+        "удобнее",
+        "самый удобный"
+      ],
+      "uk": [
+        "зручний",
+        "зручніший",
+        "найзручніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-054",
+    "pos": "ważny",
+    "comp": "ważniejszy",
+    "sup": "najważniejszy",
+    "noun": "egzamin",
+    "translations": {
+      "en": [
+        "important",
+        "more important",
+        "the most important"
+      ],
+      "ru": [
+        "важный",
+        "важнее",
+        "самый важный"
+      ],
+      "uk": [
+        "важливий",
+        "важливіший",
+        "найважливіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-055",
+    "pos": "ciekawy",
+    "comp": "ciekawszy",
+    "sup": "najciekawszy",
+    "noun": "film",
+    "translations": {
+      "en": [
+        "interesting",
+        "more interesting",
+        "the most interesting"
+      ],
+      "ru": [
+        "интересный",
+        "интереснее",
+        "самый интересный"
+      ],
+      "uk": [
+        "цікавий",
+        "цікавіший",
+        "найцікавіший"
+      ]
+    }
+  },
+  {
+    "id": "deg-056",
+    "pos": "nudny",
+    "comp": "nudniejszy",
+    "sup": "najnudniejszy",
+    "noun": "film",
+    "translations": {
+      "en": [
+        "boring",
+        "more boring",
+        "the most boring"
+      ],
+      "ru": [
+        "скучный",
+        "скучнее",
+        "самый скучный"
+      ],
+      "uk": [
+        "нудний",
+        "нудніший",
+        "найнудніший"
+      ]
+    }
+  },
+  {
+    "id": "deg-057",
+    "pos": "dobry",
+    "comp": "lepszy",
+    "sup": "najlepszy",
+    "noun": "pomysł",
+    "irregular": true,
+    "translations": {
+      "en": [
+        "good",
+        "better",
+        "the best"
+      ],
+      "ru": [
+        "хороший",
+        "лучше",
+        "самый лучший"
+      ],
+      "uk": [
+        "добрий",
+        "кращий",
+        "найкращий"
+      ]
+    }
+  },
+  {
+    "id": "deg-058",
+    "pos": "zły",
+    "comp": "gorszy",
+    "sup": "najgorszy",
+    "noun": "pomysł",
+    "irregular": true,
+    "translations": {
+      "en": [
+        "bad",
+        "worse",
+        "the worst"
+      ],
+      "ru": [
+        "плохой",
+        "хуже",
+        "самый плохой"
+      ],
+      "uk": [
+        "поганий",
+        "гірший",
+        "найгірший"
+      ]
+    }
+  },
+  {
+    "id": "deg-059",
+    "pos": "duży",
+    "comp": "większy",
+    "sup": "największy",
+    "noun": "dom",
+    "irregular": true,
+    "translations": {
+      "en": [
+        "big",
+        "bigger",
+        "the biggest"
+      ],
+      "ru": [
+        "большой",
+        "больше",
+        "самый большой"
+      ],
+      "uk": [
+        "великий",
+        "більший",
+        "найбільший"
+      ]
+    }
+  },
+  {
+    "id": "deg-060",
+    "pos": "mały",
+    "comp": "mniejszy",
+    "sup": "najmniejszy",
+    "noun": "pokój",
+    "irregular": true,
+    "translations": {
+      "en": [
+        "small",
+        "smaller",
+        "the smallest"
+      ],
+      "ru": [
+        "маленький",
+        "меньше",
+        "самый маленький"
+      ],
+      "uk": [
+        "малий",
+        "менший",
+        "найменший"
+      ]
+    }
+  },
+  {
+    "id": "deg-061",
+    "pos": "zmęczony",
+    "comp": "bardziej zmęczony",
+    "sup": "najbardziej zmęczony",
+    "noun": "brat",
+    "analytic": true,
+    "translations": {
+      "en": [
+        "tired",
+        "more tired",
+        "the most tired"
+      ],
+      "ru": [
+        "усталый",
+        "более усталый",
+        "самый усталый"
+      ],
+      "uk": [
+        "втомлений",
+        "більш втомлений",
+        "найбільш втомлений"
+      ]
+    }
+  },
+  {
+    "id": "deg-062",
+    "pos": "zadowolony",
+    "comp": "bardziej zadowolony",
+    "sup": "najbardziej zadowolony",
+    "noun": "szef",
+    "analytic": true,
+    "translations": {
+      "en": [
+        "pleased",
+        "more pleased",
+        "the most pleased"
+      ],
+      "ru": [
+        "довольный",
+        "более довольный",
+        "самый довольный"
+      ],
+      "uk": [
+        "задоволений",
+        "більш задоволений",
+        "найбільш задоволений"
+      ]
+    }
+  },
+  {
+    "id": "deg-063",
+    "pos": "zdenerwowany",
+    "comp": "bardziej zdenerwowany",
+    "sup": "najbardziej zdenerwowany",
+    "noun": "szef",
+    "analytic": true,
+    "translations": {
+      "en": [
+        "nervous / upset",
+        "more nervous",
+        "the most nervous"
+      ],
+      "ru": [
+        "нервный",
+        "более нервный",
+        "самый нервный"
+      ],
+      "uk": [
+        "знервований",
+        "більш знервований",
+        "найбільш знервований"
+      ]
+    }
+  },
+  {
+    "id": "deg-064",
+    "pos": "chory",
+    "comp": "bardziej chory",
+    "sup": "najbardziej chory",
+    "noun": "kot",
+    "analytic": true,
+    "translations": {
+      "en": [
+        "ill / sick",
+        "sicker",
+        "the sickest"
+      ],
+      "ru": [
+        "больной",
+        "более больной",
+        "самый больной"
+      ],
+      "uk": [
+        "хворий",
+        "більш хворий",
+        "найбільш хворий"
+      ]
+    }
+  },
+  {
+    "id": "deg-065",
+    "pos": "kolorowy",
+    "comp": "bardziej kolorowy",
+    "sup": "najbardziej kolorowy",
+    "noun": "obraz",
+    "analytic": true,
+    "translations": {
+      "en": [
+        "colourful",
+        "more colourful",
+        "the most colourful"
+      ],
+      "ru": [
+        "яркий",
+        "более яркий",
+        "самый яркий"
+      ],
+      "uk": [
+        "барвистий",
+        "більш барвистий",
+        "найбільш барвистий"
+      ]
+    }
+  }
+]

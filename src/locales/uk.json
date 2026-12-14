@@ -58,7 +58,20 @@
     "futureByc": "L16 · Майбутній час być (będę, będziesz, będzie…)",
     "locative": "L18 · Місцевий відмінок (miejscownik: o kim? o czym?)",
     "prepositions": "L19 · Прийменники місця (na, w, pod, nad, obok…)",
-    "years": "L21 · Роки польською (który rok? / kiedy?)"
+    "years": "L21 · Роки польською (który rok? / kiedy?)",
+    "clothes": "L23 · Одяг (ubrania)",
+    "clothesQuiz": "L23 · Тест: одяг (ubrania)",
+    "degreeTranslate": "L23 · Ступені порівняння: переклад (gruby, grubszy, najgrubszy)",
+    "degreeTransform": "L23 · Ступені порівняння: форми (gruby → najgrubszy)",
+    "degreeUsage": "L23 · Порівняння: niż / od / z(e) (grubszy niż mój, najgrubszy ze wszystkich)",
+    "face": "L23 · Обличчя (twarz)",
+    "faceQuiz": "L23 · Тест: обличчя (twarz)",
+    "advDegreeTranslate": "L24 · Ступені порівняння прислівників: переклад (tanio, taniej, najtaniej)",
+    "advDegreeTransform": "L24 · Ступені порівняння прислівників: форми (tanio → najtaniej)",
+    "advDegreeUsage": "L24 · Порівняння прислівників: niż / od / z(e) (lepiej niż my, najlepiej ze wszystkich)",
+    "powinien": "L25 · Powinien / powinna / powinno (повинен)",
+    "mocConditional": "L26 · Умовний спосіб móc (mógłbym, mogłabym…)",
+    "chciecConditional": "L26 · Умовний спосіб chcieć (chciałbym, chciałabym…)"
   },
   "instrumental": {
     "prompt": "Оберіть правильну форму (орудний відмінок):"
@@ -103,7 +116,8 @@
     "prompt": "Як сказати це число польською?"
   },
   "pastVerb": {
-    "prompt": "Оберіть правильну форму минулого часу '{{verb}}':"
+    "prompt": "Оберіть правильну форму минулого часу '{{verb}}':",
+    "modeCount": "30 питань"
   },
   "motion": {
     "prompt": "Оберіть правильне дієслово руху (зважте: зараз чи зазвичай, пішки чи транспортом):"
@@ -165,6 +179,37 @@
     "title": "Сесію завершено!",
     "score": "Ви знали {{correct}} з {{total}}",
     "retry": "Тренувати знову",
-    "home": "До рівнів"
+    "home": "До тем"
+  },
+  "wordPick": {
+    "toPolish": "Як це польською?",
+    "fromPolish": "Що це означає?"
+  },
+  "degree": {
+    "pos": "звичайний (stopień równy)",
+    "comp": "вищий (stopień wyższy)",
+    "sup": "найвищий (stopień najwyższy)",
+    "toPolish": "Оберіть польську форму:",
+    "fromPolish": "Що це означає?",
+    "given": "Дана форма:",
+    "ask": "Оберіть: {{degree}}",
+    "irregular": "Неправильне (nieregularne)",
+    "analytic": "З bardziej / najbardziej"
+  },
+  "degreeUsage": {
+    "prompt": "Оберіть УСІ правильні варіанти:",
+    "check": "Перевірити",
+    "ruleComp": "Вищий ступінь: niż + називний (niż mój) або od + родовий (od mojego)",
+    "ruleSup": "Найвищий ступінь: z / ze + родовий мн. (ze wszystkich)",
+    "ruleCompAdv": "Вищий ступінь прислівників: niż + називний (niż my) або od + родовий (od nas, ode mnie)"
+  },
+  "powinien": {
+    "prompt": "Оберіть правильну форму 'powinien' (повинен):"
+  },
+  "session": {
+    "count": "{{count}} питань"
+  },
+  "personForm": {
+    "prompt": "Оберіть правильну форму '{{verb}}':"
   }
 }

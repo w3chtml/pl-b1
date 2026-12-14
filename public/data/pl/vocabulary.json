@@ -27154,5 +27154,1127 @@
       "ru": "необходимый",
       "uk": "необхідний"
     }
+  },
+  {
+    "id": "a2c-0001",
+    "term": "spodnie",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "trousers / pants",
+      "ru": "брюки",
+      "uk": "штани"
+    }
+  },
+  {
+    "id": "a2c-0002",
+    "term": "dżinsy",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "jeans",
+      "ru": "джинсы",
+      "uk": "джинси"
+    }
+  },
+  {
+    "id": "a2c-0003",
+    "term": "szorty",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "shorts",
+      "ru": "шорты",
+      "uk": "шорти"
+    }
+  },
+  {
+    "id": "a2c-0004",
+    "term": "legginsy",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "leggings",
+      "ru": "леггинсы",
+      "uk": "легінси"
+    }
+  },
+  {
+    "id": "a2c-0005",
+    "term": "kurtka",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "jacket",
+      "ru": "куртка",
+      "uk": "куртка"
+    }
+  },
+  {
+    "id": "a2c-0006",
+    "term": "płaszcz",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "coat",
+      "ru": "пальто",
+      "uk": "пальто"
+    }
+  },
+  {
+    "id": "a2c-0007",
+    "term": "czapka",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "cap / beanie",
+      "ru": "шапка / кепка",
+      "uk": "шапка / кепка"
+    }
+  },
+  {
+    "id": "a2c-0008",
+    "term": "kapelusz",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "hat (with a brim)",
+      "ru": "шляпа",
+      "uk": "капелюх"
+    }
+  },
+  {
+    "id": "a2c-0009",
+    "term": "golf",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "turtleneck",
+      "ru": "водолазка",
+      "uk": "водолазка"
+    }
+  },
+  {
+    "id": "a2c-0010",
+    "term": "sweter",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "sweater / jumper",
+      "ru": "свитер",
+      "uk": "светр"
+    }
+  },
+  {
+    "id": "a2c-0011",
+    "term": "bluza",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "sweatshirt / hoodie",
+      "ru": "толстовка",
+      "uk": "толстовка"
+    }
+  },
+  {
+    "id": "a2c-0012",
+    "term": "koszula",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "shirt",
+      "ru": "рубашка",
+      "uk": "сорочка"
+    }
+  },
+  {
+    "id": "a2c-0013",
+    "term": "koszulka",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "T-shirt",
+      "ru": "футболка",
+      "uk": "футболка"
+    }
+  },
+  {
+    "id": "a2c-0014",
+    "term": "marynarka",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "blazer / suit jacket",
+      "ru": "пиджак",
+      "uk": "піджак"
+    }
+  },
+  {
+    "id": "a2c-0015",
+    "term": "garnitur",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "(men's) suit",
+      "ru": "мужской костюм",
+      "uk": "чоловічий костюм"
+    }
+  },
+  {
+    "id": "a2c-0016",
+    "term": "krawat",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "tie",
+      "ru": "галстук",
+      "uk": "краватка"
+    }
+  },
+  {
+    "id": "a2c-0017",
+    "term": "kamizelka",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "waistcoat / vest",
+      "ru": "жилет",
+      "uk": "жилет"
+    }
+  },
+  {
+    "id": "a2c-0018",
+    "term": "dres",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "tracksuit",
+      "ru": "спортивный костюм",
+      "uk": "спортивний костюм"
+    }
+  },
+  {
+    "id": "a2c-0019",
+    "term": "kombinezon",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "jumpsuit / overalls",
+      "ru": "комбинезон",
+      "uk": "комбінезон"
+    }
+  },
+  {
+    "id": "a2c-0020",
+    "term": "sukienka",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "dress",
+      "ru": "платье",
+      "uk": "сукня"
+    }
+  },
+  {
+    "id": "a2c-0021",
+    "term": "spódnica",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "skirt",
+      "ru": "юбка",
+      "uk": "спідниця"
+    }
+  },
+  {
+    "id": "a2c-0022",
+    "term": "bluzka",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "blouse",
+      "ru": "блузка",
+      "uk": "блузка"
+    }
+  },
+  {
+    "id": "a2c-0023",
+    "term": "żakiet",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "(women's) jacket",
+      "ru": "жакет",
+      "uk": "жакет"
+    }
+  },
+  {
+    "id": "a2c-0024",
+    "term": "kostium",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "(women's) suit",
+      "ru": "женский костюм",
+      "uk": "жіночий костюм"
+    }
+  },
+  {
+    "id": "a2c-0025",
+    "term": "rajstopy",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "tights",
+      "ru": "колготки",
+      "uk": "колготки"
+    }
+  },
+  {
+    "id": "a2c-0026",
+    "term": "szalik",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "scarf",
+      "ru": "шарф",
+      "uk": "шарф"
+    }
+  },
+  {
+    "id": "a2c-0027",
+    "term": "rękawiczki",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "gloves",
+      "ru": "перчатки",
+      "uk": "рукавички"
+    }
+  },
+  {
+    "id": "a2c-0028",
+    "term": "pasek",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "belt",
+      "ru": "ремень / пояс",
+      "uk": "ремінь / пасок"
+    }
+  },
+  {
+    "id": "a2c-0029",
+    "term": "torebka",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "handbag",
+      "ru": "сумочка",
+      "uk": "сумочка"
+    }
+  },
+  {
+    "id": "a2c-0030",
+    "term": "okulary przeciwsłoneczne",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "sunglasses",
+      "ru": "солнцезащитные очки",
+      "uk": "сонцезахисні окуляри"
+    }
+  },
+  {
+    "id": "a2c-0031",
+    "term": "skarpetki",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "socks",
+      "ru": "носки",
+      "uk": "шкарпетки"
+    }
+  },
+  {
+    "id": "a2c-0032",
+    "term": "buty",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "shoes",
+      "ru": "обувь / ботинки",
+      "uk": "взуття / черевики"
+    }
+  },
+  {
+    "id": "a2c-0033",
+    "term": "kozaki",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "(high) boots",
+      "ru": "сапоги",
+      "uk": "чоботи"
+    }
+  },
+  {
+    "id": "a2c-0034",
+    "term": "adidasy",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "trainers / sneakers",
+      "ru": "кроссовки",
+      "uk": "кросівки"
+    }
+  },
+  {
+    "id": "a2c-0035",
+    "term": "trampki",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "canvas sneakers",
+      "ru": "кеды",
+      "uk": "кеди"
+    }
+  },
+  {
+    "id": "a2c-0036",
+    "term": "sandały",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "sandals",
+      "ru": "сандали",
+      "uk": "сандалі"
+    }
+  },
+  {
+    "id": "a2c-0037",
+    "term": "szpilki",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "high heels (stilettos)",
+      "ru": "туфли на шпильке",
+      "uk": "туфлі на шпильках"
+    }
+  },
+  {
+    "id": "a2c-0038",
+    "term": "klapki",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "flip-flops / sliders",
+      "ru": "шлёпанцы",
+      "uk": "шльопанці"
+    }
+  },
+  {
+    "id": "a2c-0039",
+    "term": "kapcie",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "slippers",
+      "ru": "тапочки",
+      "uk": "капці"
+    }
+  },
+  {
+    "id": "a2c-0040",
+    "term": "piżama",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "pyjamas",
+      "ru": "пижама",
+      "uk": "піжама"
+    }
+  },
+  {
+    "id": "a2c-0041",
+    "term": "szlafrok",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "bathrobe / dressing gown",
+      "ru": "халат",
+      "uk": "халат"
+    }
+  },
+  {
+    "id": "a2c-0042",
+    "term": "bielizna",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "underwear",
+      "ru": "нижнее бельё",
+      "uk": "спідня білизна"
+    }
+  },
+  {
+    "id": "a2c-0043",
+    "term": "majtki",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "underpants / knickers",
+      "ru": "трусы",
+      "uk": "труси"
+    }
+  },
+  {
+    "id": "a2c-0044",
+    "term": "biustonosz",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "bra",
+      "ru": "бюстгальтер",
+      "uk": "бюстгальтер"
+    }
+  },
+  {
+    "id": "a2c-0045",
+    "term": "strój kąpielowy",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "swimsuit",
+      "ru": "купальник",
+      "uk": "купальник"
+    }
+  },
+  {
+    "id": "a2c-0046",
+    "term": "kąpielówki",
+    "level": "A2",
+    "category": "clothes-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "swimming trunks",
+      "ru": "плавки",
+      "uk": "плавки"
+    }
+  },
+  {
+    "id": "a2f-0001",
+    "term": "twarz",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "face",
+      "ru": "лицо",
+      "uk": "обличчя"
+    }
+  },
+  {
+    "id": "a2f-0002",
+    "term": "głowa",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "head",
+      "ru": "голова",
+      "uk": "голова"
+    }
+  },
+  {
+    "id": "a2f-0003",
+    "term": "czoło",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "n",
+    "number": "sg",
+    "translations": {
+      "en": "forehead",
+      "ru": "лоб",
+      "uk": "чоло"
+    }
+  },
+  {
+    "id": "a2f-0004",
+    "term": "skroń",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "temple (side of the head)",
+      "ru": "висок",
+      "uk": "скроня"
+    }
+  },
+  {
+    "id": "a2f-0005",
+    "term": "brew",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "eyebrow",
+      "ru": "бровь",
+      "uk": "брова"
+    }
+  },
+  {
+    "id": "a2f-0006",
+    "term": "rzęsy",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "eyelashes",
+      "ru": "ресницы",
+      "uk": "вії"
+    }
+  },
+  {
+    "id": "a2f-0007",
+    "term": "oko",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "n",
+    "number": "sg",
+    "translations": {
+      "en": "eye",
+      "ru": "глаз",
+      "uk": "око"
+    }
+  },
+  {
+    "id": "a2f-0008",
+    "term": "oczy",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "eyes",
+      "ru": "глаза",
+      "uk": "очі"
+    }
+  },
+  {
+    "id": "a2f-0009",
+    "term": "powieka",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "eyelid",
+      "ru": "веко",
+      "uk": "повіка"
+    }
+  },
+  {
+    "id": "a2f-0010",
+    "term": "źrenica",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "pupil (of the eye)",
+      "ru": "зрачок",
+      "uk": "зіниця"
+    }
+  },
+  {
+    "id": "a2f-0011",
+    "term": "nos",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "nose",
+      "ru": "нос",
+      "uk": "ніс"
+    }
+  },
+  {
+    "id": "a2f-0012",
+    "term": "nozdrze",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "n",
+    "number": "sg",
+    "translations": {
+      "en": "nostril",
+      "ru": "ноздря",
+      "uk": "ніздря"
+    }
+  },
+  {
+    "id": "a2f-0013",
+    "term": "policzek",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "cheek",
+      "ru": "щека",
+      "uk": "щока"
+    }
+  },
+  {
+    "id": "a2f-0014",
+    "term": "usta",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "mouth / lips",
+      "ru": "рот / губы",
+      "uk": "рот / губи"
+    }
+  },
+  {
+    "id": "a2f-0015",
+    "term": "warga",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "lip",
+      "ru": "губа",
+      "uk": "губа"
+    }
+  },
+  {
+    "id": "a2f-0016",
+    "term": "ząb",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "tooth",
+      "ru": "зуб",
+      "uk": "зуб"
+    }
+  },
+  {
+    "id": "a2f-0017",
+    "term": "zęby",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "teeth",
+      "ru": "зубы",
+      "uk": "зуби"
+    }
+  },
+  {
+    "id": "a2f-0018",
+    "term": "język",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "tongue",
+      "ru": "язык",
+      "uk": "язик"
+    }
+  },
+  {
+    "id": "a2f-0019",
+    "term": "szczęka",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "jaw",
+      "ru": "челюсть",
+      "uk": "щелепа"
+    }
+  },
+  {
+    "id": "a2f-0020",
+    "term": "broda",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "beard / chin",
+      "ru": "борода / подбородок",
+      "uk": "борода / підборіддя"
+    }
+  },
+  {
+    "id": "a2f-0021",
+    "term": "wąsy",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "moustache",
+      "ru": "усы",
+      "uk": "вуса"
+    }
+  },
+  {
+    "id": "a2f-0022",
+    "term": "zarost",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "stubble / facial hair",
+      "ru": "щетина",
+      "uk": "щетина"
+    }
+  },
+  {
+    "id": "a2f-0023",
+    "term": "włosy",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "hair",
+      "ru": "волосы",
+      "uk": "волосся"
+    }
+  },
+  {
+    "id": "a2f-0024",
+    "term": "grzywka",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "fringe / bangs",
+      "ru": "чёлка",
+      "uk": "чубчик"
+    }
+  },
+  {
+    "id": "a2f-0025",
+    "term": "łysina",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "bald patch",
+      "ru": "лысина",
+      "uk": "лисина"
+    }
+  },
+  {
+    "id": "a2f-0026",
+    "term": "ucho",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "n",
+    "number": "sg",
+    "translations": {
+      "en": "ear",
+      "ru": "ухо",
+      "uk": "вухо"
+    }
+  },
+  {
+    "id": "a2f-0027",
+    "term": "uszy",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "ears",
+      "ru": "уши",
+      "uk": "вуха"
+    }
+  },
+  {
+    "id": "a2f-0028",
+    "term": "szyja",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "neck",
+      "ru": "шея",
+      "uk": "шия"
+    }
+  },
+  {
+    "id": "a2f-0029",
+    "term": "gardło",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "n",
+    "number": "sg",
+    "translations": {
+      "en": "throat",
+      "ru": "горло",
+      "uk": "горло"
+    }
+  },
+  {
+    "id": "a2f-0030",
+    "term": "skóra",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "skin",
+      "ru": "кожа",
+      "uk": "шкіра"
+    }
+  },
+  {
+    "id": "a2f-0031",
+    "term": "cera",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "complexion",
+      "ru": "цвет лица",
+      "uk": "колір обличчя"
+    }
+  },
+  {
+    "id": "a2f-0032",
+    "term": "zmarszczka",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "f",
+    "number": "sg",
+    "translations": {
+      "en": "wrinkle",
+      "ru": "морщина",
+      "uk": "зморшка"
+    }
+  },
+  {
+    "id": "a2f-0033",
+    "term": "piegi",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "number": "pl",
+    "translations": {
+      "en": "freckles",
+      "ru": "веснушки",
+      "uk": "веснянки"
+    }
+  },
+  {
+    "id": "a2f-0034",
+    "term": "pieprzyk",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "mole / beauty spot",
+      "ru": "родинка",
+      "uk": "родимка"
+    }
+  },
+  {
+    "id": "a2f-0035",
+    "term": "dołeczek",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "dimple",
+      "ru": "ямочка",
+      "uk": "ямочка"
+    }
+  },
+  {
+    "id": "a2f-0036",
+    "term": "pryszcz",
+    "level": "A2",
+    "category": "face-l23",
+    "pos": "noun",
+    "gender": "m",
+    "number": "sg",
+    "translations": {
+      "en": "pimple / spot",
+      "ru": "прыщ",
+      "uk": "прищ"
+    }
   }
 ]

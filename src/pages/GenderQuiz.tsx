@@ -1,11 +1,9 @@
 import {
-  Box,
   Button,
   Card,
   Center,
   Container,
   Group,
-  Progress,
   Stack,
   Text,
   Title,
@@ -14,9 +12,12 @@ import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams } from 'react-router-dom'
 import { DataState } from '../components/DataState'
+import { SessionHeader } from '../components/SessionHeader'
+import { useAdaptiveSession } from '../hooks/useAdaptiveSession'
+import { FormTable } from '../components/FormTable'
 import type { NativeLanguage } from '../i18n'
 import { useQuizData } from '../hooks/useQuizData'
-import { buildGenderQuiz, translate } from '../lib/quizEngine'
+import { filterVocabulary, buildGenderQuiz, translate } from '../lib/quizEngine'
 import type { Gender } from '../types'
 
 // The three demonstratives the learner chooses between.
@@ -34,38 +35,44 @@ export function GenderQuiz() {
 
   const topic = data?.topics.find((tp) => tp.id === topicId)
 
-  const [version, setVersion] = useState(0)
-  const items = useMemo(
-    () => (topic && data ? buildGenderQuiz(data.vocabulary, topic.filter) : []),
-    [topic, data, version],
+  const sessionPool = useMemo(
+    () => (topic && data ? filterVocabulary(data.vocabulary, topic.filter).filter((w) => w.gender) : []),
+    [topic, data],
   )
+  const s = useAdaptiveSession({
+    pool: sessionPool,
+    keyOf: (w) => `g:${w.id}`,
+    buildCount: () => (topic && data ? buildGenderQuiz(data.vocabulary, topic.filter) : []),
+    make: (w) => w,
+    itemOf: (w) => w,
+    deps: [topic, data],
+  })
+  const items = s.items
+  const index = s.index
+  const correct = s.correct
 
-  const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<Gender | null>(null)
-  const [correct, setCorrect] = useState(0)
 
   useEffect(() => {
-    setIndex(0)
     setPicked(null)
-    setCorrect(0)
-  }, [items])
+  }, [s.session])
 
   const total = items.length
-  const finished = total > 0 && index >= total
+  const finished = s.finished
   const current = items[index]
 
   const choose = (gender: Gender) => {
     if (picked) return // already answered this card
     setPicked(gender)
-    if (gender === current.gender) setCorrect((c) => c + 1)
+    s.record(gender === current.gender)
   }
 
   const next = () => {
     setPicked(null)
-    setIndex((i) => i + 1)
+    s.advance()
   }
 
-  const restart = () => setVersion((v) => v + 1)
+  const restart = s.restart
   const backTo = topic ? `/level/${topic.level}` : '/'
 
   return (
@@ -90,7 +97,7 @@ export function GenderQuiz() {
                 <Button color="red" onClick={restart}>
                   {t('results.retry')}
                 </Button>
-                <Button component={Link} to="/" variant="default">
+                <Button component={Link} to={backTo} variant="default">
                   {t('results.home')}
                 </Button>
               </Group>
@@ -98,12 +105,7 @@ export function GenderQuiz() {
           </Card>
         ) : (
           <Stack gap="md">
-            <Box>
-              <Text size="sm" c="dimmed" ta="center" mb={4}>
-                {t('training.progress', { current: index + 1, total })}
-              </Text>
-              <Progress value={(index / total) * 100} color="red" />
-            </Box>
+            <SessionHeader s={s} />
 
             <Card shadow="sm" padding="xl" radius="md" withBorder mih={160}>
               <Stack align="center" justify="center" gap={4} h="100%">
@@ -170,6 +172,7 @@ export function GenderQuiz() {
                 <Button color="red" onClick={next} mt="xs">
                   {t('gender.next')}
                 </Button>
+                {topic?.formTable && <FormTable table={topic.formTable} highlight={({ m: 'ten', f: 'ta', n: 'to' } as Record<string, string>)[current.gender ?? '']} />}
               </Stack>
             )}
           </Stack>

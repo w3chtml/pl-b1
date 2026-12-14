@@ -86,6 +86,15 @@ const MotionVerbQuiz = lazy(() =>
 const PronounCaseQuiz = lazy(() =>
   import('./PronounCaseQuiz').then((m) => ({ default: m.PronounCaseQuiz })),
 )
+const DegreeQuiz = lazy(() =>
+  import('./DegreeQuiz').then((m) => ({ default: m.DegreeQuiz })),
+)
+const DegreeUsageQuiz = lazy(() =>
+  import('./DegreeUsageQuiz').then((m) => ({ default: m.DegreeUsageQuiz })),
+)
+const WordPickQuiz = lazy(() =>
+  import('./WordPickQuiz').then((m) => ({ default: m.WordPickQuiz })),
+)
 
 // Topic types that have a dedicated quiz component (everything else is the
 // flashcard rendered by this page).
@@ -108,6 +117,9 @@ const SPECIAL_QUIZZES: Partial<Record<Topic['type'], React.LazyExoticComponent<(
   exam: ExamQuiz,
   motion: MotionVerbQuiz,
   pronouncase: PronounCaseQuiz,
+  wordpick: WordPickQuiz,
+  degree: DegreeQuiz,
+  degreeusage: DegreeUsageQuiz,
 }
 
 export function TrainingPage() {
@@ -247,7 +259,7 @@ export function TrainingPage() {
                 <Button color="red" onClick={restart}>
                   {t('results.retry')}
                 </Button>
-                <Button component={Link} to="/" variant="default">
+                <Button component={Link} to={backTo} variant="default">
                   {t('results.home')}
                 </Button>
               </Group>

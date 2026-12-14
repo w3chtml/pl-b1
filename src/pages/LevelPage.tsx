@@ -21,6 +21,7 @@ import type { QuizData } from '../hooks/useQuizData'
 function exampleCount(topic: Topic, data: QuizData): number {
   switch (topic.type) {
     case 'vocabulary':
+    case 'wordpick':
       return filterVocabulary(data.vocabulary, topic.filter).length
     case 'gender':
       return filterVocabulary(data.vocabulary, topic.filter).filter((w) => w.gender).length
@@ -44,6 +45,12 @@ function exampleCount(topic: Topic, data: QuizData): number {
       return data.futureByc.length
     case 'pastverb':
       return data.pastVerbs.filter((p) => p.verb === topic.pastVerb).length
+    case 'degreeusage':
+      return topic.degreeSet === 'adv'
+        ? data.adverbDegrees.filter((a) => a.verb).length * 2
+        : data.degrees.length * 2
+    case 'degree':
+      return (topic.degreeSet === 'adv' ? data.adverbDegrees : data.degrees).length * 3
     case 'motion':
       return data.motion.length
     case 'pronouncase':

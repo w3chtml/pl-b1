@@ -1,12 +1,10 @@
 import {
   Badge,
-  Box,
   Button,
   Card,
   Center,
   Container,
   Group,
-  Progress,
   Stack,
   Text,
   Title,
@@ -15,6 +13,9 @@ import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams } from 'react-router-dom'
 import { DataState } from '../components/DataState'
+import { SessionHeader } from '../components/SessionHeader'
+import { useAdaptiveSession } from '../hooks/useAdaptiveSession'
+import { FormTable } from '../components/FormTable'
 import type { NativeLanguage } from '../i18n'
 import { useQuizData } from '../hooks/useQuizData'
 import { shuffle } from '../lib/quizEngine'
@@ -38,25 +39,26 @@ export function PronounCaseQuiz() {
     [caseItems],
   )
 
-  const [version, setVersion] = useState(0)
-  const items = useMemo(
-    () => shuffle(caseItems).slice(0, 30),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [caseItems, version],
-  )
+  const s = useAdaptiveSession({
+    pool: caseItems,
+    keyOf: (q) => `pc:${q.case}|${q.label}|${q.sentence}`,
+    buildCount: () => shuffle(caseItems).slice(0, 30),
+    make: (q) => q,
+    itemOf: (q) => q,
+    deps: [],
+  })
+  const items = s.items
+  const index = s.index
+  const correct = s.correct
 
-  const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<string | null>(null)
-  const [correct, setCorrect] = useState(0)
 
   useEffect(() => {
-    setIndex(0)
     setPicked(null)
-    setCorrect(0)
-  }, [items])
+  }, [s.session])
 
   const total = items.length
-  const finished = total > 0 && index >= total
+  const finished = s.finished
   const current = items[index]
   const answer = current?.answer ?? ''
 
@@ -70,15 +72,15 @@ export function PronounCaseQuiz() {
   const choose = (option: string) => {
     if (picked) return
     setPicked(option)
-    if (option === answer) setCorrect((c) => c + 1)
+    s.record(option === answer)
   }
 
   const next = () => {
     setPicked(null)
-    setIndex((i) => i + 1)
+    s.advance()
   }
 
-  const restart = () => setVersion((v) => v + 1)
+  const restart = s.restart
   const backTo = topic ? `/level/${topic.level}` : '/'
   const meaning = current
     ? current.translations[nativeLang] ?? current.translations.en ?? ''
@@ -109,7 +111,7 @@ export function PronounCaseQuiz() {
                 <Button color="red" onClick={restart}>
                   {t('results.retry')}
                 </Button>
-                <Button component={Link} to="/" variant="default">
+                <Button component={Link} to={backTo} variant="default">
                   {t('results.home')}
                 </Button>
               </Group>
@@ -117,12 +119,7 @@ export function PronounCaseQuiz() {
           </Card>
         ) : (
           <Stack gap="md">
-            <Box>
-              <Text size="sm" c="dimmed" ta="center" mb={4}>
-                {t('training.progress', { current: index + 1, total })}
-              </Text>
-              <Progress value={(index / total) * 100} color="red" />
-            </Box>
+            <SessionHeader s={s} />
 
             <Card shadow="sm" padding="xl" radius="md" withBorder mih={160}>
               <Stack align="center" justify="center" gap={8} h="100%">
@@ -184,6 +181,7 @@ export function PronounCaseQuiz() {
                 <Button color="red" onClick={next} mt="xs">
                   {t('gender.next')}
                 </Button>
+                {topic?.formTable && <FormTable table={topic.formTable} highlight={answer} />}
               </Stack>
             )}
           </Stack>
